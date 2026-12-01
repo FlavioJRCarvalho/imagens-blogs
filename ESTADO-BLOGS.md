@@ -25,3 +25,5 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 - Arquivos: tmp-*-2711/2811.html; imagens 2026-11-27-* e 2026-11-28-*.
 - Publicação: editor HTML (CodeMirror) via jsDelivr no hash do commit; "Confirmar" por JS (regex /confirmar/i); marcadores pela lista de postagens (ícone de etiqueta ao passar o mouse).
 - Pendente: 2 rascunhos "Pauta:" no Panorama (Descartar é permanente); tarefas automáticas Bola na Rede e Lucro Zen; Search Console e AdSense.
+
+- 30/11 (Bola na Rede): post Atlético-MG 0x2 Vasco PREPARADO, NÃO publicado: Blogger pediu login no navegador embutido. Arquivos: tmp-bnr-3011.html (commit dce96df), capa 2026-11-30-bolanarede-atletico-mg-vasco.jpg (hash 9074396). Público 23.782 marcado "a confirmar" (fonte única). Falta colar no editor HTML, confirmar e aplicar marcadores.

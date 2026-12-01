@@ -1,0 +1,111 @@
+<style>
+.pl{font-family:Arial,Helvetica,sans-serif;color:#1c1c1c;line-height:1.55}
+.pl a{color:#b71c1c;text-decoration:none}.pl a:hover{text-decoration:underline}
+.pl .tag{font-size:12px;font-weight:bold;text-transform:uppercase;letter-spacing:.04em;color:#555}
+.pl .grid{display:grid;grid-template-columns:2fr 1fr;gap:16px;margin:16px 0}
+.pl .card{background:#fff;border:1px solid #e3e3e3;border-radius:10px;padding:16px}
+.pl .hero h2{font-size:30px;line-height:1.15;margin:6px 0 8px;color:#b71c1c}
+.pl .side .card{margin-bottom:16px}.pl .side h3{font-size:18px;margin:4px 0}
+.pl .cols{display:grid;grid-template-columns:2fr 1fr;gap:16px}
+.pl .item{padding:14px 0;border-bottom:1px solid #e3e3e3}.pl .item h3{font-size:20px;margin:4px 0;color:#b71c1c}
+.pl .item p{margin:4px 0;font-size:15px}.pl .meta{font-size:12px;color:#777}
+.pl .leia{background:#fafafa;border:1px solid #e3e3e3;border-radius:10px;padding:14px}
+.pl .leia li{margin:0 0 10px;font-size:15px}
+.pl .sec{margin-top:28px}
+@media(max-width:700px){.pl .grid,.pl .cols{grid-template-columns:1fr}.pl .hero h2{font-size:24px}}
+.pl .hd{display:flex;align-items:center;justify-content:space-between;background:#b71c1c;color:#fff;padding:12px 16px;border-radius:10px 10px 0 0;margin:0 0 12px}.pl .hd a,.pl .ft a{color:#fff}.pl .hd .logo{font-size:22px;font-weight:bold;letter-spacing:-.02em}.pl .hd .logo span{background:#fff;color:#b71c1c;border-radius:4px;padding:1px 6px;margin-left:6px;font-size:14px}.pl .hd .bt{font-size:13px;font-weight:bold;text-transform:uppercase}.pl .ft{background:#b71c1c;color:#fff;padding:18px 16px;border-radius:0 0 10px 10px;margin-top:32px;font-size:13px}.pl .ft .logo{font-size:20px;font-weight:bold;margin-bottom:10px}.pl .ft .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+header.centered-top-container{display:none !important}.hd{padding:16px 18px}.hd .logo{font-size:26px;text-align:center}.ft{padding:20px 22px}.ft .logo{margin:0}.ft .logo span{background:#fff;color:#b71c1c;border-radius:4px;padding:1px 6px;margin-left:6px;font-size:13px}.ft .logo em{font-size:13px;font-weight:normal;font-style:normal;margin-left:10px}.ft .r2{margin-top:14px;font-size:12px}.post-title,.post-header,.post-share-buttons{display:none !important}
+.pl .item,.pl .card{display:grid;grid-template-columns:1fr;gap:2px 14px;align-content:start}
+.pl .item:has(.th),.pl .card:has(.th){grid-template-columns:132px 1fr}
+.pl .th{grid-row:1/span 5;width:132px;height:99px;object-fit:cover;border-radius:8px;margin:2px 0 0;display:block;background:#f0f0f0}
+.pl .card .tag,.pl .item .tag{align-self:end}
+.pl .big{display:block;width:100%;max-width:560px;height:auto;border-radius:10px;margin:4px auto 10px}
+.pl .leia ul{list-style:none;margin:8px 0 0;padding:0}
+.pl .leia li{display:grid;grid-template-columns:72px 1fr;gap:10px;align-items:center;margin:0 0 12px;line-height:1.35}
+.pl .leia li img{width:72px;height:54px;object-fit:cover;border-radius:6px;display:block;background:#f0f0f0}
+.pl .side .card h3{font-size:17px;line-height:1.3;margin:2px 0 0}
+.pl .item h3{line-height:1.25}
+@media(max-width:560px){.pl .item:has(.th),.pl .card:has(.th){grid-template-columns:104px 1fr}.pl .th{width:104px;height:78px}}
+
+.pl .side .card:has(.th){grid-template-columns:1fr}
+.pl .side .th{grid-row:auto;width:100%;height:160px;margin:0 0 8px}
+.pl .side .card h3{font-size:18px;line-height:1.3;word-break:normal;hyphens:none}
+.pl .leia li{grid-template-columns:64px 1fr;gap:9px;font-size:14px}
+.pl .leia li img{width:64px;height:48px}
+
+.pl .grid{grid-template-columns:1fr}
+.pl .side{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pl .side .card{margin-bottom:0}
+.pl .side .card:has(.th){grid-template-columns:132px 1fr}
+.pl .side .th{grid-row:1/span 5;width:132px;height:99px;margin:2px 0 0}
+.pl .side .card h3{font-size:18px;line-height:1.3}
+.pl .cols{grid-template-columns:1fr}
+.pl .leia ul{display:grid;grid-template-columns:1fr 1fr;gap:4px 28px;margin:10px 0 0;padding:0;list-style:none}
+.pl .leia li{margin:0;font-size:15px;line-height:1.35;grid-template-columns:72px 1fr}
+.pl .leia li img{width:72px;height:54px}
+@media(max-width:700px){.pl .side{grid-template-columns:1fr}.pl .leia ul{grid-template-columns:1fr}}
+</style>
+<div class="pl">
+<div class="hd"><a class="bt" href="/">&#9776; Menu</a><a class="logo" href="/">Panorama<span>Brasil Hoje</span></a><a class="bt" href="/search">Buscar</a></div>
+<img src="https://cdn.jsdelivr.net/gh/FlavioJRCarvalho/imagens-blogs@d9018c2/2026-12-01-plantao-capa-noite.jpg" alt="Panorama Brasil Hoje: Plantão de notícias do dia" style="width:100%;height:auto;border-radius:10px;margin:0 0 14px;display:block">
+<p><strong>Plantão Panorama, terça-feira, 1º de dezembro de 2026, edição da noite.</strong> As notícias do dia, com resumo, fonte e o que ainda não está confirmado. Atualizado às 20h30. Veja também a <a href="https://panoramabrasilhoje.blogspot.com/2026/11/plantao-de-noticias-do-dia-2811-edicao.html" target="_blank" rel="noopener">última edição, de 28/11</a>.</p>
+<div class="grid">
+<div class="card hero"><img class="big" src="https://cdn.jsdelivr.net/gh/FlavioJRCarvalho/imagens-blogs@d9018c2/2026-12-01-noite-trabuco.jpg" alt="Trabuco defende parceria entre os Poderes e responsabilidade fiscal em almoço da Febraban" style="max-width:520px;width:100%;margin:0 auto 10px"><span class="tag">Economia</span><h2><a href="#trabuco">Trabuco defende parceria entre os Poderes e responsabilidade fiscal em almoço da Febraban</a></h2><p>Luiz Carlos Trabuco, indicado para o Ministério da Fazenda, defendeu nesta terça-feira (1º) que Congresso, Judiciário e Executivo atuem juntos na economia e prometeu cumprir metas fiscais, conter gastos e estabilizar a dívida pública, segundo a Agência Brasil.</p><span class="meta">Agência Brasil, 01/12</span></div>
+<div class="side">
+<div class="card"><img class="th" src="https://cdn.jsdelivr.net/gh/FlavioJRCarvalho/imagens-blogs@d9018c2/2026-12-01-noite-mercado.jpg" alt="Dólar fecha a R$ 5,586 e Ibovespa cai 2,08%, aos 174.631 pontos"><span class="tag">Economia</span><h3><a href="#mercado">Dólar fecha a R$ 5,586 e Ibovespa cai 2,08%, aos 174.631 pontos</a></h3></div>
+<div class="card"><img class="th" src="https://cdn.jsdelivr.net/gh/FlavioJRCarvalho/imagens-blogs@d9018c2/2026-12-01-noite-queimadas.jpg" alt="Governo vai embargar áreas queimadas na Amazônia e liberar R$ 94 milhões para combater incêndios"><span class="tag">Brasil</span><h3><a href="#queimadas">Governo vai embargar áreas queimadas na Amazônia e liberar R$ 94 milhões para combater incêndios</a></h3></div>
+</div>
+</div>
+<div class="cols">
+<div>
+<h2>Últimas notícias</h2>
+<div class="item"><img class="th" src="https://cdn.jsdelivr.net/gh/FlavioJRCarvalho/imagens-blogs@d9018c2/2026-12-01-noite-gonet-pf.jpg" alt="PGR pede à PF complemento dos relatórios sobre ministros do STF e o caso Master"><span class="tag">Justiça</span><h3><a href="#gonet-pf">PGR pede à PF complemento dos relatórios sobre ministros do STF e o caso Master</a></h3><p>O procurador-geral da República, Paulo Gonet, pediu ao presidente do STF, Edson Fachin, que a Polícia Federal complemente os relatórios sobre a relação de ministros da Corte com o ex-banqueiro Daniel Vorcaro, segundo a Agência Brasil.</p></div>
+<div class="item"><img class="th" src="https://cdn.jsdelivr.net/gh/FlavioJRCarvalho/imagens-blogs@d9018c2/2026-12-01-noite-basquete.jpg" alt="Brasil vence o México por 85 a 71 e garante vaga no Mundial de basquete de 2027"><span class="tag">Esporte</span><h3><a href="#basquete">Brasil vence o México por 85 a 71 e garante vaga no Mundial de basquete de 2027</a></h3><p>A seleção masculina venceu o México por 85 a 71, na segunda-feira (30), no Ginásio do Ibirapuera, em São Paulo, e garantiu vaga na Copa do Mundo de 2027, uma rodada antes do fim das eliminatórias, segundo a Agência Brasil.</p></div>
+</div>
+<div class="leia">
+<strong>Leia também</strong>
+<ul>
+<li><img src="https://cdn.jsdelivr.net/gh/FlavioJRCarvalho/imagens-blogs@d9018c2/2026-12-01-noite-gonet-pf.jpg" alt="PGR pede à PF complemento dos relatórios sobre ministros do STF e o caso Master"><a href="#gonet-pf">PGR pede à PF complemento dos relatórios sobre ministros do STF e o caso Master</a></li>
+<li><img src="https://cdn.jsdelivr.net/gh/FlavioJRCarvalho/imagens-blogs@d9018c2/2026-12-01-noite-basquete.jpg" alt="Brasil vence o México por 85 a 71 e garante vaga no Mundial de basquete de 2027"><a href="#basquete">Brasil vence o México por 85 a 71 e garante vaga no Mundial de basquete de 2027</a></li>
+</ul>
+</div>
+</div>
+<div class="sec" id="trabuco"><h2>Trabuco defende parceria entre os Poderes e responsabilidade fiscal em almoço da Febraban</h2>
+<p>Em discurso no almoço anual da Federação Brasileira de Bancos (Febraban), em São Paulo, Trabuco creditou ao pacote de ajuste fiscal do ministro do Planejamento, Bruno Moretti, sancionado por Lula em novembro, parte do caminho para o equilíbrio das contas. O pacote prevê ampliação do corte de benefícios tributários, novas regras para bloqueio de gastos públicos, limite temporário ao uso de créditos tributários por empresas e menos repasses federais a estados e municípios.</p>
+<p>O atual ministro, Dario Durigan, disse que a confiança é um elo sensível, testado o tempo todo, e listou quatro desafios do governo: governabilidade, liderança internacional, segurança pública e economia. Ele afirmou ainda que reduzir o custo do dinheiro é uma tarefa importante, e que o risco fiscal pesa nos juros, mas não é o único fator.</p>
+<p><strong>Por que importa:</strong> A fala é a primeira grande sinalização pública de Trabuco ao mercado financeiro desde a indicação, e a reação das bolsas ao discurso aparece no resumo do mercado desta edição.</p>
+<p><strong>Fonte:</strong> <a href="https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-defende-parceria-entre-poderes-na-conducao-da-economia-do-pais" target="_blank" rel="noopener">Agência Brasil: Trabuco defende parceria entre poderes na condução da economia do país</a> (01/12/2026).</p></div>
+<div class="sec" id="mercado"><h2>Dólar fecha a R$ 5,586 e Ibovespa cai 2,08%, aos 174.631 pontos</h2>
+<p>Na mínima do dia o dólar foi a R$ 5,538 e, na máxima, a R$ 5,593; no ano, acumula alta de 1,78% frente ao real. A reportagem atribui a alta ao fortalecimento global da moeda americana, impulsionado por indicadores dos Estados Unidos que reforçaram a expectativa de juros altos por mais tempo. O índice DXY voltou a passar de 104 pontos, o maior nível em cerca de 20 meses.</p>
+<p>O Ibovespa fechou perto da mínima, com volume financeiro de R$ 31,69 bilhões. Segundo a Agência Brasil, houve realização de lucros após alta superior a 6% em novembro, e o discurso de Trabuco não trouxe novas medidas, o que fez as ações de bancos pesarem. O Brent subiu 4,81%, com a escalada de tensões no Oriente Médio, e o WTI fechou a US$ 86,41 (+4,87%).</p>
+<p><strong>Por que importa:</strong> Dólar e juros futuros influenciam preço de combustíveis, viagens e financiamentos, e o petróleo mais caro pesa na inflação.</p>
+<p><strong>Fonte:</strong> <a href="https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-aproxima-se-de-r-560-e-interrompe-sequencia-de-quedas" target="_blank" rel="noopener">Agência Brasil: Dólar aproxima-se de R$ 5,60 e interrompe sequência de quedas</a> (01/12/2026).</p></div>
+<div class="sec" id="queimadas"><h2>Governo vai embargar áreas queimadas na Amazônia e liberar R$ 94 milhões para combater incêndios</h2>
+<p>Segundo o ministro, as áreas serão monitoradas e qualquer uso econômico será punido. Uma força-tarefa com PF, PRF, Ibama, ICMBio e polícias civis do Amazonas e do Pará apura se grupos organizados provocaram as queimadas, possivelmente para grilagem. R$ 94 milhões do Fundo Amazônia serão repassados ao ICMBio para combater incêndios em áreas de conservação.</p>
+<p>A matéria informa 38 municípios do Amazonas com situação de emergência federal por incêndios, 16 no Amapá e 103 no Pará (outros 41 declararam emergência por estiagem). Em Santarém, houve 38 casos de intoxicação por fumaça na segunda-feira (30), somando 218 no ano. O Ministério da Saúde monitora a região e não descarta enviar a Força Nacional do SUS.</p>
+<p><strong>Em apuração:</strong> a reportagem não cita a norma que embasa os embargos, e a hipótese de que grupos organizados tenham provocado os incêndios segue em investigação, sem conclusão.</p>
+<p><strong>Por que importa:</strong> A fumaça afeta a saúde de quem vive na região, e a Agência Brasil publicou ainda que a Amazônia teve o pior novembro de queimadas em 22 anos.</p>
+<p><strong>Fonte:</strong> <a href="https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/areas-queimadas-na-amazonia-serao-embargadas-para-evitar-uso-economico" target="_blank" rel="noopener">Agência Brasil: Áreas queimadas na Amazônia serão embargadas para evitar uso econômico</a> (01/12/2026).</p></div>
+<div class="sec" id="gonet-pf"><h2>PGR pede à PF complemento dos relatórios sobre ministros do STF e o caso Master</h2>
+<p>Segundo a reportagem, Gonet afirma que os relatórios não incluíram áudios, imagens, documentos, dados de outros aparelhos apreendidos nem achados fortuitos em outras investigações, e que compilam mensagens sem elementos para esclarecer o contexto. Delegados da PF disseram que o prazo de cinco dias impediu um levantamento exaustivo, e Fachin orientou a PF a citar os ministros sem aprofundamento investigativo nem hipóteses criminais.</p>
+<p>Vorcaro, dono do antigo Banco Master, está preso preventivamente na Operação Compliance Zero, que investiga suspeitas de fraudes no sistema financeiro e de corrupção de agentes públicos.</p>
+<p><strong>Em apuração:</strong> a reportagem não estabelece irregularidade ou crime de nenhum ministro, as menções são citações em mensagens, e não há decisão sobre o pedido de complementação.</p>
+<p><strong>Por que importa:</strong> O caso envolve a relação entre o Judiciário e o sistema financeiro e já provocou desgaste institucional neste ano.</p>
+<p><strong>Fonte:</strong> <a href="https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/gonet-pede-pf-complemento-de-relatorios-sobre-ministros-e-master" target="_blank" rel="noopener">Agência Brasil: Gonet pede à PF complemento de relatórios sobre ministros e Master</a> (01/12/2026).</p></div>
+<div class="sec" id="basquete"><h2>Brasil vence o México por 85 a 71 e garante vaga no Mundial de basquete de 2027</h2>
+<p>Lucas Dias foi o cestinha, com 20 pontos, seguido por Gabriel Jaú (16), Yago Mateus e Ruan Miranda (9 cada). Na sexta-feira (27), o Brasil já tinha batido os Estados Unidos por 92 a 88. Será a 20ª participação do país em Copas do Mundo; o torneio será no Catar, de 27 de agosto a 12 de setembro de 2027.</p>
+<p>Os próximos jogos do Brasil nas eliminatórias são contra a República Dominicana, fora, em 25 de fevereiro, e contra os Estados Unidos, três dias depois.</p>
+<p><strong>Por que importa:</strong> A vaga antecipada dá tempo para preparar o elenco para o Mundial.</p>
+<p><strong>Fonte:</strong> <a href="https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/brasil-derrota-mexico-e-assegura-vaga-no-mundial-de-basquete-de-2027" target="_blank" rel="noopener">Agência Brasil: Brasil derrota México e assegura vaga no Mundial de Basquete de 2027</a> (01/12/2026).</p></div>
+<p><em>Plantão apurado em 01/12/2026, às 20h30, com base nas fontes citadas. Veja a nossa política editorial e de correções.</em></p>
+<div class="ft"><div class="row"><div class="logo">Panorama<span>Brasil Hoje</span> <em>últimas notícias</em></div><div>Notícias do Brasil e do mundo</div></div><div class="row r2"><span>&copy; 2026 Panorama Brasil Hoje. Conteúdo com fontes citadas.</span><span><a href="/">início</a> | <a href="/search/label/Brasil">Brasil</a> | <a href="/search/label/Mundo">Mundo</a> | <a href="/search/label/Economia">Economia</a> | <a href="/search/label/Esporte">Esporte</a> | <a href="/search/label/Saúde">Saúde</a></span></div></div>
+</div>
+<div id="fk3d-assinatura" style="border-top:1px solid #d0d7de; margin-top:32px; padding-top:16px; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; overflow:hidden;">
+  <a href="https://fk3dprints.com.br/?utm_source=bolanaredebrfutebol&utm_medium=blog&utm_campaign=assinatura" target="_blank" rel="noopener"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiUko8oQFxjE_SOXU__7A4Bnw3Tu7d-cmwRVhf-SBCqn6SJXQV_aBLtngX6-OvgFcTPJ172l-vSANT99FK-l8VPQVdVi4nbN33rnbVC802Becx-4EIrLBncpzpPbTLpkHRBISFLYcdhx48axTcjcLWyahXYX9B8qyELlOymKwNmUEp8gio/s200/Captura_de_tela_2026-10-08_223740-removebg-preview.png" alt="Logo FK3D Prints" width="90" height="96" style="float:left; margin:0 16px 8px 0;"></a>
+  <p><strong>FK3D Prints: impressão 3D sob demanda</strong></p>
+  <p>
+    &rarr; <a href="https://fk3dprints.com.br/?utm_source=bolanaredebrfutebol&utm_medium=blog&utm_campaign=assinatura" target="_blank" rel="noopener">Site oficial: fk3dprints.com.br</a><br>
+    &rarr; <a href="https://shopee.com.br/fkimpressoes3d" target="_blank" rel="noopener">Nossa loja na Shopee</a><br>
+    &rarr; <a href="https://www.instagram.com/fknegociosdigitais" target="_blank" rel="noopener">Siga no Instagram</a>
+  </p>
+</div>

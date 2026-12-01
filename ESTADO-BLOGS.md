@@ -27,3 +27,4 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 - Pendente: 2 rascunhos "Pauta:" no Panorama (Descartar é permanente); tarefas automáticas Bola na Rede e Lucro Zen; Search Console e AdSense.
 
 - 30/11 (Bola na Rede): post Atlético-MG 0x2 Vasco PREPARADO, NÃO publicado: Blogger pediu login no navegador embutido. Arquivos: tmp-bnr-3011.html (commit dce96df), capa 2026-11-30-bolanarede-atletico-mg-vasco.jpg (hash 9074396). Público 23.782 marcado "a confirmar" (fonte única). Falta colar no editor HTML, confirmar e aplicar marcadores.
+- 30/11: Lucro Zen (IPCA e inflação: https://lucrozen.blogspot.com/2026/11/ipca-o-que-e-como-funciona-inflacao.html). Arquivos: tmp-lz-3011.html; imagem 2026-11-30-lucrozen-ipca-inflacao.jpg. Rodada automática ocorreu via Chrome (navegador embutido estava sem login Google).

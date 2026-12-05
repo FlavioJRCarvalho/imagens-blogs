@@ -1,181 +1,220 @@
 {
- "date": "03/12/2026",
- "date_long": "3 de dezembro de 2026",
- "weekday": "quinta-feira",
- "edition": "da noite",
- "time": "20h",
- "slug": "noite",
- "prefix": "2026-12-03-noite-",
- "label_cover": "EDIÇÃO DA NOITE • 03/12",
- "commit": "90a0ab9",
- "cover_headline": "Nasce o Ministério da| Segurança Pública",
+ "date": "05/12/2026",
+ "date_long": "5 de dezembro de 2026",
+ "weekday": "sábado",
+ "edition": "da manhã",
+ "time": "11h",
+ "slug": "manha",
+ "prefix": "2026-12-05-manha-",
+ "label_cover": "EDIÇÃO DA MANHÃ • 05/12",
+ "commit": "8ea76dcdfc0fb20cd38a57af22dbc4dcddbf7727",
+ "cover_headline": "Dólar sobe 3,5%|e TSE aprova contas",
  "prev": {
-  "url": "https://panoramabrasilhoje.blogspot.com/2026/12/plantao-de-noticias-do-dia-0112-edicao.html",
-  "label": "edição da noite de 01/12"
+  "url": "https://panoramabrasilhoje.blogspot.com/2026/12/plantao-de-noticias-do-dia-0312-edicao.html",
+  "label": "edição da noite de 03/12"
  },
  "items": [
   {
-   "id": "seguranca",
+   "id": "dolar",
+   "tag": "Economia",
+   "motif": "dinheiro",
+   "label": "Dólar",
+   "short": "Dólar fecha a R$ 5,70 e sobe 3,5% na semana",
+   "title": "Dólar fecha acima de R$ 5,70 e sobe 3,5% na semana; bolsa cai pelo quarto pregão",
+   "summary": "O dólar comercial fechou a sexta-feira (4) em alta de 0,39%, a R$ 5,708, o quinto pregão seguido de valorização. Na semana, a moeda subiu 3,50%. O Ibovespa recuou 0,25%, perto dos 170,3 mil pontos, o quarto pregão consecutivo de queda, segundo a Agência Brasil.",
+   "meta": "Agência Brasil, 04/12, noite",
+   "body": [
+    "Segundo a reportagem, a cautela com a política fiscal continuou pressionando o câmbio, e o mercado aguarda novas medidas de ajuste das contas públicas, previstas para a próxima semana. No exterior, o relatório de emprego dos Estados Unidos mostrou o fechamento de 6 mil vagas em novembro, contra expectativa de criação de 90 mil."
+   ],
+   "pending": "as medidas fiscais ainda não foram apresentadas; a Agência Brasil informa que o governo deve discuti-las com o futuro ministro da Fazenda, Luiz Carlos Trabuco, e apresentá-las a Lula no início da próxima semana. A notícia foi lida em uma única fonte aberta.",
+   "why": "Com o dólar em alta por cinco pregões e a bolsa em queda, o anúncio do pacote fiscal na próxima semana tende a ser o principal gatilho para o mercado.",
+   "card": {
+    "kicker": "ECONOMIA • SEX 04/12",
+    "title": "Dólar",
+    "rows": [
+     [
+      "FECHOU",
+      "R$ 5,708"
+     ],
+     [
+      "SEMANA",
+      "+3,50%"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-fecha-acima-de-r-570-e-sobe-35-na-semana",
+     "label": "Agência Brasil: Dólar fecha acima de R$ 5,70 e sobe 3,5% na semana",
+     "date": "04/12/2026, 22h43"
+    }
+   ]
+  },
+  {
+   "id": "tse",
    "tag": "Política",
    "motif": "politica",
-   "label": "Ministério da Segurança",
-   "short": "Nasce o Ministério da Segurança Pública",
-   "title": "Lula assina criação do Ministério da Segurança Pública, com PF e PRF sob comando de Alckmin",
-   "summary": "O presidente Lula assinou nesta quinta-feira (3) a criação do Ministério da Segurança Pública. A Polícia Federal, a Polícia Rodoviária Federal e a Polícia Penal Federal, até então no Ministério da Justiça, passam à nova pasta, comandada pelo vice-presidente Geraldo Alckmin, segundo a Agência Brasil.",
-   "meta": "Agência Brasil e Brasil 247, 03/12",
+   "label": "TSE",
+   "short": "TSE aprova contas da campanha de Lula",
+   "title": "TSE aprova, sem ressalvas, as contas da campanha de Lula e Alckmin",
+   "summary": "O plenário do Tribunal Superior Eleitoral aprovou sem ressalvas as contas da campanha de reeleição de Lula, em julgamento virtual. O relator, ministro Dias Toffoli, teve o voto seguido pelos demais ministros, segundo a Agência Brasil. A campanha arrecadou R$ 138,2 milhões.",
+   "meta": "Agência Brasil, 04/12, noite",
    "body": [
-    "A nova pasta vai coordenar, com estados e municípios, as políticas nacionais de segurança, com ênfase no crime organizado, nos crimes violentos e nos crimes cibernéticos. A Abin, hoje ligada à Casa Civil, passa para o Ministério da Justiça, que também fica com o Fundo Nacional Antidrogas, o Fundo de Defesa de Direitos Difusos e as políticas sobre drogas e ambiente digital.",
-    "Segundo o Palácio do Planalto, os dois ministérios terão um arranjo colaborativo para atividades administrativas, como gestão de pessoas, orçamento e tecnologia da informação."
+    "A aprovação das contas é necessária para a diplomação dos eleitos. O vice-procurador-geral eleitoral havia opinado pela aprovação com ressalvas, por uso de recursos do Fundo Especial de Financiamento de Campanha em impulsionamento de conteúdo negativo, algo apontado como irregular pela área técnica. Toffoli registrou a devolução dos gastos e aprovou sem ressalvas.",
+    "O TSE também aprovou a totalização dos votos de 2026. Para presidente, Lula teve 64.256.232 votos, contra 59.826.041 de Flávio Bolsonaro, segundo a reportagem."
    ],
-   "pending": "o texto da medida provisória ainda não havia sido publicado no Diário Oficial na apuração da Agência Brasil; detalhes de estrutura e cargos dependem dele.",
-   "why": "A mudança redistribui o comando das polícias federais entre dois ministérios e, por ser feita por medida provisória, ainda precisa passar pelo Congresso para valer de forma definitiva.",
+   "pending": "a data da diplomação não consta na reportagem lida. A notícia foi lida em uma única fonte aberta.",
+   "why": "A aprovação das contas e da totalização libera a etapa seguinte do calendário eleitoral, a diplomação dos eleitos.",
    "card": {
-    "kicker": "POLÍTICA • QUI 03/12",
-    "title": "Segurança Pública",
-    "rows": [["COMANDO", "Alckmin"], ["ABIN", "vai ao MJ"]]
+    "kicker": "POLÍTICA • SEX 04/12",
+    "title": "Contas aprovadas",
+    "rows": [
+     [
+      "ARRECADAÇÃO",
+      "R$ 138,2 mi"
+     ],
+     [
+      "RESSALVAS",
+      "nenhuma"
+     ],
+     [
+      "RELATOR",
+      "Toffoli"
+     ]
+    ]
    },
    "sources": [
     {
-     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ministerio-da-seguranca-publica-fica-com-pf-e-prf-abin-vai-para-o-mj",
-     "label": "Agência Brasil: Ministério da Segurança Pública fica com PF e PRF; Abin vai para o MJ",
-     "date": "03/12/2026, 19h25"
-    },
-    {
-     "url": "https://www.brasil247.com/brasil/lula-transfere-pf-para-ministerio-da-seguranca-publica-que-sera-comandado-por-alckmin/",
-     "label": "Brasil 247: Lula transfere PF para Ministério da Segurança Pública, que será comandado por Alckmin",
-     "date": "03/12/2026"
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/tse-aprova-contas-da-campanha-eleitoral-da-chapa-de-lula-e-alckmin",
+     "label": "Agência Brasil: TSE aprova contas da campanha eleitoral da chapa de Lula e Alckmin",
+     "date": "04/12/2026, 23h06"
     }
    ]
   },
   {
-   "id": "fachin",
-   "tag": "Justiça",
-   "motif": "justica",
-   "label": "Relatórios da PF",
-   "short": "Fachin cobra a PF no caso Master",
-   "title": "Fachin manda PF complementar relatórios sobre menções a ministros do STF no caso Master",
-   "summary": "O presidente do STF, Edson Fachin, mandou a Polícia Federal complementar quatro relatórios sobre menções a ministros da Corte em material do ex-banqueiro Daniel Vorcaro, dono do antigo Banco Master, preso preventivamente na Operação Compliance Zero. A decisão atende a pedido do procurador-geral da República, Paulo Gonet.",
-   "meta": "Agência Brasil, 03/12, 16h02",
-   "body": [
-    "Os relatórios tratam de citações aos ministros Alexandre de Moraes, André Mendonça, Dias Toffoli e Kássio Nunes Marques. Segundo a Agência Brasil, outros seis relatórios, sobre os demais ministros, foram arquivados por Fachin devido à pouca relevância.",
-    "Na terça-feira (1º), Gonet respondeu que os documentos eram resumidos demais: segundo ele, compilaram mensagens, sem áudios, imagens, documentos e dados de outros dispositivos apreendidos. Fachin determinou que a PF esclareça o contexto das conversas e verifique, em cada menção, se ela tem relação com fato de aparente relevância penal."
-   ],
-   "pending": "o prazo para a PF entregar a complementação não foi apurado.",
-   "why": "A complementação é o que permite à PGR avaliar se há base para algum pedido de investigação; por ora, trata-se de uma etapa de esclarecimento dos relatórios.",
-   "card": {
-    "kicker": "JUSTIÇA • QUI 03/12",
-    "title": "Relatórios da PF",
-    "rows": [["PEDIDO", "Gonet (PGR)"], ["RELATÓRIOS", "4 a complementar"], ["CASO", "Compliance Zero"]]
-   },
-   "sources": [
-    {
-     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-manda-pf-complementar-relatorios-sobre-ministros-e-master",
-     "label": "Agência Brasil: Fachin manda PF complementar relatórios sobre ministros e Master",
-     "date": "03/12/2026, 16h02"
-    },
-    {
-     "url": "https://jota.info/stf/do-supremo/caso-master-fachin-aceita-pedido-para-que-pf-complemente-relatorios-sobre-ministros",
-     "label": "JOTA: Caso Master: Fachin aceita pedido para que PF complemente relatórios sobre ministros",
-     "date": "03/12/2026"
-    }
-   ]
-  },
-  {
-   "id": "mercosul",
+   "id": "orsi",
    "tag": "Mundo",
    "motif": "mundo",
-   "label": "Cúpula do Mercosul",
-   "short": "Lula vai à cúpula do Mercosul",
-   "title": "Lula vai a Montevidéu para a 69ª Cúpula do Mercosul; presidência do bloco passa à Argentina",
-   "summary": "Lula tinha embarque previsto para as 18h desta quinta-feira (3) rumo a Montevidéu, no Uruguai, para a 69ª Cúpula do Mercosul, que ocorre nesta quinta e na sexta (4). O encontro marca a transferência da presidência do bloco do Uruguai para a Argentina, segundo a Agência Brasil.",
-   "meta": "Agência Brasil e Brasil 247, 03/12",
+   "label": "Lula e Orsi",
+   "short": "Lula e Orsi: nova ponte sobre o Jaguarão",
+   "title": "Lula se reúne com Orsi no Uruguai e reforça compromisso com nova ponte sobre o Rio Jaguarão",
+   "summary": "O presidente Lula se encontrou na sexta-feira (4) com o presidente do Uruguai, Yamandú Orsi, no país onde ocorria a 69ª Cúpula do Mercosul. Lula reforçou o compromisso do Brasil de construir uma nova ponte sobre o Rio Jaguarão, ligando o Rio Grande do Sul ao Uruguai, segundo a Agência Brasil.",
+   "meta": "Agência Brasil, 04/12, noite",
    "body": [
-    "Nesta quinta estão previstas reuniões do Conselho do Mercado Comum e do Conselho de Comércio Mercosul-União Europeia; a cúpula de chefes de Estado é na sexta. O bloco deve ajustar a implementação do acordo com a União Europeia, já em vigor.",
-    "Estão previstas reuniões bilaterais de Lula com o presidente do Uruguai, Yamandú Orsi, e com o novo presidente do Paraguai, Pedro Alliana. Será o primeiro encontro de Lula com o presidente argentino, Javier Milei, após o agravamento da relação entre os dois países, e não há reunião bilateral prevista entre eles."
+    "Já existe a ponte Barão de Mauá, entre Jaguarão (RS) e Río Branco (Uruguai). O governo uruguaio concluiu os estudos para a nova ponte, considerada necessária para distribuir o fluxo de veículos. Os dois presidentes também conversaram sobre geopolítica e a atuação na OEA e concordaram em criar um grupo conjunto de coordenação para a agenda bilateral.",
+    "Em Montevidéu, Lula recebeu a primeira edição do Prêmio José Pepe Mujica."
    ],
-   "pending": "os resultados da cúpula e uma eventual conversa entre Lula e Milei ainda não foram confirmados.",
-   "why": "A agenda mistura o tema comercial, com a implementação do acordo com a União Europeia, e o teste da relação entre Brasil e Argentina, que assume a presidência do bloco.",
+   "pending": "a reportagem não informa prazo nem forma de financiamento da nova ponte. A notícia foi lida em uma única fonte aberta.",
+   "why": "A nova ponte é um projeto de infraestrutura binacional, e o grupo conjunto criado pelos dois governos deve acompanhar a agenda bilateral.",
    "card": {
-    "kicker": "MUNDO • QUI 03/12",
-    "title": "Cúpula do Mercosul",
-    "rows": [["LOCAL", "Montevidéu"], ["EDIÇÃO", "69ª cúpula"], ["PRESIDÊNCIA", "passa à Argentina"]]
+    "kicker": "MUNDO • SEX 04/12",
+    "title": "Brasil e Uruguai",
+    "rows": [
+     [
+      "ENCONTRO",
+      "Lula e Orsi"
+     ],
+     [
+      "PROJETO",
+      "nova ponte"
+     ],
+     [
+      "EVENTO",
+      "Cúpula Mercosul"
+     ]
+    ]
    },
    "sources": [
     {
-     "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-embarca-para-montevideu-nesta-tarde-para-69a-cupula-do-mercosul",
-     "label": "Agência Brasil: Lula embarca para Montevidéu nesta tarde para 69ª Cúpula do Mercosul",
-     "date": "03/12/2026, 15h26"
-    },
-    {
-     "url": "https://www.brasil247.com/brasil/lula-embarca-para-montevideu-para-69a-cupula-do-mercosul/",
-     "label": "Brasil 247: Lula embarca para Montevidéu para 69ª Cúpula do Mercosul",
-     "date": "03/12/2026"
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-e-orsi-se-encontram-no-uruguai-nova-ponte-deve-sair-do-papel",
+     "label": "Agência Brasil: Lula e Orsi se encontram no Uruguai; nova ponte deve sair do papel",
+     "date": "04/12/2026, 23h51"
     }
    ]
   },
   {
-   "id": "covid",
-   "tag": "Brasil",
-   "motif": "saude",
-   "label": "Covid-19 em alta",
-   "short": "Casos graves de covid sobem em 10 estados e no DF",
-   "title": "Casos graves de covid-19 aumentam em dez estados e no DF, diz Fiocruz",
-   "summary": "O boletim Infogripe da Fiocruz, divulgado nesta quinta-feira (3), aponta aumento dos casos de covid-19 no país, com maior incidência entre crianças menores de dois anos e mortalidade mais elevada entre idosos. O aumento de casos graves (SRAG) se concentra no Distrito Federal e em dez estados.",
-   "meta": "Agência Brasil, 03/12, 19h04",
+   "id": "veu",
+   "tag": "Justiça",
+   "motif": "justica",
+   "label": "Operação no Rio",
+   "short": "Operação Véu de Ouro mira lavagem do CV",
+   "title": "Polícia do Rio faz operação contra lavagem de dinheiro do tráfico ligada ao Comando Vermelho",
+   "summary": "Policiais da Delegacia de Combate às Organizações Criminosas e à Lavagem de Dinheiro realizaram na sexta-feira (4) a Operação Véu de Ouro, com mandados de busca e apreensão contra 25 alvos em 26 endereços no Rio de Janeiro, no Amazonas, no Paraná e no Distrito Federal, segundo a Agência Brasil.",
+   "meta": "Agência Brasil, 04/12",
    "body": [
-    "Os estados são Bahia, Mato Grosso, Mato Grosso do Sul, Goiás, Minas Gerais, São Paulo, Rio de Janeiro, Espírito Santo, Paraná e Santa Catarina. Em 2026, foram 8.193 óbitos por SRAG no país; nas últimas quatro semanas epidemiológicas, a covid-19 respondeu por 50,4% dos óbitos com vírus identificado.",
-    "A pesquisadora do Infogripe Tatiana Portella afirma que a vacina segue como principal forma de prevenção contra casos graves e óbitos. Segundo ela, idosos e imunocomprometidos devem tomar reforço a cada seis meses, e os demais grupos prioritários, uma vez por ano."
+    "Foram apreendidos veículos, joias, relógios, cordões de ouro, celulares, notebooks e documentos. Segundo a polícia, os recursos teriam origem no tráfico dos complexos do Alemão e da Penha, e parte do dinheiro seria convertida em ouro e joias. Entre os alvos está a esposa do ex-deputado estadual Thiego Raimundo dos Santos Silva, o TH Joias, preso em setembro do ano passado. Ela não foi localizada nos três endereços buscados."
    ],
-   "pending": "a causa do aumento não está confirmada nas fontes consultadas.",
-   "why": "Com a alta em estados populosos, vale conferir a caderneta de vacinação, sobretudo de idosos e imunocomprometidos, grupos para os quais a pesquisadora recomenda reforço.",
+   "pending": "são informações das investigações policiais, e a reportagem não traz o posicionamento dos citados; ninguém é culpado antes de decisão judicial. A notícia foi lida em uma única fonte aberta.",
+   "why": "A operação mira o caminho do dinheiro, e não só o tráfico em si, e atravessa quatro unidades da federação.",
    "card": {
-    "kicker": "SAÚDE • QUI 03/12",
-    "title": "Covid-19 em alta",
-    "rows": [["ESTADOS", "10 e o DF"], ["INCIDÊNCIA", "menores de 2 anos"], ["FONTE", "Infogripe/Fiocruz"]]
+    "kicker": "JUSTIÇA • SEX 04/12",
+    "title": "Véu de Ouro",
+    "rows": [
+     [
+      "ALVOS",
+      "25"
+     ],
+     [
+      "ENDEREÇOS",
+      "26"
+     ],
+     [
+      "ESTADOS",
+      "RJ, AM, PR, DF"
+     ]
+    ]
    },
    "sources": [
     {
-     "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-graves-de-covid-19-aumentam-em-dez-estados-e-no-df-diz-fiocruz",
-     "label": "Agência Brasil: Casos graves de Covid-19 aumentam em dez estados e no DF, diz Fiocruz",
-     "date": "03/12/2026, 19h04"
-    },
-    {
-     "url": "https://bhaz.com.br/noticias/covid-impulsiona-aumento-de-srag-em-minas-gerais-alerta-fiocruz",
-     "label": "BHAZ: Covid impulsiona aumento de SRAG em Minas Gerais, alerta Fiocruz",
-     "date": "03/12/2026"
+     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/operacao-no-rio-mira-lavagem-de-dinheiro-pelo-comando-vermelho",
+     "label": "Agência Brasil: Operação no Rio mira lavagem de dinheiro pelo Comando Vermelho",
+     "date": "04/12/2026"
     }
    ]
   },
   {
-   "id": "sub17",
-   "tag": "Esporte",
-   "motif": "generico",
-   "label": "Brasil Sub-17",
-   "short": "Brasil bate Marrocos e pega a Itália",
-   "title": "Brasil bate Marrocos por 2 a 0 e enfrentará a Itália nas quartas do Mundial Sub-17",
-   "summary": "A seleção brasileira venceu o Marrocos por 2 a 0 nesta quinta-feira (3), em Doha (Catar), e avançou às quartas de final da Copa do Mundo masculina Sub-17. Luca Caramico e Rodrigo Jr. marcaram na segunda etapa, segundo a Agência Brasil.",
-   "meta": "Agência Brasil e Gazeta Esportiva, 03/12",
+   "id": "bets",
+   "tag": "Economia",
+   "motif": "dinheiro",
+   "label": "Bets",
+   "short": "97% dos apostadores pararam ou reduziram o jogo",
+   "title": "Após a proibição das bets, 97% dos apostadores pararam ou reduziram o jogo, diz pesquisa",
+   "summary": "Uma pesquisa nacional divulgada nesta semana indica que 97% dos apostadores brasileiros pararam de jogar ou diminuíram após a proibição das bets. Segundo a Agência Brasil, 30,8% interromperam por completo, 66,2% reduziram e 2,9% mantiveram ou aumentaram as apostas.",
+   "meta": "Agência Brasil, 04/12, e TNH1 (Folhapress), 01/12",
    "body": [
-    "O adversário nas quartas é a Itália, que mais cedo eliminou a Bélgica por 2 a 0. O jogo está marcado para segunda-feira (7), em horário a definir. Outro duelo das quartas será entre Espanha e Argentina.",
-    "O Brasil busca o pentacampeonato, após os títulos de 1997, 1999, 2003 e 2019. Caramico abriu o placar de cabeça, aos 28 minutos do segundo tempo, e Rodrigo Jr. ampliou aos 43, com chute de fora da área."
+    "Na versão da Agência Brasil, a pesquisa é da Febrafar com a Unicamp e o Instituto Axxus, feita de 20 de outubro a 20 de novembro com 1.489 apostadores. A proporção dos que gastavam mais de R$ 300 por mês caiu de 29,1% para 3,9%. Entre os apostadores, 86% defendem manter a proibição.",
+    "A Folhapress, republicada pelo TNH1, também cita 97,1% que pararam ou reduziram e 86% a favor de manter a medida, e acrescenta que 47,1% fizeram ao menos uma aposta clandestina, com VPN ou intermediários."
    ],
-   "pending": "o horário do jogo contra a Itália ainda não foi definido.",
-   "why": "O duelo com a Itália decide a vaga na semifinal, e a seleção tenta o quinto título da categoria.",
+   "pending": "os dois relatos descrevem a pesquisa com detalhes diferentes (amostra, período e percentual dos que pararam por completo), então só o índice de cerca de 97% e os 86% a favor da proibição aparecem nos dois. Os dados vêm de um estudo financiado por uma federação do setor de farmácias.",
+   "why": "O índice mostra mudança de comportamento, mas o dado das apostas clandestinas indica que parte dos jogadores migrou para o mercado ilegal.",
    "card": {
-    "kicker": "ESPORTE • QUI 03/12",
-    "title": "Brasil Sub-17",
-    "rows": [["PLACAR", "2 x 0 Marrocos"], ["PRÓXIMO", "Itália, dia 7"], ["GOLS", "Caramico, Rodrigo Jr."]]
+    "kicker": "ECONOMIA • SEX 04/12",
+    "title": "Bets proibidas",
+    "rows": [
+     [
+      "PARARAM",
+      "30,8%"
+     ],
+     [
+      "REDUZIRAM",
+      "66,2%"
+     ],
+     [
+      "FAVOR DA LEI",
+      "86%"
+     ]
+    ]
    },
    "sources": [
     {
-     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/brasil-bate-marrocos-e-enfrentara-italia-nas-quartas-do-mundial-sub-17",
-     "label": "Agência Brasil: Brasil bate Marrocos e enfrentará Itália nas quartas do Mundial Sub-17",
-     "date": "03/12/2026, 17h07"
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/apos-proibicao-das-bets-97-dos-apostadores-pararam-ou-reduziram-jogo",
+     "label": "Agência Brasil: Após proibição das bets, 97% dos apostadores pararam ou reduziram jogo",
+     "date": "04/12/2026, 22h56"
     },
     {
-     "url": "https://www.gazetaesportiva.com/times/brasil/brasil-vence-marrocos-e-avanca-as-quartas-da-copa-do-mundo-sub-17/",
-     "label": "Gazeta Esportiva: Brasil vence Marrocos e garante vaga nas quartas de final da Copa do Mundo Sub-17",
-     "date": "03/12/2026"
+     "url": "https://www.tnh1.com.br/noticia/nid/apos-fim-das-bets-97-dos-apostadores-parou-de-jogar-ou-diminuiu-frequencia-diz-pesquisa/",
+     "label": "TNH1 (Folhapress): Após fim das 'Bets', 97% dos apostadores parou de jogar ou diminuiu frequência, diz pesquisa",
+     "date": "01/12/2026"
     }
    ]
   }

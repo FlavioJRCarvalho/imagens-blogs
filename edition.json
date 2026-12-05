@@ -2,221 +2,218 @@
  "date": "05/12/2026",
  "date_long": "5 de dezembro de 2026",
  "weekday": "sábado",
- "edition": "da manhã",
- "time": "11h",
- "slug": "manha",
- "prefix": "2026-12-05-manha-",
- "label_cover": "EDIÇÃO DA MANHÃ • 05/12",
- "commit": "8ea76dcdfc0fb20cd38a57af22dbc4dcddbf7727",
- "cover_headline": "Dólar sobe 3,5%|e TSE aprova contas",
+ "edition": "da noite",
+ "time": "19h40",
+ "slug": "noite",
+ "prefix": "2026-12-05-noite-",
+ "label_cover": "EDIÇÃO DA NOITE • 05/12",
+ "commit": "fdcc727",
  "prev": {
-  "url": "https://panoramabrasilhoje.blogspot.com/2026/12/plantao-de-noticias-do-dia-0312-edicao.html",
-  "label": "edição da noite de 03/12"
+  "url": "https://panoramabrasilhoje.blogspot.com/2026/12/plantao-de-noticias-do-dia-0512-edicao.html",
+  "label": "edição da manhã de hoje"
  },
  "items": [
   {
-   "id": "dolar",
+   "id": "pec-ajuste",
    "tag": "Economia",
    "motif": "dinheiro",
-   "label": "Dólar",
-   "short": "Dólar fecha a R$ 5,70 e sobe 3,5% na semana",
-   "title": "Dólar fecha acima de R$ 5,70 e sobe 3,5% na semana; bolsa cai pelo quarto pregão",
-   "summary": "O dólar comercial fechou a sexta-feira (4) em alta de 0,39%, a R$ 5,708, o quinto pregão seguido de valorização. Na semana, a moeda subiu 3,50%. O Ibovespa recuou 0,25%, perto dos 170,3 mil pontos, o quarto pregão consecutivo de queda, segundo a Agência Brasil.",
-   "meta": "Agência Brasil, 04/12, noite",
+   "short": "PEC do ajuste fiscal mira despesas",
+   "title": "Lula define PEC de ajuste fiscal com foco em corte de despesas; texto deve ser divulgado na segunda (7)",
+   "summary": "Segundo o Brasil 247, a PEC trata da segunda etapa do ajuste das contas públicas e prevê corte linear de 30% nas emendas parlamentares e nas despesas de custeio administrativo. A divulgação do texto está prevista para segunda-feira (7).",
+   "meta": "Brasil 247, 05/12; CNN Brasil, 24/11",
    "body": [
-    "Segundo a reportagem, a cautela com a política fiscal continuou pressionando o câmbio, e o mercado aguarda novas medidas de ajuste das contas públicas, previstas para a próxima semana. No exterior, o relatório de emprego dos Estados Unidos mostrou o fechamento de 6 mil vagas em novembro, contra expectativa de criação de 90 mil."
+    "A matéria cita ainda cortes nos fundos Partidário e Especial de Financiamento de Campanha, gatilhos automáticos de contenção de gastos ligados à evolução da dívida pública e auditorias permanentes (\"pente fino\") em benefícios previdenciários e no BPC.",
+    "O Brasil 247 diz que a estimativa de contenção é de cerca de R$ 80 bilhões em 2027. Citando reportagem do Valor Econômico, o site afirma que Lula teria rejeitado mudanças na Previdência, no BPC e na valorização real do salário mínimo. A CNN Brasil já havia noticiado, em 24/11, que Lula autorizou a equipe econômica a avançar numa PEC sobre despesas obrigatórias, com a ressalva de que o conteúdo ainda não era oficial."
    ],
-   "pending": "as medidas fiscais ainda não foram apresentadas; a Agência Brasil informa que o governo deve discuti-las com o futuro ministro da Fazenda, Luiz Carlos Trabuco, e apresentá-las a Lula no início da próxima semana. A notícia foi lida em uma única fonte aberta.",
-   "why": "Com o dólar em alta por cinco pregões e a bolsa em queda, o anúncio do pacote fiscal na próxima semana tende a ser o principal gatilho para o mercado.",
-   "card": {
-    "kicker": "ECONOMIA • SEX 04/12",
-    "title": "Dólar",
-    "rows": [
-     [
-      "FECHOU",
-      "R$ 5,708"
-     ],
-     [
-      "SEMANA",
-      "+3,50%"
-     ]
-    ]
-   },
+   "pending": "o texto da PEC ainda não foi divulgado oficialmente. As informações vêm de reportagens com fontes e a estimativa de impacto varia: o Brasil 247 fala em cerca de R$ 80 bilhões em 2027, enquanto a CNN Brasil citou, em 24/11, R$ 20 bilhões.",
+   "why": "Uma PEC precisa de ao menos 308 votos na Câmara, em dois turnos, segundo a CNN Brasil, e o conteúdo final define quais despesas o governo aceita cortar para sustentar o arcabouço fiscal em 2027.",
    "sources": [
     {
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-fecha-acima-de-r-570-e-sobe-35-na-semana",
-     "label": "Agência Brasil: Dólar fecha acima de R$ 5,70 e sobe 3,5% na semana",
-     "date": "04/12/2026, 22h43"
+     "url": "https://www.brasil247.com/economia/lula-define-pec-de-ajuste-fiscal-com-foco-na-reducao-de-despesas/",
+     "label": "Brasil 247: Lula define PEC de ajuste fiscal com foco na redução de despesas",
+     "date": "05/12/2026"
+    },
+    {
+     "url": "https://www.cnnbrasil.com.br/economia/pec-de-ajuste-fiscal-mira-despesas-e-tem-aval-de-lula/",
+     "label": "CNN Brasil: PEC de ajuste fiscal mira despesas e tem aval de Lula",
+     "date": "24/11/2026, 10h02"
     }
-   ]
-  },
-  {
-   "id": "tse",
-   "tag": "Política",
-   "motif": "politica",
-   "label": "TSE",
-   "short": "TSE aprova contas da campanha de Lula",
-   "title": "TSE aprova, sem ressalvas, as contas da campanha de Lula e Alckmin",
-   "summary": "O plenário do Tribunal Superior Eleitoral aprovou sem ressalvas as contas da campanha de reeleição de Lula, em julgamento virtual. O relator, ministro Dias Toffoli, teve o voto seguido pelos demais ministros, segundo a Agência Brasil. A campanha arrecadou R$ 138,2 milhões.",
-   "meta": "Agência Brasil, 04/12, noite",
-   "body": [
-    "A aprovação das contas é necessária para a diplomação dos eleitos. O vice-procurador-geral eleitoral havia opinado pela aprovação com ressalvas, por uso de recursos do Fundo Especial de Financiamento de Campanha em impulsionamento de conteúdo negativo, algo apontado como irregular pela área técnica. Toffoli registrou a devolução dos gastos e aprovou sem ressalvas.",
-    "O TSE também aprovou a totalização dos votos de 2026. Para presidente, Lula teve 64.256.232 votos, contra 59.826.041 de Flávio Bolsonaro, segundo a reportagem."
    ],
-   "pending": "a data da diplomação não consta na reportagem lida. A notícia foi lida em uma única fonte aberta.",
-   "why": "A aprovação das contas e da totalização libera a etapa seguinte do calendário eleitoral, a diplomação dos eleitos.",
    "card": {
-    "kicker": "POLÍTICA • SEX 04/12",
-    "title": "Contas aprovadas",
+    "kicker": "ECONOMIA • SÁB 05/12",
+    "title": "PEC do ajuste fiscal",
     "rows": [
      [
-      "ARRECADAÇÃO",
-      "R$ 138,2 mi"
+      "PEC",
+      "2ª etapa"
      ],
      [
-      "RESSALVAS",
-      "nenhuma"
+      "CORTE",
+      "30%"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "escolas-civico-militares",
+   "tag": "Justiça",
+   "motif": "justica",
+   "short": "Moraes pede vista no STF",
+   "title": "Moraes pede vista e suspende julgamento do STF sobre escolas cívico-militares de SP",
+   "summary": "Segundo o Brasil 247, o ministro Alexandre de Moraes pediu vista e suspendeu, no plenário virtual do STF, o julgamento sobre a lei paulista das escolas cívico-militares, sancionada em 2024 pelo governador Tarcísio de Freitas (Republicanos).",
+   "meta": "Brasil 247, 05/12, 17h09",
+   "body": [
+    "O relator, Gilmar Mendes, votou por autorizar o modelo com condições, entre elas aulas pedagógicas dadas só por professores civis e proibição de emblemas militares nas escolas. Cristiano Zanin abriu divergência e votou pela inconstitucionalidade integral da lei, por entender que o estado invade a competência da União para legislar sobre diretrizes e bases da educação.",
+    "As ações foram ajuizadas pelo PT e pelo PSOL. O site informa que o número de escolas no regime passou de 265 em 2019 para 1.578 em 2026."
+   ],
+   "pending": "a informação foi confirmada apenas pelo Brasil 247 nesta apuração. O site cita a Folha de S.Paulo ao dizer que a análise pode ser retomada no fim do primeiro trimestre de 2027, mas a data não tem confirmação oficial.",
+   "why": "Enquanto o pedido de vista não for devolvido, a lei segue em vigor e o plenário não tem maioria definida sobre o modelo.",
+   "sources": [
+    {
+     "url": "https://www.brasil247.com/poder/stf-moraes-pede-vista-e-suspende-julgamento-sobre-escolas-civico-militares-em-sp/",
+     "label": "Brasil 247: STF: Moraes pede vista e suspende julgamento sobre escolas cívico-militares em SP",
+     "date": "05/12/2026, 17h09"
+    }
+   ],
+   "card": {
+    "kicker": "STF • SÁB 05/12",
+    "title": "Escolas cívico-militares",
+    "rows": [
+     [
+      "PEDIDO",
+      "vista de Moraes"
      ],
      [
       "RELATOR",
-      "Toffoli"
+      "Gilmar Mendes"
+     ],
+     [
+      "DIVERGÊNCIA",
+      "Zanin"
      ]
     ]
-   },
-   "sources": [
-    {
-     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/tse-aprova-contas-da-campanha-eleitoral-da-chapa-de-lula-e-alckmin",
-     "label": "Agência Brasil: TSE aprova contas da campanha eleitoral da chapa de Lula e Alckmin",
-     "date": "04/12/2026, 23h06"
-    }
-   ]
+   }
   },
   {
-   "id": "orsi",
-   "tag": "Mundo",
-   "motif": "mundo",
-   "label": "Lula e Orsi",
-   "short": "Lula e Orsi: nova ponte sobre o Jaguarão",
-   "title": "Lula se reúne com Orsi no Uruguai e reforça compromisso com nova ponte sobre o Rio Jaguarão",
-   "summary": "O presidente Lula se encontrou na sexta-feira (4) com o presidente do Uruguai, Yamandú Orsi, no país onde ocorria a 69ª Cúpula do Mercosul. Lula reforçou o compromisso do Brasil de construir uma nova ponte sobre o Rio Jaguarão, ligando o Rio Grande do Sul ao Uruguai, segundo a Agência Brasil.",
-   "meta": "Agência Brasil, 04/12, noite",
-   "body": [
-    "Já existe a ponte Barão de Mauá, entre Jaguarão (RS) e Río Branco (Uruguai). O governo uruguaio concluiu os estudos para a nova ponte, considerada necessária para distribuir o fluxo de veículos. Os dois presidentes também conversaram sobre geopolítica e a atuação na OEA e concordaram em criar um grupo conjunto de coordenação para a agenda bilateral.",
-    "Em Montevidéu, Lula recebeu a primeira edição do Prêmio José Pepe Mujica."
-   ],
-   "pending": "a reportagem não informa prazo nem forma de financiamento da nova ponte. A notícia foi lida em uma única fonte aberta.",
-   "why": "A nova ponte é um projeto de infraestrutura binacional, e o grupo conjunto criado pelos dois governos deve acompanhar a agenda bilateral.",
-   "card": {
-    "kicker": "MUNDO • SEX 04/12",
-    "title": "Brasil e Uruguai",
-    "rows": [
-     [
-      "ENCONTRO",
-      "Lula e Orsi"
-     ],
-     [
-      "PROJETO",
-      "nova ponte"
-     ],
-     [
-      "EVENTO",
-      "Cúpula Mercosul"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-e-orsi-se-encontram-no-uruguai-nova-ponte-deve-sair-do-papel",
-     "label": "Agência Brasil: Lula e Orsi se encontram no Uruguai; nova ponte deve sair do papel",
-     "date": "04/12/2026, 23h51"
-    }
-   ]
-  },
-  {
-   "id": "veu",
-   "tag": "Justiça",
-   "motif": "justica",
-   "label": "Operação no Rio",
-   "short": "Operação Véu de Ouro mira lavagem do CV",
-   "title": "Polícia do Rio faz operação contra lavagem de dinheiro do tráfico ligada ao Comando Vermelho",
-   "summary": "Policiais da Delegacia de Combate às Organizações Criminosas e à Lavagem de Dinheiro realizaram na sexta-feira (4) a Operação Véu de Ouro, com mandados de busca e apreensão contra 25 alvos em 26 endereços no Rio de Janeiro, no Amazonas, no Paraná e no Distrito Federal, segundo a Agência Brasil.",
-   "meta": "Agência Brasil, 04/12",
-   "body": [
-    "Foram apreendidos veículos, joias, relógios, cordões de ouro, celulares, notebooks e documentos. Segundo a polícia, os recursos teriam origem no tráfico dos complexos do Alemão e da Penha, e parte do dinheiro seria convertida em ouro e joias. Entre os alvos está a esposa do ex-deputado estadual Thiego Raimundo dos Santos Silva, o TH Joias, preso em setembro do ano passado. Ela não foi localizada nos três endereços buscados."
-   ],
-   "pending": "são informações das investigações policiais, e a reportagem não traz o posicionamento dos citados; ninguém é culpado antes de decisão judicial. A notícia foi lida em uma única fonte aberta.",
-   "why": "A operação mira o caminho do dinheiro, e não só o tráfico em si, e atravessa quatro unidades da federação.",
-   "card": {
-    "kicker": "JUSTIÇA • SEX 04/12",
-    "title": "Véu de Ouro",
-    "rows": [
-     [
-      "ALVOS",
-      "25"
-     ],
-     [
-      "ENDEREÇOS",
-      "26"
-     ],
-     [
-      "ESTADOS",
-      "RJ, AM, PR, DF"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/operacao-no-rio-mira-lavagem-de-dinheiro-pelo-comando-vermelho",
-     "label": "Agência Brasil: Operação no Rio mira lavagem de dinheiro pelo Comando Vermelho",
-     "date": "04/12/2026"
-    }
-   ]
-  },
-  {
-   "id": "bets",
+   "id": "bitcoin",
    "tag": "Economia",
    "motif": "dinheiro",
-   "label": "Bets",
-   "short": "97% dos apostadores pararam ou reduziram o jogo",
-   "title": "Após a proibição das bets, 97% dos apostadores pararam ou reduziram o jogo, diz pesquisa",
-   "summary": "Uma pesquisa nacional divulgada nesta semana indica que 97% dos apostadores brasileiros pararam de jogar ou diminuíram após a proibição das bets. Segundo a Agência Brasil, 30,8% interromperam por completo, 66,2% reduziram e 2,9% mantiveram ou aumentaram as apostas.",
-   "meta": "Agência Brasil, 04/12, e TNH1 (Folhapress), 01/12",
+   "short": "Bitcoin cai até 20% em um dia",
+   "title": "Bitcoin cai até 20% em um dia e acumula perda semanal maior que a da semana do colapso da FTX",
+   "summary": "Segundo o Brasil 247, o bitcoin caiu de cerca de US$ 52,5 mil na manhã de sexta-feira (4) para menos de US$ 42 mil, queda de até 20%. Neste sábado (5) negociava perto de US$ 44 mil, com recuo de cerca de 26% desde domingo.",
+   "meta": "Brasil 247, 05/12, 12h19",
    "body": [
-    "Na versão da Agência Brasil, a pesquisa é da Febrafar com a Unicamp e o Instituto Axxus, feita de 20 de outubro a 20 de novembro com 1.489 apostadores. A proporção dos que gastavam mais de R$ 300 por mês caiu de 29,1% para 3,9%. Entre os apostadores, 86% defendem manter a proibição.",
-    "A Folhapress, republicada pelo TNH1, também cita 97,1% que pararam ou reduziram e 86% a favor de manter a medida, e acrescenta que 47,1% fizeram ao menos uma aposta clandestina, com VPN ou intermediários."
+    "A matéria, que cita RT, CoinMarketCap e Reuters, informa que as liquidações de posições alavancadas somaram quase US$ 2,6 bilhões em 24 horas, mais de 80% delas apostas na alta. O ether caiu quase 11%, e BNB e XRP recuaram cerca de 14% cada.",
+    "O texto atribui o movimento ao temor de investidores de que avanços da inteligência artificial comprometam a segurança de moedas digitais. Na quarta-feira (2), três agências do governo dos EUA divulgaram um alerta sobre o efeito de descobertas recentes de IA em sistemas de criptografia. Na sexta, o Nasdaq-100 caiu quase 3%."
    ],
-   "pending": "os dois relatos descrevem a pesquisa com detalhes diferentes (amostra, período e percentual dos que pararam por completo), então só o índice de cerca de 97% e os 86% a favor da proibição aparecem nos dois. Os dados vêm de um estudo financiado por uma federação do setor de farmácias.",
-   "why": "O índice mostra mudança de comportamento, mas o dado das apostas clandestinas indica que parte dos jogadores migrou para o mercado ilegal.",
-   "card": {
-    "kicker": "ECONOMIA • SEX 04/12",
-    "title": "Bets proibidas",
-    "rows": [
-     [
-      "PARARAM",
-      "30,8%"
-     ],
-     [
-      "REDUZIRAM",
-      "66,2%"
-     ],
-     [
-      "FAVOR DA LEI",
-      "86%"
-     ]
-    ]
-   },
+   "pending": "os números de preço e liquidações vêm do Brasil 247, que cita outras fontes, e não foram conferidos por uma segunda fonte nesta apuração. A relação entre a queda e o temor sobre IA é a explicação apresentada pela matéria.",
+   "why": "Na comparação do site, a perda acumulada na semana superou a da semana do colapso da FTX em 2022, que foi de quase 22%.",
    "sources": [
     {
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/apos-proibicao-das-bets-97-dos-apostadores-pararam-ou-reduziram-jogo",
-     "label": "Agência Brasil: Após proibição das bets, 97% dos apostadores pararam ou reduziram jogo",
-     "date": "04/12/2026, 22h56"
+     "url": "https://www.brasil247.com/mundo/bitcoin-cai-ate-20-em-um-dia-e-acumula-perda-maior-que-na-semana-do-colapso-da-ftx/",
+     "label": "Brasil 247: Bitcoin cai até 20% em um dia e acumula perda maior que na semana do colapso da FTX",
+     "date": "05/12/2026, 12h19"
+    }
+   ],
+   "card": {
+    "kicker": "MERCADO • SÁB 05/12",
+    "title": "Bitcoin em queda",
+    "rows": [
+     [
+      "QUEDA",
+      "até 20%"
+     ],
+     [
+      "PREÇO",
+      "~US$ 44 mil"
+     ],
+     [
+      "LIQUIDAÇÕES",
+      "US$ 2,6 bi"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "nidal-hasan",
+   "tag": "Mundo",
+   "motif": "mundo",
+   "short": "EUA executam Nidal Hasan",
+   "title": "EUA executam por fuzilamento o ex-major Nidal Hasan, condenado pelo ataque em Fort Hood",
+   "summary": "O Brasil 247 informa que o ex-major do Exército americano Nidal Hasan foi executado por fuzilamento na tarde de sábado (5), em Fort Hood, no Texas, depois que a Suprema Corte negou seu recurso na sexta-feira (4).",
+   "meta": "Brasil 247, 05/12; Stars and Stripes, 06/10",
+   "body": [
+    "Hasan foi condenado à morte por um tribunal militar em 2013 pelo ataque de novembro de 2009 em Fort Hood, que matou 13 pessoas e deixou mais de 30 feridas. Segundo o Brasil 247, é o primeiro militar americano fuzilado desde a Segunda Guerra Mundial e a primeira execução do Exército desde 1961.",
+    "Reportagem do Stars and Stripes, publicada em outubro, informava que o Pentágono planejava a execução por fuzilamento, aprovada pelo presidente Donald Trump."
+   ],
+   "pending": "a execução em si foi noticiada apenas pelo Brasil 247 nesta apuração e não teve segunda fonte confirmada. A reportagem de outubro indicava a data de 3 de dezembro, diferente da informada hoje.",
+   "why": "Se confirmada, é a primeira execução do sistema militar dos EUA em mais de seis décadas, segundo as reportagens citadas.",
+   "sources": [
+    {
+     "url": "https://www.brasil247.com/mundo/eua-executam-por-fuzilamento-ex-major-nidal-hasan-no-texas/",
+     "label": "Brasil 247: EUA executam por fuzilamento ex-major Nidal Hasan no Texas",
+     "date": "05/12/2026"
     },
     {
-     "url": "https://www.tnh1.com.br/noticia/nid/apos-fim-das-bets-97-dos-apostadores-parou-de-jogar-ou-diminuiu-frequencia-diz-pesquisa/",
-     "label": "TNH1 (Folhapress): Após fim das 'Bets', 97% dos apostadores parou de jogar ou diminuiu frequência, diz pesquisa",
-     "date": "01/12/2026"
+     "url": "https://www.stripes.com/branches/army/2026-10-06/hasan-firing-squad-execution-23068990.html",
+     "label": "Stars and Stripes: Hasan firing squad execution",
+     "date": "06/10/2026"
     }
-   ]
+   ],
+   "card": {
+    "kicker": "MUNDO • SÁB 05/12",
+    "title": "Fort Hood, Texas",
+    "rows": [
+     [
+      "MÉTODO",
+      "fuzilamento"
+     ],
+     [
+      "VÍTIMAS",
+      "13 mortos em 2009"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "juiz-de-fora",
+   "tag": "Brasil",
+   "motif": "generico",
+   "short": "Ônibus cai em ribanceira em Juiz de Fora",
+   "title": "Ônibus cai em ribanceira na BR-040, em Juiz de Fora: quatro mortos e 23 feridos",
+   "summary": "Segundo o Brasil 247, que cita o Corpo de Bombeiros, um ônibus da Paraibuna Transportes que seguia de Niterói (RJ) para São João del-Rei (MG) caiu em uma ribanceira na BR-040, em Juiz de Fora, por volta das 3h de sábado (5). Quatro pessoas morreram e 23 ficaram feridas.",
+   "meta": "Brasil 247, 05/12",
+   "body": [
+    "O acidente ocorreu no km 791, no bairro Vale dos Lírios, e o veículo parou na Avenida Vereador Raymundo Hargreaves. Os feridos foram levados pelo Samu ao Hospital de Pronto Socorro e à UPA Norte, com traumatismo craniano, fraturas nos braços e ferimentos na cabeça.",
+    "A empresa lamentou o ocorrido, disse ter mobilizado equipes para atender vítimas e familiares e afirmou colaborar com as investigações."
+   ],
+   "pending": "a causa do acidente está sob investigação e a identificação das vítimas seguia em andamento na manhã de sábado. A matéria cita 26 passageiros mais o motorista em um trecho e 27 ocupantes em outro, sem explicar a diferença. Os números vêm do Brasil 247, sem segunda fonte nesta apuração.",
+   "why": "O balanço de mortos e feridos pode mudar conforme as vítimas forem identificadas e o estado de saúde dos feridos for atualizado.",
+   "sources": [
+    {
+     "url": "https://www.brasil247.com/sudeste/quatro-morrem-e-23-ficam-feridos-apos-onibus-cair-em-ribanceira-em-juiz-de-fora/",
+     "label": "Brasil 247: Quatro morrem e 23 ficam feridos após ônibus cair em ribanceira em Juiz de Fora",
+     "date": "05/12/2026"
+    }
+   ],
+   "card": {
+    "kicker": "BRASIL • SÁB 05/12",
+    "title": "BR-040, Juiz de Fora",
+    "rows": [
+     [
+      "MORTOS",
+      "4"
+     ],
+     [
+      "FERIDOS",
+      "23"
+     ],
+     [
+      "LOCAL",
+      "km 791"
+     ]
+    ]
+   }
   }
  ]
 }

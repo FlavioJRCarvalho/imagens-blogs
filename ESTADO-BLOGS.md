@@ -44,3 +44,4 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 - Panorama: publicado Plantão 05/12 manhã (https://panoramabrasilhoje.blogspot.com/2026/12/plantao-de-noticias-do-dia-0512-edicao.html), imagens 8ea76dc, html 220638d. Fonte principal Agência Brasil (bets com 2ª fonte TNH1).
 - Bola na Rede: sem jogo do Brasileirão confirmado como encerrado pelas ferramentas; nada publicado.
 - Tarefas agendadas reativadas; param se o PC desligar (device_absent).
+- Panorama: publicado Plantão 05/12 noite (https://panoramabrasilhoje.blogspot.com/2026/12/plantao-de-noticias-do-dia-0512-edicao_02123169891.html), imagens fdcc727, html 6867229. Fonte principal Brasil 247 (Agência Brasil só devolveu cache de 26/10); PEC com 2ª fonte CNN Brasil (24/11), Hasan com Stars and Stripes (06/10). Sobrou rascunho vazio "(Sem título)" no Blogger.

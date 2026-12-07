@@ -1,219 +1,195 @@
 {
- "date": "05/12/2026",
- "date_long": "5 de dezembro de 2026",
- "weekday": "sábado",
+ "date": "07/12/2026",
+ "date_long": "7 de dezembro de 2026",
+ "weekday": "segunda-feira",
  "edition": "da noite",
- "time": "19h40",
+ "time": "20h",
  "slug": "noite",
- "prefix": "2026-12-05-noite-",
- "label_cover": "EDIÇÃO DA NOITE • 05/12",
- "commit": "fdcc727",
+ "prefix": "2026-12-07-noite-",
+ "label_cover": "EDIÇÃO DA NOITE • 07/12",
+ "commit": "ca4ec95cd2140141c492cb955ca5046957edfe16",
+ "cover_headline": "Pacote fiscal de R$ 78 bi|e IOF sobre LCI e LCA",
  "prev": {
-  "url": "https://panoramabrasilhoje.blogspot.com/2026/12/plantao-de-noticias-do-dia-0512-edicao.html",
-  "label": "edição da manhã de hoje"
+  "url": "https://panoramabrasilhoje.blogspot.com/2026/12/plantao-de-noticias-do-dia-0512-edicao_02123169891.html",
+  "label": "edição da noite de 05/12"
  },
  "items": [
   {
-   "id": "pec-ajuste",
+   "id": "pacote",
    "tag": "Economia",
    "motif": "dinheiro",
-   "short": "PEC do ajuste fiscal mira despesas",
-   "title": "Lula define PEC de ajuste fiscal com foco em corte de despesas; texto deve ser divulgado na segunda (7)",
-   "summary": "Segundo o Brasil 247, a PEC trata da segunda etapa do ajuste das contas públicas e prevê corte linear de 30% nas emendas parlamentares e nas despesas de custeio administrativo. A divulgação do texto está prevista para segunda-feira (7).",
-   "meta": "Brasil 247, 05/12; CNN Brasil, 24/11",
+   "label": "Pacote fiscal",
+   "short": "Governo anuncia pacote fiscal de R$ 78,4 bi",
+   "title": "Governo apresenta pacote fiscal com impacto de R$ 78,4 bilhões em 2027",
+   "summary": "O governo federal apresentou nesta segunda-feira (7) um pacote fiscal com impacto previsto de R$ 78,4 bilhões em 2027 e R$ 297,8 bilhões em quatro anos. A medida central é uma PEC que limita o crescimento real das despesas a 1,8% ao ano quando a dívida estiver em alta, segundo O Tempo e O Hoje.",
+   "meta": "O Tempo e O Hoje, 07/12",
    "body": [
-    "A matéria cita ainda cortes nos fundos Partidário e Especial de Financiamento de Campanha, gatilhos automáticos de contenção de gastos ligados à evolução da dívida pública e auditorias permanentes (\"pente fino\") em benefícios previdenciários e no BPC.",
-    "O Brasil 247 diz que a estimativa de contenção é de cerca de R$ 80 bilhões em 2027. Citando reportagem do Valor Econômico, o site afirma que Lula teria rejeitado mudanças na Previdência, no BPC e na valorização real do salário mínimo. A CNN Brasil já havia noticiado, em 24/11, que Lula autorizou a equipe econômica a avançar numa PEC sobre despesas obrigatórias, com a ressalva de que o conteúdo ainda não era oficial."
+    "O anúncio foi feito em coletiva com o ministro da Fazenda, Dario Durigan, e o do Planejamento, Bruno Moretti, com a presença de Luiz Carlos Trabuco, apresentado como futuro chefe da Fazenda, e do deputado Paulo Pimenta, líder do governo na Câmara. O pacote reúne uma PEC, um projeto de lei e um decreto.",
+    "Pelo texto, Saúde e Educação ficam fora do limite de 1,8%. Também estão previstos corte de até 30% do custeio de emendas parlamentares e dos fundos Partidário e Eleitoral, acionado por gatilhos, combate a fraudes em benefícios e limite para supersalários. Segundo o governo, não haverá mudança nas regras nem nos valores de aposentadorias e do BPC."
    ],
-   "pending": "o texto da PEC ainda não foi divulgado oficialmente. As informações vêm de reportagens com fontes e a estimativa de impacto varia: o Brasil 247 fala em cerca de R$ 80 bilhões em 2027, enquanto a CNN Brasil citou, em 24/11, R$ 20 bilhões.",
-   "why": "Uma PEC precisa de ao menos 308 votos na Câmara, em dois turnos, segundo a CNN Brasil, e o conteúdo final define quais despesas o governo aceita cortar para sustentar o arcabouço fiscal em 2027.",
+   "pending": "as medidas dependem de aprovação do Congresso, e as reportagens lidas não informam prazos de envio nem de votação. O Tempo afirma que Lula busca aprovar o pacote antes do fim da atual legislatura.",
+   "why": "Com a PEC, o debate passa a ser no Congresso, onde o governo precisa de votos para aprovar corte de gastos e aumento de impostos ao mesmo tempo.",
+   "card": {
+    "kicker": "ECONOMIA • SEG 07/12",
+    "title": "Pacote fiscal",
+    "rows": [
+     [
+      "EM 2027",
+      "R$ 78,4 bi"
+     ],
+     [
+      "4 ANOS",
+      "R$ 297,8 bi"
+     ]
+    ]
+   },
    "sources": [
     {
-     "url": "https://www.brasil247.com/economia/lula-define-pec-de-ajuste-fiscal-com-foco-na-reducao-de-despesas/",
-     "label": "Brasil 247: Lula define PEC de ajuste fiscal com foco na redução de despesas",
-     "date": "05/12/2026"
+     "url": "https://www.otempo.com.br/politica/governo/2026/12/7/governo-anuncia-novas-medidas-fiscais-com-previsao-de-impacto-de-mais-de-r-78-bilhoes",
+     "label": "O Tempo: Governo anuncia novas medidas fiscais com previsão de impacto de mais de R$ 78 bilhões",
+     "date": "07/12/2026"
     },
     {
-     "url": "https://www.cnnbrasil.com.br/economia/pec-de-ajuste-fiscal-mira-despesas-e-tem-aval-de-lula/",
-     "label": "CNN Brasil: PEC de ajuste fiscal mira despesas e tem aval de Lula",
-     "date": "24/11/2026, 10h02"
+     "url": "https://ohoje.com/2026/12/07/pacote-fiscal-preve-limite-para-gastos-e-aumento-de-impostos-sobre-bancos/",
+     "label": "O Hoje: Pacote fiscal prevê limite para gastos e aumento de impostos sobre bancos",
+     "date": "07/12/2026"
     }
-   ],
-   "card": {
-    "kicker": "ECONOMIA • SÁB 05/12",
-    "title": "PEC do ajuste fiscal",
-    "rows": [
-     [
-      "PEC",
-      "2ª etapa"
-     ],
-     [
-      "CORTE",
-      "30%"
-     ]
-    ]
-   }
+   ]
   },
   {
-   "id": "escolas-civico-militares",
-   "tag": "Justiça",
-   "motif": "justica",
-   "short": "Moraes pede vista no STF",
-   "title": "Moraes pede vista e suspende julgamento do STF sobre escolas cívico-militares de SP",
-   "summary": "Segundo o Brasil 247, o ministro Alexandre de Moraes pediu vista e suspendeu, no plenário virtual do STF, o julgamento sobre a lei paulista das escolas cívico-militares, sancionada em 2024 pelo governador Tarcísio de Freitas (Republicanos).",
-   "meta": "Brasil 247, 05/12, 17h09",
-   "body": [
-    "O relator, Gilmar Mendes, votou por autorizar o modelo com condições, entre elas aulas pedagógicas dadas só por professores civis e proibição de emblemas militares nas escolas. Cristiano Zanin abriu divergência e votou pela inconstitucionalidade integral da lei, por entender que o estado invade a competência da União para legislar sobre diretrizes e bases da educação.",
-    "As ações foram ajuizadas pelo PT e pelo PSOL. O site informa que o número de escolas no regime passou de 265 em 2019 para 1.578 em 2026."
-   ],
-   "pending": "a informação foi confirmada apenas pelo Brasil 247 nesta apuração. O site cita a Folha de S.Paulo ao dizer que a análise pode ser retomada no fim do primeiro trimestre de 2027, mas a data não tem confirmação oficial.",
-   "why": "Enquanto o pedido de vista não for devolvido, a lei segue em vigor e o plenário não tem maioria definida sobre o modelo.",
-   "sources": [
-    {
-     "url": "https://www.brasil247.com/poder/stf-moraes-pede-vista-e-suspende-julgamento-sobre-escolas-civico-militares-em-sp/",
-     "label": "Brasil 247: STF: Moraes pede vista e suspende julgamento sobre escolas cívico-militares em SP",
-     "date": "05/12/2026, 17h09"
-    }
-   ],
-   "card": {
-    "kicker": "STF • SÁB 05/12",
-    "title": "Escolas cívico-militares",
-    "rows": [
-     [
-      "PEDIDO",
-      "vista de Moraes"
-     ],
-     [
-      "RELATOR",
-      "Gilmar Mendes"
-     ],
-     [
-      "DIVERGÊNCIA",
-      "Zanin"
-     ]
-    ]
-   }
-  },
-  {
-   "id": "bitcoin",
+   "id": "impostos",
    "tag": "Economia",
    "motif": "dinheiro",
-   "short": "Bitcoin cai até 20% em um dia",
-   "title": "Bitcoin cai até 20% em um dia e acumula perda semanal maior que a da semana do colapso da FTX",
-   "summary": "Segundo o Brasil 247, o bitcoin caiu de cerca de US$ 52,5 mil na manhã de sexta-feira (4) para menos de US$ 42 mil, queda de até 20%. Neste sábado (5) negociava perto de US$ 44 mil, com recuo de cerca de 26% desde domingo.",
-   "meta": "Brasil 247, 05/12, 12h19",
+   "label": "Impostos",
+   "short": "Pacote prevê mais imposto para bancos e agro",
+   "title": "Pacote prevê CSLL maior para bancos, contribuição de big techs e IR mínimo para grandes produtores",
+   "summary": "Do lado da arrecadação, o pacote prevê elevar a CSLL dos bancos de 20% para 25%, criar uma contribuição para grandes empresas de tecnologia e um Imposto de Renda mínimo de 10% para produtores rurais com renda anual acima de R$ 600 mil, segundo O Hoje.",
+   "meta": "O Hoje e O Tempo, 07/12",
    "body": [
-    "A matéria, que cita RT, CoinMarketCap e Reuters, informa que as liquidações de posições alavancadas somaram quase US$ 2,6 bilhões em 24 horas, mais de 80% delas apostas na alta. O ether caiu quase 11%, e BNB e XRP recuaram cerca de 14% cada.",
-    "O texto atribui o movimento ao temor de investidores de que avanços da inteligência artificial comprometam a segurança de moedas digitais. Na quarta-feira (2), três agências do governo dos EUA divulgaram um alerta sobre o efeito de descobertas recentes de IA em sistemas de criptografia. Na sexta, o Nasdaq-100 caiu quase 3%."
+    "Segundo O Tempo, essas medidas de receita vêm em um projeto de lei apresentado pelo deputado Paulo Pimenta. A reportagem de O Hoje acrescenta redução de benefícios tributários e restrição ao uso de créditos fiscais por empresas. Parte da economia deve ampliar investimentos públicos, principalmente em infraestrutura e no PAC."
    ],
-   "pending": "os números de preço e liquidações vêm do Brasil 247, que cita outras fontes, e não foram conferidos por uma segunda fonte nesta apuração. A relação entre a queda e o temor sobre IA é a explicação apresentada pela matéria.",
-   "why": "Na comparação do site, a perda acumulada na semana superou a da semana do colapso da FTX em 2022, que foi de quase 22%.",
-   "sources": [
-    {
-     "url": "https://www.brasil247.com/mundo/bitcoin-cai-ate-20-em-um-dia-e-acumula-perda-maior-que-na-semana-do-colapso-da-ftx/",
-     "label": "Brasil 247: Bitcoin cai até 20% em um dia e acumula perda maior que na semana do colapso da FTX",
-     "date": "05/12/2026, 12h19"
-    }
-   ],
+   "pending": "a alíquota da contribuição das big techs não foi informada nas reportagens lidas, e as medidas dependem de aprovação do Congresso.",
+   "why": "Taxar setores específicos tende a gerar reação de bancos, empresas de tecnologia e do agro, o que deve pesar na votação.",
    "card": {
-    "kicker": "MERCADO • SÁB 05/12",
-    "title": "Bitcoin em queda",
+    "kicker": "ECONOMIA • SEG 07/12",
+    "title": "Mais impostos",
     "rows": [
      [
-      "QUEDA",
-      "até 20%"
+      "BANCOS (CSLL)",
+      "20% para 25%"
      ],
      [
-      "PREÇO",
-      "~US$ 44 mil"
+      "PRODUTORES",
+      "IR mínimo de 10%"
      ],
      [
-      "LIQUIDAÇÕES",
-      "US$ 2,6 bi"
+      "BIG TECHS",
+      "sem alíquota"
      ]
     ]
-   }
-  },
-  {
-   "id": "nidal-hasan",
-   "tag": "Mundo",
-   "motif": "mundo",
-   "short": "EUA executam Nidal Hasan",
-   "title": "EUA executam por fuzilamento o ex-major Nidal Hasan, condenado pelo ataque em Fort Hood",
-   "summary": "O Brasil 247 informa que o ex-major do Exército americano Nidal Hasan foi executado por fuzilamento na tarde de sábado (5), em Fort Hood, no Texas, depois que a Suprema Corte negou seu recurso na sexta-feira (4).",
-   "meta": "Brasil 247, 05/12; Stars and Stripes, 06/10",
-   "body": [
-    "Hasan foi condenado à morte por um tribunal militar em 2013 pelo ataque de novembro de 2009 em Fort Hood, que matou 13 pessoas e deixou mais de 30 feridas. Segundo o Brasil 247, é o primeiro militar americano fuzilado desde a Segunda Guerra Mundial e a primeira execução do Exército desde 1961.",
-    "Reportagem do Stars and Stripes, publicada em outubro, informava que o Pentágono planejava a execução por fuzilamento, aprovada pelo presidente Donald Trump."
-   ],
-   "pending": "a execução em si foi noticiada apenas pelo Brasil 247 nesta apuração e não teve segunda fonte confirmada. A reportagem de outubro indicava a data de 3 de dezembro, diferente da informada hoje.",
-   "why": "Se confirmada, é a primeira execução do sistema militar dos EUA em mais de seis décadas, segundo as reportagens citadas.",
+   },
    "sources": [
     {
-     "url": "https://www.brasil247.com/mundo/eua-executam-por-fuzilamento-ex-major-nidal-hasan-no-texas/",
-     "label": "Brasil 247: EUA executam por fuzilamento ex-major Nidal Hasan no Texas",
-     "date": "05/12/2026"
+     "url": "https://ohoje.com/2026/12/07/pacote-fiscal-preve-limite-para-gastos-e-aumento-de-impostos-sobre-bancos/",
+     "label": "O Hoje: Pacote fiscal prevê limite para gastos e aumento de impostos sobre bancos",
+     "date": "07/12/2026"
     },
     {
-     "url": "https://www.stripes.com/branches/army/2026-10-06/hasan-firing-squad-execution-23068990.html",
-     "label": "Stars and Stripes: Hasan firing squad execution",
-     "date": "06/10/2026"
+     "url": "https://www.otempo.com.br/politica/governo/2026/12/7/governo-anuncia-novas-medidas-fiscais-com-previsao-de-impacto-de-mais-de-r-78-bilhoes",
+     "label": "O Tempo: Governo anuncia novas medidas fiscais com previsão de impacto de mais de R$ 78 bilhões",
+     "date": "07/12/2026"
     }
-   ],
-   "card": {
-    "kicker": "MUNDO • SÁB 05/12",
-    "title": "Fort Hood, Texas",
-    "rows": [
-     [
-      "MÉTODO",
-      "fuzilamento"
-     ],
-     [
-      "VÍTIMAS",
-      "13 mortos em 2009"
-     ]
-    ]
-   }
+   ]
   },
   {
-   "id": "juiz-de-fora",
-   "tag": "Brasil",
+   "id": "iof",
+   "tag": "Economia",
+   "motif": "dinheiro",
+   "label": "LCI e LCA",
+   "short": "IOF deve alcançar novas aplicações em LCI e LCA",
+   "title": "Governo vai cobrar IOF sobre novas aplicações em LCI e LCA por decreto",
+   "summary": "O governo anunciou um decreto para cobrar IOF sobre novas aplicações em LCI e LCA, hoje isentas para pessoas físicas. Segundo o ministro Dario Durigan, a carga será equivalente a 5% do Imposto de Renda, de acordo com o News Rondônia.",
+   "meta": "News Rondônia, 07/12",
+   "body": [
+    "A cobrança valeria só para operações feitas depois que o decreto entrar em vigor. Os títulos já comprados mantêm as condições atuais. Por ser um tributo regulatório, o IOF pode ser alterado por decreto, sem votação no Congresso."
+   ],
+   "pending": "a alíquota exata ainda será definida, o texto lido não informa a data de vigência e a regulamentação final será elaborada na transição com Trabuco. A notícia foi lida em uma única fonte aberta.",
+   "why": "Quem investe ou pensa em investir em LCI e LCA deve acompanhar a regra final, porque a vantagem desses títulos sobre o CDB depende do imposto.",
+   "card": {
+    "kicker": "ECONOMIA • SEG 07/12",
+    "title": "LCI e LCA",
+    "rows": [
+     [
+      "TRIBUTO",
+      "IOF"
+     ],
+     [
+      "ATINGE",
+      "novas aplicações"
+     ],
+     [
+      "ALÍQUOTA",
+      "a definir"
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://newsrondonia.com.br/politica/2026/12/07/governo-vai-cobrar-iof-sobre-novas-aplicacoes-em-lci-e-lca-por-decreto",
+     "label": "News Rondônia: Governo vai cobrar IOF sobre novas aplicações em LCI e LCA por decreto",
+     "date": "07/12/2026"
+    }
+   ]
+  },
+  {
+   "id": "serieb",
+   "tag": "Esporte",
    "motif": "generico",
-   "short": "Ônibus cai em ribanceira em Juiz de Fora",
-   "title": "Ônibus cai em ribanceira na BR-040, em Juiz de Fora: quatro mortos e 23 feridos",
-   "summary": "Segundo o Brasil 247, que cita o Corpo de Bombeiros, um ônibus da Paraibuna Transportes que seguia de Niterói (RJ) para São João del-Rei (MG) caiu em uma ribanceira na BR-040, em Juiz de Fora, por volta das 3h de sábado (5). Quatro pessoas morreram e 23 ficaram feridas.",
-   "meta": "Brasil 247, 05/12",
+   "label": "Brasileirão",
+   "short": "Botafogo e Inter caem para a Série B",
+   "title": "Brasileirão termina com Botafogo e Internacional rebaixados para a Série B",
+   "summary": "A última rodada do Brasileirão, na quarta-feira (2), confirmou o rebaixamento de Botafogo e Internacional. O Botafogo perdeu por 4 a 0 para o Santos, e o Inter, por 3 a 2 para o Cruzeiro, segundo O Povo.",
+   "meta": "O Povo, Isto É e O Hoje, 03/12",
    "body": [
-    "O acidente ocorreu no km 791, no bairro Vale dos Lírios, e o veículo parou na Avenida Vereador Raymundo Hargreaves. Os feridos foram levados pelo Samu ao Hospital de Pronto Socorro e à UPA Norte, com traumatismo craniano, fraturas nos braços e ferimentos na cabeça.",
-    "A empresa lamentou o ocorrido, disse ter mobilizado equipes para atender vítimas e familiares e afirmou colaborar com as investigações."
+    "O Botafogo terminou em 17º, com 43 pontos, e o Inter em 18º. O Grêmio venceu o Mirassol por 1 a 0 e escapou da queda com 44 pontos, o mesmo total do Mirassol. Remo e Chapecoense, 19º e 20º, também caíram, segundo O Povo e a Isto É. O Flamengo já havia sido campeão."
    ],
-   "pending": "a causa do acidente está sob investigação e a identificação das vítimas seguia em andamento na manhã de sábado. A matéria cita 26 passageiros mais o motorista em um trecho e 27 ocupantes em outro, sem explicar a diferença. Os números vêm do Brasil 247, sem segunda fonte nesta apuração.",
-   "why": "O balanço de mortos e feridos pode mudar conforme as vítimas forem identificadas e o estado de saúde dos feridos for atualizado.",
-   "sources": [
-    {
-     "url": "https://www.brasil247.com/sudeste/quatro-morrem-e-23-ficam-feridos-apos-onibus-cair-em-ribanceira-em-juiz-de-fora/",
-     "label": "Brasil 247: Quatro morrem e 23 ficam feridos após ônibus cair em ribanceira em Juiz de Fora",
-     "date": "05/12/2026"
-    }
-   ],
+   "pending": "as fontes divergem sobre as vagas continentais de 2027 (por exemplo, o Santos aparece na fase prévia da Libertadores em uma delas e não em outra), por isso a lista de vagas não é repetida aqui.",
+   "why": "Botafogo e Inter disputam a Série B em 2027, e a temporada seguinte começa com a corrida pelas vagas internacionais já definida.",
    "card": {
-    "kicker": "BRASIL • SÁB 05/12",
-    "title": "BR-040, Juiz de Fora",
+    "kicker": "ESPORTE • QUA 02/12",
+    "title": "Série B em 2027",
     "rows": [
      [
-      "MORTOS",
-      "4"
+      "SANTOS",
+      "4 x 0 Botafogo"
      ],
      [
-      "FERIDOS",
-      "23"
+      "CRUZEIRO",
+      "3 x 2 Inter"
      ],
      [
-      "LOCAL",
-      "km 791"
+      "GRÊMIO",
+      "1 x 0 Mirassol"
      ]
     ]
-   }
+   },
+   "sources": [
+    {
+     "url": "https://www.opovo.com.br/esportes/2026/12/03/brasileirao-inter-e-rebaixado-e-botafogo-cai-pela-quarta-vez.html",
+     "label": "O Povo: Brasileirão: Inter é rebaixado e Botafogo cai pela quarta vez",
+     "date": "03/12/2026"
+    },
+    {
+     "url": "https://istoe.com.br/botafogo-internacional-rebaixados-serie-b-2027",
+     "label": "Isto É: Botafogo e Internacional são rebaixados à Série B em noite dramática",
+     "date": "03/12/2026"
+    },
+    {
+     "url": "https://ohoje.com/2026/12/03/brasileirao-termina-com-quedas-de-botafogo-e-inter-e-definicao-de-vagas-continentais/",
+     "label": "O Hoje: Brasileirão termina com quedas de Botafogo e Inter e definição de vagas continentais",
+     "date": "03/12/2026"
+    }
+   ]
   }
  ]
 }

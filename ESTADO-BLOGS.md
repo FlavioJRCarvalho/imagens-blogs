@@ -45,3 +45,11 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 - Bola na Rede: sem jogo do Brasileirão confirmado como encerrado pelas ferramentas; nada publicado.
 - Tarefas agendadas reativadas; param se o PC desligar (device_absent).
 - Panorama: publicado Plantão 05/12 noite (https://panoramabrasilhoje.blogspot.com/2026/12/plantao-de-noticias-do-dia-0512-edicao_02123169891.html), imagens fdcc727, html 6867229. Fonte principal Brasil 247 (Agência Brasil só devolveu cache de 26/10); PEC com 2ª fonte CNN Brasil (24/11), Hasan com Stars and Stripes (06/10). Sobrou rascunho vazio "(Sem título)" no Blogger.
+
+## 07/12/2026 (noite)
+- Panorama: publicado Plantão 07/12 noite (https://panoramabrasilhoje.blogspot.com/2026/12/plantao-de-noticias-do-dia-0712-edicao.html), 4 itens (pacote fiscal, impostos, IOF LCI/LCA, Brasileirão). Fontes: O Tempo, O Hoje, News Rondônia (IOF: fonte única), O Povo, Isto É. Agência Brasil via WebFetch só devolve cache de 26/10: não usar. Imagens ca4ec95, html 05c4fa3.
+- Bola na Rede: FALHA CORRIGIDA: a 38ª rodada (02/12, Botafogo e Inter rebaixados) não tinha post (em 05/12 eu havia registrado "sem jogo"; o Brasileirão acabou em 02/12). Publicado https://bolanaredebrfutebol.blogspot.com/2026/12/brasileirao-botafogo-e-inter-sao.html (capa matchcover Cruzeiro 3x2 Inter; tabela de resultados e vagas marcadas "a confirmar"). Imagem fbaed1e, html 0d7a2e5.
+- Lucro Zen: publicado "Compras de Natal" (https://lucrozen.blogspot.com/2026/12/compras-de-natal-como-planejar-o.html). Fontes: CDC (Planalto), Procon-SP via Isto É Dinheiro (26/12/2024), Idec (2020/2021). Imagem 37026de, html 16dac48. Links internos conferidos no feed.
+- AdSense: todos os sites "Preparando"; fk3dprints.com.br com ads.txt "Autorizado" (última atualização 30/11). fk3d no ar (home, produtos, contato, termos, trocas e robots com status 200; ads.txt correto). Nada alterado.
+- Tarefas agendadas (Plantão noite, Vigia fk3d, Bola na Rede, Lucro Zen) continuam DESLIGADAS por device_absent; não religadas nesta rodada (pedido "atualize tudo" não nomeou as tarefas).
+- Universo 3D: não verificado nesta rodada.

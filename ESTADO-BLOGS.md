@@ -53,3 +53,5 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 - AdSense: todos os sites "Preparando"; fk3dprints.com.br com ads.txt "Autorizado" (última atualização 30/11). fk3d no ar (home, produtos, contato, termos, trocas e robots com status 200; ads.txt correto). Nada alterado.
 - Tarefas agendadas (Plantão noite, Vigia fk3d, Bola na Rede, Lucro Zen) continuam DESLIGADAS por device_absent; não religadas nesta rodada (pedido "atualize tudo" não nomeou as tarefas).
 - Universo 3D: não verificado nesta rodada.
+- 07/12 (noite, depois): 4 tarefas religadas (Plantão noite, Vigia fk3d, Bola na Rede, Lucro Zen) a pedido do Flavio ("pode atualizar agora"); param se o PC desligar.
+- Universo 3D: publicado "Superextrusão na impressão 3D" (https://universo3dprints.blogspot.com/2026/12/superextrusao-na-impressao-3d-por-que.html). Fontes: All3DP, Prusa (extrusion multiplier), Wevolver. Capa própria (pilha de camadas com bico), imagem 6fea5c7, html 16e1dd2. Marcadores: Impressão 3D, Problemas de impressão, Calibração. Último post antes: 28/11.

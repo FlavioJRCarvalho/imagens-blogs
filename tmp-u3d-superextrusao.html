@@ -1,0 +1,83 @@
+<p><strong>Superextrusão é quando a impressora 3D joga mais plástico do que o necessário, e a peça sai com camadas grossas, bolinhas, fios e medidas maiores que as do projeto.</strong> As causas mais comuns são o fluxo (multiplicador de extrusão) alto demais, a temperatura acima do ideal e o diâmetro do filamento configurado errado no fatiador. Neste guia você vê como reconhecer o problema e quais ajustes testar, na ordem certa.</p>
+
+<div style="text-align:center;margin:18px 0;"><img src="https://cdn.jsdelivr.net/gh/FlavioJRCarvalho/imagens-blogs@6fea5c76abbb0c5d0de362917e8047fce3340ad6/2026-12-07-universo3d-superextrusao.jpg" alt="Ilustração de uma pilha de camadas impressas em 3D com camadas do meio mais largas que o contorno ideal, representando superextrusão" style="max-width:100%;height:auto;border-radius:8px;"></div>
+
+<h2>O que é superextrusão e como reconhecer</h2>
+<p>Segundo o All3DP e o Wevolver, os sinais mais comuns são peças com dimensões imprecisas, camadas que escorrem ou "caem", blobs (bolinhas de plástico), stringing (fios entre partes) e, em casos graves, travamentos e entupimento do bico. A Prusa descreve ainda excesso de material, que deixa marcas nas camadas de baixo e acúmulo nas camadas de cima, e uma superfície superior irregular.</p>
+<ul>
+<li>Peças que não encaixam porque ficaram um pouco maiores que o projeto.</li>
+<li>Paredes mais grossas do que deveriam, com cantos arredondados e acúmulo de plástico.</li>
+<li>Bolinhas e fios, parecidos com os de <a href="https://universo3dprints.blogspot.com/2026/11/blobs-e-zits-na-impressao-3d-por-que.html">blobs e zits</a> e de <a href="https://universo3dprints.blogspot.com/2026/11/stringing-na-impressao-3d-por-que-saem.html">stringing</a>.</li>
+</ul>
+<p>O contrário, falta de plástico, é a <a href="https://universo3dprints.blogspot.com/2026/11/subextrusao-na-impressao-3d-causas.html">subextrusão</a>. Se o problema é só a base alargada, veja <a href="https://universo3dprints.blogspot.com/2026/11/pe-de-elefante-na-impressao-3d-por-que.html">pé de elefante</a>.</p>
+
+<h2>Por que acontece</h2>
+<div style="overflow-x:auto;">
+<table style="width:100%;border-collapse:collapse;color:#ffffff;">
+<thead><tr style="background:#0e7490;color:#ffffff;"><th style="padding:10px;text-align:left;">Causa</th><th style="padding:10px;text-align:left;">O que ocorre</th><th style="padding:10px;text-align:left;">O que testar</th></tr></thead>
+<tbody>
+<tr style="background:#13263d;"><td style="padding:10px;">Fluxo (multiplicador de extrusão) alto</td><td style="padding:10px;">O bico extruda mais plástico do que o fatiador previu (All3DP, Prusa).</td><td style="padding:10px;">Reduzir em passos pequenos e comparar.</td></tr>
+<tr style="background:#13263d;"><td style="padding:10px;">Temperatura alta</td><td style="padding:10px;">O plástico fica pouco viscoso e escorre sem controle (All3DP, Wevolver).</td><td style="padding:10px;">Baixar em passos de até 5 °C.</td></tr>
+<tr style="background:#13263d;"><td style="padding:10px;">Diâmetro do filamento errado</td><td style="padding:10px;">Se o fatiador assume um diâmetro menor que o real, a taxa de extrusão sai maior (All3DP, Wevolver).</td><td style="padding:10px;">Conferir o carretel e medir com paquímetro.</td></tr>
+<tr style="background:#13263d;"><td style="padding:10px;">Bico desgastado</td><td style="padding:10px;">Com o uso, a ponta alarga e sai mais material (All3DP).</td><td style="padding:10px;">Trocar o bico.</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>Como diagnosticar antes de mexer em tudo</h2>
+<ol>
+<li><strong>Confirme o sintoma.</strong> Meça uma peça simples, como um cubo, e compare com o tamanho do projeto.</li>
+<li><strong>Mude uma coisa por vez</strong> e anote o que mudou, para saber o que resolveu.</li>
+<li><strong>Use sempre o mesmo modelo de teste</strong> para comparar o antes e o depois.</li>
+</ol>
+
+<h2>Como corrigir, na ordem certa</h2>
+<h3>1. Confira o diâmetro do filamento</h3>
+<p>É o ajuste mais simples. Os diâmetros comuns são 1,75 mm, 2,85 mm e 3 mm, e o valor está na caixa ou no carretel. O Wevolver sugere, se o problema continuar, medir o filamento com paquímetro em vários pontos ao longo de cerca de 50 cm e usar a média no fatiador, por exemplo 1,74 mm em vez de 1,75 mm.</p>
+<h3>2. Ajuste o fluxo (multiplicador de extrusão)</h3>
+<p>O valor padrão é 1, ou 100%. O All3DP recomenda reduzir em passos de 2,5% quando as camadas ficam anormalmente grossas, e o Wevolver cita passos de 2,5% a 5%. No Cura, a opção se chama "Flow". A Prusa diz que ajustes não são necessários em impressoras novas de fábrica, mas o valor ideal pode mudar conforme material, cor e até a bobina, com valores comuns entre 0,9 e 1,1.</p>
+<p>Para calibrar com mais precisão, a Prusa descreve um método com um cubo de teste: fatie no modo vaso (<em>spiral vase</em>), meça a espessura da parede em pelo menos três pontos, calcule a média e divida 0,45 por ela, que é o novo multiplicador. A própria Prusa avisa que paquímetros baratos podem não ser precisos o bastante para medir uma parede única.</p>
+<h3>3. Reduza a temperatura</h3>
+<p>Temperatura alta demais deixa o plástico escorrer. O All3DP e o Wevolver indicam passos de até 5 °C, sem baixar demais para não causar subextrusão. Use a faixa do fabricante e, se quiser achar o ponto certo, uma torre de temperatura (<em>temperature tower</em>). O Wevolver cita como faixas típicas PLA de 190 a 220 °C, PETG de 210 a 250 °C e ABS de 230 a 260 °C, mas siga a indicação do seu filamento. Veja as diferenças entre materiais em <a href="https://universo3dprints.blogspot.com/2026/10/pla-petg-ou-abs-qual-filamento-usar-na.html">PLA, PETG, ABS, ASA ou TPU</a>.</p>
+<h3>4. Verifique o bico</h3>
+<p>O All3DP explica que bicos desgastados ficam com a ponta mais larga e extrudam mais material. O desgaste vem de filamentos abrasivos, como os que brilham no escuro, e de batidas na mesa durante o nivelamento, e os bicos de latão desgastam mais rápido que os de aço endurecido. Se o bico está sujo ou parcialmente entupido, veja <a href="https://universo3dprints.blogspot.com/2026/11/bico-entupido-na-impressora-3d-como.html">como desentupir</a>.</p>
+<h3>5. Revise a primeira camada</h3>
+<p>Uma altura do bico errada também esmaga o plástico. Veja <a href="https://universo3dprints.blogspot.com/2026/11/primeira-camada-na-impressao-3d-como.html">como calibrar a primeira camada</a>.</p>
+
+<h2>Como evitar no dia a dia</h2>
+<ul>
+<li>Use filamentos de boa qualidade, com diâmetro consistente (Wevolver).</li>
+<li>Faça manutenção regular de bico, engrenagem do extrusor e correias.</li>
+<li>Confira o perfil do fatiador ao trocar de marca, cor ou material.</li>
+</ul>
+
+<p>Se você precisa de uma peça com medidas exatas e não quer passar por tentativa e erro, veja <a href="https://universo3dprints.blogspot.com/2026/10/como-pedir-uma-peca-impressa-em-3d-sob.html">como pedir uma peça impressa em 3D sob medida</a>.</p>
+
+<h2>Perguntas frequentes</h2>
+<h3>Superextrusão e subextrusão são o mesmo problema?</h3>
+<p>Não. Na superextrusão sai plástico demais, e na subextrusão sai de menos. Os sintomas e os ajustes são opostos.</p>
+<h3>Preciso calibrar o fluxo em toda impressora?</h3>
+<p>Segundo a Prusa, não é necessário em impressoras novas de fábrica, mas pode variar por material, cor e bobina. Só vale ajustar se aparecer o sintoma.</p>
+<h3>Qual o melhor valor de fluxo?</h3>
+<p>Não existe um valor único. O padrão é 100%, e a Prusa cita valores comuns entre 0,9 e 1,1. Ajuste em passos pequenos e compare.</p>
+<h3>Baixar a temperatura sempre resolve?</h3>
+<p>Ajuda quando o plástico está escorrendo, mas, se baixar demais, pode causar subextrusão. Mude de pouco em pouco.</p>
+<h3>Superextrusão pode entupir o bico?</h3>
+<p>Segundo o Wevolver, se não for tratada, pode levar ao entupimento do bico.</p>
+
+<p>Fontes: <a href="https://all3dp.com/2/over-extrusion-3d-printing-tips-and-tricks-to-solve-it/" target="_blank" rel="noopener">All3DP: Over-Extrusion in 3D Printing: Tips and Tricks to Solve It</a> · <a href="https://help.prusa3d.com/en/article/extrusion-multiplier-calibration_2257" target="_blank" rel="noopener">Prusa Knowledge Base: Extrusion multiplier calibration</a> · <a href="https://wevolver.com/article/over-extrusion" target="_blank" rel="noopener">Wevolver: Over Extrusion</a>. Páginas consultadas em 07/12/2026.</p>
+
+<div style="margin:32px 0;padding:22px 20px;border-radius:14px;background:#0f1b2d;color:#ffffff;font-family:Arial,Helvetica,sans-serif;text-align:center;border:2px solid #1fb6ff;"><div style="font-size:20px;font-weight:bold;margin-bottom:8px;">Não tem impressora 3D ou precisa de uma peça sob medida?</div><div style="font-size:15px;line-height:1.5;color:#cfe3f5;margin-bottom:18px;">A <strong style="color:#ffffff;">FK3D Prints</strong> imprime peças personalizadas para você: reposição de peças quebradas, suportes, organizadores, presentes e projetos sob encomenda.</div><a href="https://fk3dprints.com.br/?utm_source=universo3dprints&utm_medium=blog&utm_campaign=orcamento-superextrusao" target="_blank" rel="noopener" style="display:inline-block;padding:13px 26px;border-radius:30px;background:#1fb6ff;color:#0f1b2d;font-weight:bold;font-size:16px;text-decoration:none;">Peça seu orçamento →</a></div>
+
+<p><em>Conteúdo informativo. Siga sempre o manual do fabricante e as normas de segurança da sua impressora e dos materiais.</em></p>
+
+<div id="fk3d-assinatura" style="border-top:1px solid #d0d7de; margin-top:32px; padding-top:16px; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; overflow:hidden;">
+  <a href="https://fk3dprints.com.br/?utm_source=universo3dprints&utm_medium=blog&utm_campaign=assinatura" target="_blank" rel="noopener"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiUko8oQFxjE_SOXU__7A4Bnw3Tu7d-cmwRVhf-SBCqn6SJXQV_aBLtngX6-OvgFcTPJ172l-vSANT99FK-l8VPQVdVi4nbN33rnbVC802Becx-4EIrLBncpzpPbTLpkHRBISFLYcdhx48axTcjcLWyahXYX9B8qyELlOymKwNmUEp8gio/s200/Captura_de_tela_2026-10-08_223740-removebg-preview.png" alt="Logo FK3D Prints" width="90" height="96" style="float:left; margin:0 16px 8px 0;"></a>
+  <p><strong>FK3D Prints: impressão 3D sob demanda</strong></p>
+  <p>
+    &rarr; <a href="https://fk3dprints.com.br/?utm_source=universo3dprints&utm_medium=blog&utm_campaign=assinatura" target="_blank" rel="noopener">Site oficial: fk3dprints.com.br</a><br>
+    &rarr; <a href="https://shopee.com.br/fkimpressoes3d" target="_blank" rel="noopener">Nossa loja na Shopee</a><br>
+    &rarr; <a href="https://www.instagram.com/fknegociosdigitais" target="_blank" rel="noopener">Siga no Instagram</a>
+  </p>
+</div>
+<div class="blogger-post-footer">“Obrigado por acompanhar o Universo 3D Prints!”.</div>

@@ -62,3 +62,9 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 - 5 posts migrados para o Lucro Zen: Método 50-30-20 (pouco salário), Calcular custos renda extra, Renda extra fim de ano, Bets e dívidas, Orçamento 50-30-20 endividado.
 - Regra permanente: Lucro Zen sempre com link para o YouTube Dinheiro Sem Máscara: https://www.youtube.com/@DinheiroSemMascara26 (já no menu do blog; incluir também no texto dos posts novos).
 - Dica técnica: javascript_tool usa action=javascript_exec + text; window.name leva dados entre blogspot e blogger.com na mesma aba.
+
+## 08/12/2026 (noite) — Bloco Dinheiro Sem Máscara sob a assinatura FK3D (Lucro Zen)
+- Gadget HTML/JavaScript "Assinatura YouTube" (Layout > Menu lateral parte inferior, oculto) insere `#dsm-assinatura` logo após `#fk3d-assinatura` em todos os posts: logo do canal (yt3 avatar), título em negrito e "→ Assista no YouTube: @DinheiroSemMascara26" (https://www.youtube.com/@DinheiroSemMascara26).
+- Vale para posts antigos e novos automaticamente; novos posts só precisam manter o bloco `#fk3d-assinatura`.
+- Verificado ao vivo em /2026/12/metodo-50-30-20-para-quem-ganha-pouco.html.
+- Observação: o logo da FK3D é escuro e quase some no tema escuro do Lucro Zen.

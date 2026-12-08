@@ -56,3 +56,9 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 - 07/12 (noite, depois): 4 tarefas religadas (Plantão noite, Vigia fk3d, Bola na Rede, Lucro Zen) a pedido do Flavio ("pode atualizar agora"); param se o PC desligar.
 - Universo 3D: publicado "Superextrusão na impressão 3D" (https://universo3dprints.blogspot.com/2026/12/superextrusao-na-impressao-3d-por-que.html). Fontes: All3DP, Prusa (extrusion multiplier), Wevolver. Capa própria (pilha de camadas com bico), imagem 6fea5c7, html 16e1dd2. Marcadores: Impressão 3D, Problemas de impressão, Calibração. Último post antes: 28/11.
 - 07/12 (rodada automática Bola na Rede): NÃO publicado. Já existe post de hoje no blog (38ª rodada, Botafogo e Inter rebaixados, publicado em 07/12) e o Brasileirão terminou em 02/12; sem outro jogo de destaque encerrado hoje. Lista do blog não reconferida pelo navegador nesta rodada (confiei no registro acima).
+
+## 08/12/2026 (noite) — Fusão Saindo do Vermelho -> Lucro Zen
+- Blog Saindo do Vermelho (id 7482279429870823482) EXCLUÍDO a pedido do Flavio (restaurável por 90 dias).
+- 5 posts migrados para o Lucro Zen: Método 50-30-20 (pouco salário), Calcular custos renda extra, Renda extra fim de ano, Bets e dívidas, Orçamento 50-30-20 endividado.
+- Regra permanente: Lucro Zen sempre com link para o YouTube Dinheiro Sem Máscara: https://www.youtube.com/@DinheiroSemMascara26 (já no menu do blog; incluir também no texto dos posts novos).
+- Dica técnica: javascript_tool usa action=javascript_exec + text; window.name leva dados entre blogspot e blogger.com na mesma aba.

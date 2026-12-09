@@ -75,3 +75,8 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 - Bola na Rede: sem jogo (Brasileirão acabou em 02/12), nada publicado. Universo 3D: último post 07/12.
 - As 4 tarefas agendadas estão DESLIGADAS (nenhuma habilitada); não religadas (aguardando pedido do Flavio).
 - Dica: título e marcadores só salvam com teclado real; clique em coordenada falha se a página mexer: tirar screenshot antes. Marcadores: clique (680,202) com painel recolhido.
+
+## 09/12/2026 (noite) — Bola na Rede PAUSADO
+- Decisão do Flavio após análise: Bola na Rede (blogId 6271299256997450520) PAUSADO, sem apagar. Tarefa agendada desligada e NÃO religar. Blog fica no ar com 50 posts.
+- Dados na hora da decisão: 250 visualizações no total, 48 no último mês, 4 na última semana, 19 de 50 posts com zero visualizações, 0 seguidores. Brasileirão acabou em 02/12.
+- Reavaliar em fevereiro de 2027: só reativar com formato novo (tabela/calculadora/ranking) e meta de 300 visualizações/mês em 60 dias.

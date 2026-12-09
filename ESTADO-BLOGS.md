@@ -68,3 +68,10 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 - Vale para posts antigos e novos automaticamente; novos posts só precisam manter o bloco `#fk3d-assinatura`.
 - Verificado ao vivo em /2026/12/metodo-50-30-20-para-quem-ganha-pouco.html.
 - Observação: o logo da FK3D é escuro e quase some no tema escuro do Lucro Zen.
+
+## 09/12/2026 (noite)
+- Panorama: publicado Plantão 09/12 noite, curto (3 itens: dólar/Ibovespa, Fed, Copom): https://panoramabrasilhoje.blogspot.com/2026/12/plantao-de-noticias-do-dia-0912-edicao.html. Fontes: Metrópoles e Diário do Comércio (Ibovespa e votação do Fed: fonte única, dito no texto). Resultado do Copom NÃO confirmado (matérias saíram antes do anúncio). Sem Plantão em 08/12. Imagens 2026-12-09-*, html edb2829.
+- Lucro Zen: publicado "Dólar: por que sobe e desce e o que muda no seu bolso" (https://lucrozen.blogspot.com/2026/12/dolar-por-que-sobe-e-desce-e-o-que-muda.html). Fontes Metrópoles, Diário do Comércio, Serasa, Gorila. Capa 39be126, html 9667c35. Marcadores Câmbio, Educação financeira, Inflação.
+- Bola na Rede: sem jogo (Brasileirão acabou em 02/12), nada publicado. Universo 3D: último post 07/12.
+- As 4 tarefas agendadas estão DESLIGADAS (nenhuma habilitada); não religadas (aguardando pedido do Flavio).
+- Dica: título e marcadores só salvam com teclado real; clique em coordenada falha se a página mexer: tirar screenshot antes. Marcadores: clique (680,202) com painel recolhido.

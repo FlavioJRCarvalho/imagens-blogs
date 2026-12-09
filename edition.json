@@ -1,193 +1,153 @@
 {
- "date": "07/12/2026",
- "date_long": "7 de dezembro de 2026",
- "weekday": "segunda-feira",
+ "date": "09/12/2026",
+ "date_long": "9 de dezembro de 2026",
+ "weekday": "quarta-feira",
  "edition": "da noite",
- "time": "20h",
+ "time": "21h",
  "slug": "noite",
- "prefix": "2026-12-07-noite-",
- "label_cover": "EDIÇÃO DA NOITE • 07/12",
- "commit": "ca4ec95cd2140141c492cb955ca5046957edfe16",
- "cover_headline": "Pacote fiscal de R$ 78 bi|e IOF sobre LCI e LCA",
+ "prefix": "2026-12-09-noite-",
+ "label_cover": "EDIÇÃO DA NOITE • 09/12",
+ "commit": "70246a727e797aad53de4c74b9a0510643ac8d5e",
+ "cover_headline": "Dólar cai a R$ 5,68|e Fed sobe juros nos EUA",
  "prev": {
-  "url": "https://panoramabrasilhoje.blogspot.com/2026/12/plantao-de-noticias-do-dia-0512-edicao_02123169891.html",
-  "label": "edição da noite de 05/12"
+  "url": "https://panoramabrasilhoje.blogspot.com/2026/12/plantao-de-noticias-do-dia-0712-edicao.html",
+  "label": "edição da noite de 07/12"
  },
  "items": [
   {
-   "id": "pacote",
+   "id": "dolar",
    "tag": "Economia",
    "motif": "dinheiro",
-   "label": "Pacote fiscal",
-   "short": "Governo anuncia pacote fiscal de R$ 78,4 bi",
-   "title": "Governo apresenta pacote fiscal com impacto de R$ 78,4 bilhões em 2027",
-   "summary": "O governo federal apresentou nesta segunda-feira (7) um pacote fiscal com impacto previsto de R$ 78,4 bilhões em 2027 e R$ 297,8 bilhões em quatro anos. A medida central é uma PEC que limita o crescimento real das despesas a 1,8% ao ano quando a dívida estiver em alta, segundo O Tempo e O Hoje.",
-   "meta": "O Tempo e O Hoje, 07/12",
+   "label": "Dólar",
+   "short": "Dólar cai a R$ 5,68 e Ibovespa sobe 0,23%",
+   "title": "Dólar fecha a R$ 5,68, e Ibovespa sobe 0,23% na véspera de decisões de juros",
+   "summary": "O dólar fechou a quarta-feira (9) em queda de cerca de 0,7%, a R$ 5,68, ante R$ 5,72 na terça-feira (8), segundo Metrópoles e Diário do Comércio. O Ibovespa subiu 0,23% e fechou aos 168.112 pontos, dado informado pelo Diário do Comércio.",
+   "meta": "Metrópoles e Diário do Comércio, 09/12",
    "body": [
-    "O anúncio foi feito em coletiva com o ministro da Fazenda, Dario Durigan, e o do Planejamento, Bruno Moretti, com a presença de Luiz Carlos Trabuco, apresentado como futuro chefe da Fazenda, e do deputado Paulo Pimenta, líder do governo na Câmara. O pacote reúne uma PEC, um projeto de lei e um decreto.",
-    "Pelo texto, Saúde e Educação ficam fora do limite de 1,8%. Também estão previstos corte de até 30% do custeio de emendas parlamentares e dos fundos Partidário e Eleitoral, acionado por gatilhos, combate a fraudes em benefícios e limite para supersalários. Segundo o governo, não haverá mudança nas regras nem nos valores de aposentadorias e do BPC."
+    "Segundo o Diário do Comércio, o Ibovespa chegou a subir 1,09% na máxima do dia, aos 169.547 pontos. Os juros futuros recuaram: o contrato com vencimento em janeiro de 2029 caiu para 13,78% e o de janeiro de 2035, para 14,35%.",
+    "O Metrópoles lembra que o pacote fiscal do governo, apresentado na segunda-feira (7), prevê economia de R$ 100 bilhões no gasto primário em 2027 (R$ 78,4 bilhões em corte de despesas e R$ 22 bilhões em arrecadação) e ainda precisa passar pelo Congresso."
    ],
-   "pending": "as medidas dependem de aprovação do Congresso, e as reportagens lidas não informam prazos de envio nem de votação. O Tempo afirma que Lula busca aprovar o pacote antes do fim da atual legislatura.",
-   "why": "Com a PEC, o debate passa a ser no Congresso, onde o governo precisa de votos para aprovar corte de gastos e aumento de impostos ao mesmo tempo.",
+   "pending": "o fechamento do Ibovespa vem de uma única fonte (Diário do Comércio); o Metrópoles não informa o índice.",
+   "why": "Dólar mais baixo costuma aliviar preços de importados e combustíveis, mas o movimento do dia dependeu da expectativa por juros no Brasil e nos EUA, e pode mudar.",
    "card": {
-    "kicker": "ECONOMIA • SEG 07/12",
-    "title": "Pacote fiscal",
+    "kicker": "ECONOMIA • QUA 09/12",
+    "title": "Mercado fecha",
     "rows": [
      [
-      "EM 2027",
-      "R$ 78,4 bi"
+      "DÓLAR",
+      "R$ 5,68"
      ],
      [
-      "4 ANOS",
-      "R$ 297,8 bi"
+      "IBOVESPA",
+      "+0,23%"
+     ],
+     [
+      "PONTOS",
+      "168.112"
      ]
     ]
    },
    "sources": [
     {
-     "url": "https://www.otempo.com.br/politica/governo/2026/12/7/governo-anuncia-novas-medidas-fiscais-com-previsao-de-impacto-de-mais-de-r-78-bilhoes",
-     "label": "O Tempo: Governo anuncia novas medidas fiscais com previsão de impacto de mais de R$ 78 bilhões",
-     "date": "07/12/2026"
+     "url": "https://www.metropoles.com/brasil/dolar-tem-queda-e-fecha-a-r-568-de-olho-em-ajuste-fiscal-e-juros",
+     "label": "Metrópoles: Dólar tem queda e fecha a R$ 5,68 de olho em ajuste fiscal e juros",
+     "date": "09/12/2026"
     },
     {
-     "url": "https://ohoje.com/2026/12/07/pacote-fiscal-preve-limite-para-gastos-e-aumento-de-impostos-sobre-bancos/",
-     "label": "O Hoje: Pacote fiscal prevê limite para gastos e aumento de impostos sobre bancos",
-     "date": "07/12/2026"
+     "url": "https://diariodocomercio.com.br/financas/dolar-queda-alta-juros-eua",
+     "label": "Diário do Comércio: Dólar cai a R$ 5,68 e Ibovespa sobe em dia de alta dos juros nos EUA e à espera do Copom",
+     "date": "09/12/2026"
     }
    ]
   },
   {
-   "id": "impostos",
-   "tag": "Economia",
+   "id": "fed",
+   "tag": "Mundo",
    "motif": "dinheiro",
-   "label": "Impostos",
-   "short": "Pacote prevê mais imposto para bancos e agro",
-   "title": "Pacote prevê CSLL maior para bancos, contribuição de big techs e IR mínimo para grandes produtores",
-   "summary": "Do lado da arrecadação, o pacote prevê elevar a CSLL dos bancos de 20% para 25%, criar uma contribuição para grandes empresas de tecnologia e um Imposto de Renda mínimo de 10% para produtores rurais com renda anual acima de R$ 600 mil, segundo O Hoje.",
-   "meta": "O Hoje e O Tempo, 07/12",
+   "label": "Fed",
+   "short": "Fed eleva juros dos EUA para 4% a 4,25%",
+   "title": "Fed eleva juros dos EUA em 0,25 ponto, para a faixa de 4% a 4,25% ao ano",
+   "summary": "O banco central dos Estados Unidos (Fed) elevou a taxa básica em 0,25 ponto percentual, para a faixa de 4% a 4,25% ao ano, nesta quarta-feira (9). A alta já era esperada pelo mercado, segundo Metrópoles e Diário do Comércio.",
+   "meta": "Metrópoles e Diário do Comércio, 09/12",
    "body": [
-    "Segundo O Tempo, essas medidas de receita vêm em um projeto de lei apresentado pelo deputado Paulo Pimenta. A reportagem de O Hoje acrescenta redução de benefícios tributários e restrição ao uso de créditos fiscais por empresas. Parte da economia deve ampliar investimentos públicos, principalmente em infraestrutura e no PAC."
+    "O Diário do Comércio informa que a decisão foi unânime, com 12 votos, e cita o índice PCE, o preferido do Fed, que subiu 3,8% em 12 meses até outubro.",
+    "Em Wall Street, o S&P 500 caiu 0,46%, o Dow Jones ficou praticamente estável (-0,01%) e o Nasdaq subiu 0,16%, segundo o mesmo veículo."
    ],
-   "pending": "a alíquota da contribuição das big techs não foi informada nas reportagens lidas, e as medidas dependem de aprovação do Congresso.",
-   "why": "Taxar setores específicos tende a gerar reação de bancos, empresas de tecnologia e do agro, o que deve pesar na votação.",
+   "pending": "os números da votação e do PCE vêm de uma única fonte (Diário do Comércio).",
+   "why": "Juros mais altos nos EUA tendem a atrair dinheiro para lá e pressionar o dólar frente ao real. Nesta quarta isso não aconteceu, porque a alta já estava no preço.",
    "card": {
-    "kicker": "ECONOMIA • SEG 07/12",
-    "title": "Mais impostos",
+    "kicker": "MUNDO • QUA 09/12",
+    "title": "Fed sobe juros",
     "rows": [
      [
-      "BANCOS (CSLL)",
-      "20% para 25%"
+      "ALTA",
+      "0,25 p.p."
      ],
      [
-      "PRODUTORES",
-      "IR mínimo de 10%"
+      "NOVA FAIXA",
+      "4% a 4,25%"
      ],
      [
-      "BIG TECHS",
-      "sem alíquota"
+      "PCE 12M",
+      "3,8%"
      ]
     ]
    },
    "sources": [
     {
-     "url": "https://ohoje.com/2026/12/07/pacote-fiscal-preve-limite-para-gastos-e-aumento-de-impostos-sobre-bancos/",
-     "label": "O Hoje: Pacote fiscal prevê limite para gastos e aumento de impostos sobre bancos",
-     "date": "07/12/2026"
+     "url": "https://www.metropoles.com/brasil/dolar-tem-queda-e-fecha-a-r-568-de-olho-em-ajuste-fiscal-e-juros",
+     "label": "Metrópoles: Dólar tem queda e fecha a R$ 5,68 de olho em ajuste fiscal e juros",
+     "date": "09/12/2026"
     },
     {
-     "url": "https://www.otempo.com.br/politica/governo/2026/12/7/governo-anuncia-novas-medidas-fiscais-com-previsao-de-impacto-de-mais-de-r-78-bilhoes",
-     "label": "O Tempo: Governo anuncia novas medidas fiscais com previsão de impacto de mais de R$ 78 bilhões",
-     "date": "07/12/2026"
+     "url": "https://diariodocomercio.com.br/financas/dolar-queda-alta-juros-eua",
+     "label": "Diário do Comércio: Dólar cai a R$ 5,68 e Ibovespa sobe em dia de alta dos juros nos EUA e à espera do Copom",
+     "date": "09/12/2026"
     }
    ]
   },
   {
-   "id": "iof",
+   "id": "copom",
    "tag": "Economia",
    "motif": "dinheiro",
-   "label": "LCI e LCA",
-   "short": "IOF deve alcançar novas aplicações em LCI e LCA",
-   "title": "Governo vai cobrar IOF sobre novas aplicações em LCI e LCA por decreto",
-   "summary": "O governo anunciou um decreto para cobrar IOF sobre novas aplicações em LCI e LCA, hoje isentas para pessoas físicas. Segundo o ministro Dario Durigan, a carga será equivalente a 5% do Imposto de Renda, de acordo com o News Rondônia.",
-   "meta": "News Rondônia, 07/12",
+   "label": "Copom",
+   "short": "Copom decide a Selic; mercado esperava 13,75%",
+   "title": "Copom decide a Selic nesta quarta; mercado esperava manutenção em 13,75%",
+   "summary": "O Comitê de Política Monetária (Copom) divulgaria a decisão sobre a Selic às 18h30 desta quarta-feira (9). A expectativa do mercado, segundo Metrópoles e Diário do Comércio, era de manutenção em 13,75% ao ano.",
+   "meta": "Metrópoles e Diário do Comércio, 09/12",
    "body": [
-    "A cobrança valeria só para operações feitas depois que o decreto entrar em vigor. Os títulos já comprados mantêm as condições atuais. Por ser um tributo regulatório, o IOF pode ser alterado por decreto, sem votação no Congresso."
+    "O Diário do Comércio diz que a manutenção era praticamente consenso entre 33 analistas consultados pela Bloomberg."
    ],
-   "pending": "a alíquota exata ainda será definida, o texto lido não informa a data de vigência e a regulamentação final será elaborada na transição com Trabuco. A notícia foi lida em uma única fonte aberta.",
-   "why": "Quem investe ou pensa em investir em LCI e LCA deve acompanhar a regra final, porque a vantagem desses títulos sobre o CDB depende do imposto.",
+   "pending": "as reportagens lidas foram publicadas antes do anúncio e não trazem o resultado. Confira a decisão no comunicado do Banco Central.",
+   "why": "A Selic define o custo do crédito, do cartão e dos financiamentos, e o rendimento de investimentos como CDB e Tesouro Selic.",
    "card": {
-    "kicker": "ECONOMIA • SEG 07/12",
-    "title": "LCI e LCA",
+    "kicker": "ECONOMIA • QUA 09/12",
+    "title": "Copom e a Selic",
     "rows": [
      [
-      "TRIBUTO",
-      "IOF"
+      "ESPERADO",
+      "13,75% ao ano"
      ],
      [
-      "ATINGE",
-      "novas aplicações"
+      "ANÁLISES",
+      "33 consultadas"
      ],
      [
-      "ALÍQUOTA",
-      "a definir"
+      "DECISÃO",
+      "18h30"
      ]
     ]
    },
    "sources": [
     {
-     "url": "https://newsrondonia.com.br/politica/2026/12/07/governo-vai-cobrar-iof-sobre-novas-aplicacoes-em-lci-e-lca-por-decreto",
-     "label": "News Rondônia: Governo vai cobrar IOF sobre novas aplicações em LCI e LCA por decreto",
-     "date": "07/12/2026"
-    }
-   ]
-  },
-  {
-   "id": "serieb",
-   "tag": "Esporte",
-   "motif": "generico",
-   "label": "Brasileirão",
-   "short": "Botafogo e Inter caem para a Série B",
-   "title": "Brasileirão termina com Botafogo e Internacional rebaixados para a Série B",
-   "summary": "A última rodada do Brasileirão, na quarta-feira (2), confirmou o rebaixamento de Botafogo e Internacional. O Botafogo perdeu por 4 a 0 para o Santos, e o Inter, por 3 a 2 para o Cruzeiro, segundo O Povo.",
-   "meta": "O Povo, Isto É e O Hoje, 03/12",
-   "body": [
-    "O Botafogo terminou em 17º, com 43 pontos, e o Inter em 18º. O Grêmio venceu o Mirassol por 1 a 0 e escapou da queda com 44 pontos, o mesmo total do Mirassol. Remo e Chapecoense, 19º e 20º, também caíram, segundo O Povo e a Isto É. O Flamengo já havia sido campeão."
-   ],
-   "pending": "as fontes divergem sobre as vagas continentais de 2027 (por exemplo, o Santos aparece na fase prévia da Libertadores em uma delas e não em outra), por isso a lista de vagas não é repetida aqui.",
-   "why": "Botafogo e Inter disputam a Série B em 2027, e a temporada seguinte começa com a corrida pelas vagas internacionais já definida.",
-   "card": {
-    "kicker": "ESPORTE • QUA 02/12",
-    "title": "Série B em 2027",
-    "rows": [
-     [
-      "SANTOS",
-      "4 x 0 Botafogo"
-     ],
-     [
-      "CRUZEIRO",
-      "3 x 2 Inter"
-     ],
-     [
-      "GRÊMIO",
-      "1 x 0 Mirassol"
-     ]
-    ]
-   },
-   "sources": [
-    {
-     "url": "https://www.opovo.com.br/esportes/2026/12/03/brasileirao-inter-e-rebaixado-e-botafogo-cai-pela-quarta-vez.html",
-     "label": "O Povo: Brasileirão: Inter é rebaixado e Botafogo cai pela quarta vez",
-     "date": "03/12/2026"
+     "url": "https://www.metropoles.com/brasil/dolar-tem-queda-e-fecha-a-r-568-de-olho-em-ajuste-fiscal-e-juros",
+     "label": "Metrópoles: Dólar tem queda e fecha a R$ 5,68 de olho em ajuste fiscal e juros",
+     "date": "09/12/2026"
     },
     {
-     "url": "https://istoe.com.br/botafogo-internacional-rebaixados-serie-b-2027",
-     "label": "Isto É: Botafogo e Internacional são rebaixados à Série B em noite dramática",
-     "date": "03/12/2026"
-    },
-    {
-     "url": "https://ohoje.com/2026/12/03/brasileirao-termina-com-quedas-de-botafogo-e-inter-e-definicao-de-vagas-continentais/",
-     "label": "O Hoje: Brasileirão termina com quedas de Botafogo e Inter e definição de vagas continentais",
-     "date": "03/12/2026"
+     "url": "https://diariodocomercio.com.br/financas/dolar-queda-alta-juros-eua",
+     "label": "Diário do Comércio: Dólar cai a R$ 5,68 e Ibovespa sobe em dia de alta dos juros nos EUA e à espera do Copom",
+     "date": "09/12/2026"
     }
    ]
   }

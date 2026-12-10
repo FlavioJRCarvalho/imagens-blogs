@@ -80,3 +80,10 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 - Decisão do Flavio após análise: Bola na Rede (blogId 6271299256997450520) PAUSADO, sem apagar. Tarefa agendada desligada e NÃO religar. Blog fica no ar com 50 posts.
 - Dados na hora da decisão: 250 visualizações no total, 48 no último mês, 4 na última semana, 19 de 50 posts com zero visualizações, 0 seguidores. Brasileirão acabou em 02/12.
 - Reavaliar em fevereiro de 2027: só reativar com formato novo (tabela/calculadora/ranking) e meta de 300 visualizações/mês em 60 dias.
+
+## 09/12/2026 (noite) — Reestruturação: foco em 3 frentes
+- Decisão do Flavio: FOCO em Lucro Zen (6187271416197924918), Universo 3D (3336905599622405579) e fk3dprints.com.br. Bola na Rede (6271299256997450520) fica PAUSADO (não excluído).
+- EXCLUÍDOS (lixeira do Blogger, restauráveis por 90 dias): Panorama Brasil Hoje (5969782400997261608), Achadinhos Top Brasil, Além do Viral, Arcanos e Números, Caminho de Jesus Hoje, Pet Feliz em Casa, Radar de Achados. (Antes: Saindo do Vermelho.)
+- Panorama: o Plantão e a skill plantao-panorama NÃO devem mais rodar (blog removido). Tarefas agendadas antigas (Plantão, grupos A/B) ficam desligadas; não religar.
+- Dados que motivaram: Lucro Zen 2.542 visualizações no total (1.418 em dez.), Universo 3D 473, Panorama 274, demais entre 64 e 148. fk3dprints 94 views/30 dias.
+- Próximos passos propostos: Lucro Zen 1 post/dia; Universo 3D 2-3 posts/semana ligados ao fk3dprints; autorizar Search Console (Windsor).

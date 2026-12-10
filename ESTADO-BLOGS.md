@@ -87,3 +87,4 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 - Panorama: o Plantão e a skill plantao-panorama NÃO devem mais rodar (blog removido). Tarefas agendadas antigas (Plantão, grupos A/B) ficam desligadas; não religar.
 - Dados que motivaram: Lucro Zen 2.542 visualizações no total (1.418 em dez.), Universo 3D 473, Panorama 274, demais entre 64 e 148. fk3dprints 94 views/30 dias.
 - Próximos passos propostos: Lucro Zen 1 post/dia; Universo 3D 2-3 posts/semana ligados ao fk3dprints; autorizar Search Console (Windsor).
+- 09/12 (21h): Flavio confirmou: Bola na Rede fica só PAUSADO (no ar, sem posts). Foco total: Lucro Zen e Universo 3D (+ fk3dprints.com.br). Nenhuma tarefa agendada religada ainda.

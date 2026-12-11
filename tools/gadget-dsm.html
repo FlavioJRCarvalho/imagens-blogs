@@ -1,0 +1,17 @@
+<script>
+(function(){
+  var w=document.currentScript&&document.currentScript.closest('.widget'); if(w)w.style.display='none';
+  function add(){
+    var a=document.getElementById('fk3d-assinatura');
+    if(!a||document.getElementById('dsm-assinatura'))return;
+    var u='https://www.youtube.com/@DinheiroSemMascara26';
+    var d=document.createElement('div'); d.id='dsm-assinatura';
+    d.setAttribute('style','border-top:1px solid #d0d7de;margin-top:16px;padding-top:16px;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.6;overflow:hidden;');
+    d.innerHTML='<a href="'+u+'" rel="noopener" target="_blank"><img alt="Logo Dinheiro Sem Máscara" height="96" width="96" loading="lazy" src="https://yt3.googleusercontent.com/gw1y2pZH9TfRoofs_KBnJA4TLrWNr8Q2RQR1bxhcMHWq4NnOM3btvEAG5mKv56B1isXiwfDr=s200-c-k-c0x00ffffff-no-rj" style="float:left;margin:0 16px 8px 0;border-radius:50%;"></a>'+
+    '<p><strong>Dinheiro Sem Máscara: a verdade sobre dinheiro, golpes e dívidas</strong></p>'+
+    '<p>&#8594; <a href="'+u+'" rel="noopener" target="_blank">Assista no YouTube: @DinheiroSemMascara26</a></p>';
+    a.parentNode.insertBefore(d,a.nextSibling);
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',add);else add();
+})();
+</script>

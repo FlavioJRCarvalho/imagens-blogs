@@ -94,3 +94,6 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 - Universo 3D publicado: "Impressão 3D do zero: guia de 7 passos até a sua primeira peça" (https://universo3dprints.blogspot.com/2026/12/impressao-3d-do-zero-guia-de-7-passos.html). Capa, CTA e assinatura conferidos.
 - Tarefas agendadas: Universo 3D religada (trig_017ujJvML4LRmsdcaMU389Ja), ter/qui/sáb 14h17, prompt antigo = só RASCUNHO (prompt novo precisa de aprovação no app). LZ nova (trig_015etpMiyMnMzwFNWdCh9ii1), diário 17h47, publica automático. Só rodam com o PC ligado e o app aberto.
 - Pendente: Instagram/Facebook no vidIQ, Search Console, SEO fk3dprints (Curitiba), reescrever títulos dos 10 posts mais lidos do LZ.
+- 10/12 21:50: post Universo 3D ampliado para ~2.500 palavras (4 tabelas, 5 fontes) e atualizado no ar.
+- 10/12 21:55: gadget oculto "Assinatura YouTube" (código em tools/gadget-dsm.html) instalado no Layout do Universo 3D e do Bola na Rede, igual ao do Lucro Zen. Bloco Dinheiro Sem Máscara aparece abaixo da assinatura FK3D em todos os posts, antigos e novos. Conferido ao vivo nos dois.
+- Pendente: bloco DSM no site fk3dprints.com.br (WordPress), se o Flavio quiser.

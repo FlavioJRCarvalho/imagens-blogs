@@ -102,3 +102,4 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 - Publicado post 1225 "Impressão 3D sob encomenda em Curitiba..." (/impressao-3d-sob-encomenda-curitiba/), categoria 5, ~900 palavras, 12 links internos, FAQ, CTA WhatsApp. Sem e-mail para assinantes (_jetpack_dont_email_post_to_subs=true).
 - Site tem ~96 visitas/30 dias, 86 na home; posts do blog quase sem leitura. Meta description/título SEO via Jetpack não são aceitos pelo site (ficou o título padrão e a descrição OG do resumo); schema FAQ não confirmado.
 - Pendente: link do Dinheiro Sem Máscara no site (aguarda resposta), fotos reais, og:image, endereço no Google Meu Negócio, links dos blogs com UTM para este post.
+- 11/12: bloco Dinheiro Sem Máscara no fk3dprints.com.br: snippet WPCode id 1226 (JavaScript, rodapé do site, só em posts, injeta #dsm-assinatura no fim de .entry-content). Conferido ao vivo no post 1225 (logo e link ok). Páginas (não posts) não recebem o bloco.

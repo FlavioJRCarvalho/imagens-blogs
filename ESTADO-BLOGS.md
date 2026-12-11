@@ -88,3 +88,9 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 - Dados que motivaram: Lucro Zen 2.542 visualizações no total (1.418 em dez.), Universo 3D 473, Panorama 274, demais entre 64 e 148. fk3dprints 94 views/30 dias.
 - Próximos passos propostos: Lucro Zen 1 post/dia; Universo 3D 2-3 posts/semana ligados ao fk3dprints; autorizar Search Console (Windsor).
 - 09/12 (21h): Flavio confirmou: Bola na Rede fica só PAUSADO (no ar, sem posts). Foco total: Lucro Zen e Universo 3D (+ fk3dprints.com.br). Nenhuma tarefa agendada religada ainda.
+
+## 10/12/2026 (noite) — Foco LZ + Universo 3D + fk3d
+- LZ publicado: "Como sair das dívidas ganhando pouco: 7 passos que cabem no bolso" (https://lucrozen.blogspot.com/2026/12/como-sair-das-dividas-ganhando-pouco-7.html). Capa, FK3D e DSM conferidos.
+- Universo 3D publicado: "Impressão 3D do zero: guia de 7 passos até a sua primeira peça" (https://universo3dprints.blogspot.com/2026/12/impressao-3d-do-zero-guia-de-7-passos.html). Capa, CTA e assinatura conferidos.
+- Tarefas agendadas: Universo 3D religada (trig_017ujJvML4LRmsdcaMU389Ja), ter/qui/sáb 14h17, prompt antigo = só RASCUNHO (prompt novo precisa de aprovação no app). LZ nova (trig_015etpMiyMnMzwFNWdCh9ii1), diário 17h47, publica automático. Só rodam com o PC ligado e o app aberto.
+- Pendente: Instagram/Facebook no vidIQ, Search Console, SEO fk3dprints (Curitiba), reescrever títulos dos 10 posts mais lidos do LZ.

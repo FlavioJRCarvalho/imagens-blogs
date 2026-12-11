@@ -97,3 +97,8 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 - 10/12 21:50: post Universo 3D ampliado para ~2.500 palavras (4 tabelas, 5 fontes) e atualizado no ar.
 - 10/12 21:55: gadget oculto "Assinatura YouTube" (código em tools/gadget-dsm.html) instalado no Layout do Universo 3D e do Bola na Rede, igual ao do Lucro Zen. Bloco Dinheiro Sem Máscara aparece abaixo da assinatura FK3D em todos os posts, antigos e novos. Conferido ao vivo nos dois.
 - Pendente: bloco DSM no site fk3dprints.com.br (WordPress), se o Flavio quiser.
+
+## 10/12/2026 (noite) — fk3dprints.com.br
+- Publicado post 1225 "Impressão 3D sob encomenda em Curitiba..." (/impressao-3d-sob-encomenda-curitiba/), categoria 5, ~900 palavras, 12 links internos, FAQ, CTA WhatsApp. Sem e-mail para assinantes (_jetpack_dont_email_post_to_subs=true).
+- Site tem ~96 visitas/30 dias, 86 na home; posts do blog quase sem leitura. Meta description/título SEO via Jetpack não são aceitos pelo site (ficou o título padrão e a descrição OG do resumo); schema FAQ não confirmado.
+- Pendente: link do Dinheiro Sem Máscara no site (aguarda resposta), fotos reais, og:image, endereço no Google Meu Negócio, links dos blogs com UTM para este post.

@@ -1,0 +1,26 @@
+name: Publicar no Blogger
+on:
+  schedule:
+    - cron: "17 * * * *"   # a cada hora, no minuto 17
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: publicar-blogger
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publicar posts vencidos
+        env:
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+        run: python3 tools/publicador/blogger_publish.py
+      - name: Guardar o que foi publicado
+        run: |
+          git config user.name "publicador-blogger"
+          git config user.email "publicador@users.noreply.github.com"
+          git add -A fila publicados
+          git diff --cached --quiet || git commit -m "publicado no Blogger" && git push

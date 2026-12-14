@@ -1,0 +1,71 @@
+#!/usr/bin/env python3
+"""Publica posts do Blogger pela API oficial, sem depender do PC.
+Fila: fila/<blog>/AAAA-MM-DD-slug.html + AAAA-MM-DD-slug.json
+JSON: {"title": "...", "labels": ["A","B"], "publish_at": "2026-12-20T17:47:00-03:00"}
+Um post so e publicado quando publish_at <= agora. Depois vai para publicados/.
+Segredos (GitHub Actions): GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET, GOOGLE_REFRESH_TOKEN
+"""
+import json, os, sys, glob, shutil, urllib.request, urllib.parse, urllib.error
+from datetime import datetime, timezone
+
+BLOGS = {"lucrozen": "6187271416197924918", "universo3d": "3336905599622405579"}
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+def http(url, data=None, headers=None, method=None):
+    req = urllib.request.Request(url, data=data, headers=headers or {}, method=method)
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return r.status, r.read().decode()
+    except urllib.error.HTTPError as e:
+        return e.code, e.read().decode()
+
+def access_token():
+    body = urllib.parse.urlencode({
+        "client_id": os.environ["GOOGLE_CLIENT_ID"],
+        "client_secret": os.environ["GOOGLE_CLIENT_SECRET"],
+        "refresh_token": os.environ["GOOGLE_REFRESH_TOKEN"],
+        "grant_type": "refresh_token"}).encode()
+    st, txt = http("https://oauth2.googleapis.com/token", body,
+                   {"Content-Type": "application/x-www-form-urlencoded"})
+    if st != 200:
+        sys.exit(f"ERRO token ({st}): {txt[:300]}")
+    return json.loads(txt)["access_token"]
+
+def main(dry=False):
+    now = datetime.now(timezone.utc)
+    pend = []
+    for blog in BLOGS:
+        for j in sorted(glob.glob(f"{ROOT}/fila/{blog}/*.json")):
+            meta = json.load(open(j, encoding="utf-8"))
+            when = datetime.fromisoformat(meta["publish_at"])
+            if when.tzinfo is None:
+                sys.exit(f"{j}: publish_at precisa de fuso (ex.: -03:00)")
+            if when <= now:
+                pend.append((blog, j, meta))
+    print(f"{len(pend)} post(s) prontos para publicar")
+    if not pend or dry:
+        for b, j, m in pend: print(" -", b, m["title"])
+        return
+    tok = access_token()
+    erros = 0
+    for blog, j, meta in pend:
+        html = open(j[:-5] + ".html", encoding="utf-8").read()
+        payload = {"kind": "blogger#post", "title": meta["title"], "content": html,
+                   "labels": meta.get("labels", [])}
+        st, txt = http(f"https://www.googleapis.com/blogger/v3/blogs/{BLOGS[blog]}/posts?isDraft=false",
+                       json.dumps(payload).encode(),
+                       {"Authorization": f"Bearer {tok}", "Content-Type": "application/json"})
+        if st != 200:
+            print(f"ERRO {blog} {meta['title']} ({st}): {txt[:300]}"); erros += 1; continue
+        url = json.loads(txt)["url"]
+        chk, _ = http(url)
+        print(f"OK {blog}: {url} (HTTP {chk})")
+        dest = f"{ROOT}/publicados/{blog}"
+        os.makedirs(dest, exist_ok=True)
+        meta["url"] = url
+        json.dump(meta, open(j, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        shutil.move(j, dest); shutil.move(j[:-5] + ".html", dest)
+    if erros: sys.exit(1)
+
+if __name__ == "__main__":
+    main(dry="--dry" in sys.argv)

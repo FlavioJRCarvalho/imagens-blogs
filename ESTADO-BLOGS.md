@@ -119,3 +119,6 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 - Teste ponta a ponta OK: post na fila/universo3d foi publicado pelo workflow "Publicar no Blogger" sem o PC, página abriu com assinatura; post de teste movido para a lixeira e arquivos removidos.
 - Fila: colocar html+json em fila/<lucrozen|universo3d>/ (json: title, labels, publish_at com fuso). O robô roda de hora em hora (minuto 17) e também por workflow_dispatch.
 - PENDENTE: tarefas na nuvem que escrevem os posts na fila (sem PC), testar geração de capa/pesquisa na nuvem.
+
+## 14/12/2026 (17h47) — Lucro Zen
+- Publicado: "Nome negativado sem aviso? O que diz a lei sobre a notificação prévia" — https://lucrozen.blogspot.com/2026/12/nome-negativado-sem-aviso-o-que-diz-lei.html (palavra-chave: negativação sem aviso). Obs.: editor do Blogger precisa estar em "Visualização em HTML" antes do setValue, senão o corpo sai vazio.

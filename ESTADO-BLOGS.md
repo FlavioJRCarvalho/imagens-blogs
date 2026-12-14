@@ -113,3 +113,9 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 ## 14/12/2026 — publicação sem PC
 - Tarefa na NUVEM criada (não depende do PC): "fk3dprints: 1 post novo por semana (terça 10h23)", id trig_01Jb5zHHmnS4eJqiuorVg13y, cron CRON_TZ=America/Sao_Paulo 23 10 * * 2, permissão automática, usa conector WordPress.com. Primeira execução: terça 15/12 10h23. Posts sem e-mail a assinantes.
 - Publicador do Blogger via API pronto no repo (tools/publicador/blogger_publish.py + .github/workflows/publicar-blogger.yml, fila/ e publicados/). FALTA o Flavio criar credenciais OAuth no Google Cloud e os 3 segredos no GitHub (GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET, GOOGLE_REFRESH_TOKEN). Depois: post de teste e criar tarefa na nuvem que escreve na fila (Lucro Zen e Universo 3D).
+
+## 14/12/2026 (noite) — Publicador Blogger via API FUNCIONANDO
+- Projeto Google Cloud "Blogger Publicador" (ecstatic-fiber-517722-s1): Blogger API ativada, tela OAuth "Externo" EM PRODUÇÃO, cliente OAuth "Playground". 3 segredos no GitHub (GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET, GOOGLE_REFRESH_TOKEN) — o Flavio colou os valores; nunca guardar/mostrar chaves.
+- Teste ponta a ponta OK: post na fila/universo3d foi publicado pelo workflow "Publicar no Blogger" sem o PC, página abriu com assinatura; post de teste movido para a lixeira e arquivos removidos.
+- Fila: colocar html+json em fila/<lucrozen|universo3d>/ (json: title, labels, publish_at com fuso). O robô roda de hora em hora (minuto 17) e também por workflow_dispatch.
+- PENDENTE: tarefas na nuvem que escrevem os posts na fila (sem PC), testar geração de capa/pesquisa na nuvem.

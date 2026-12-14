@@ -109,3 +109,7 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 - 11/12 (15h50): Flavio enviou 12 fotos reais + 1 vídeo. Melhoradas só com ajustes leves (recorte, cor, nitidez). No site fk3dprints: mídia 1232 (lagarto), 1233 (Bambu A1), 1234 (og 1200x630). Página Produtos (id 12): foto do lagarto no card Brinquedos articulados e nova seção "Feito aqui, em Curitiba". Página inicial (id 999) com imagem destacada 1234 = og:image (conferido).
 - Fotos guardadas em site-fk3d/ (repo). Upload direto ao WordPress é bloqueado (public-api.wordpress.com); usar jsDelivr + media-create source_url.
 - NÃO usadas por enquanto: fotos de peças licenciadas (Mario, Flamengo, Boca, Batman, Harry Potter, Homem-Aranha) por risco de marca; fotos "Denise Bioquímica" (nome de cliente) aguardam OK. Vídeo .mp4 não usado.
+
+## 14/12/2026 — publicação sem PC
+- Tarefa na NUVEM criada (não depende do PC): "fk3dprints: 1 post novo por semana (terça 10h23)", id trig_01Jb5zHHmnS4eJqiuorVg13y, cron CRON_TZ=America/Sao_Paulo 23 10 * * 2, permissão automática, usa conector WordPress.com. Primeira execução: terça 15/12 10h23. Posts sem e-mail a assinantes.
+- Publicador do Blogger via API pronto no repo (tools/publicador/blogger_publish.py + .github/workflows/publicar-blogger.yml, fila/ e publicados/). FALTA o Flavio criar credenciais OAuth no Google Cloud e os 3 segredos no GitHub (GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET, GOOGLE_REFRESH_TOKEN). Depois: post de teste e criar tarefa na nuvem que escreve na fila (Lucro Zen e Universo 3D).

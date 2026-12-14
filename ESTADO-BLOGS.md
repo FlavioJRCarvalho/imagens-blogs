@@ -122,3 +122,10 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 
 ## 14/12/2026 (17h47) — Lucro Zen
 - Publicado: "Nome negativado sem aviso? O que diz a lei sobre a notificação prévia" — https://lucrozen.blogspot.com/2026/12/nome-negativado-sem-aviso-o-que-diz-lei.html (palavra-chave: negativação sem aviso). Obs.: editor do Blogger precisa estar em "Visualização em HTML" antes do setValue, senão o corpo sai vazio.
+
+## 14/12/2026 (21h) — tarefas na nuvem
+- Tarefas NA NUVEM ligadas: Lucro Zen (trig_01SWRhMPnzNKUaVBCAHefL6z, diária 14h11), Universo 3D (trig_01QBjxFxfZqz2y1Em3VPixse, ter/qui/sáb 11h17), fk3dprints (trig_01Jb5zHHmnS4eJqiuorVg13y, ter/sex 10h23).
+- Tarefa ANTIGA do Lucro Zen (trig_015etpMiyMnMzwFNWdCh9ii1, usa navegador do PC) estava religada sozinha e publicou um post duplicado; foi DESLIGADA de novo. Não religar.
+- Robô do GitHub agora faz pull --rebase antes do push (falhou uma vez por push simultâneo e iria republicar o mesmo post).
+- Duplicado "Fui negativado sem aviso..." foi para a lixeira do Blogger; ficou "Nome negativado sem aviso?..." (20h31).
+- Teste da tarefa na nuvem do Lucro Zen ainda em andamento (sessão cse_01D9S82ojKTXqM6PrcDqph6w): conferir fila/lucrozen/ e o post publicado.

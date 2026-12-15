@@ -131,3 +131,6 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 - Teste da tarefa na nuvem do Lucro Zen ainda em andamento (sessão cse_01D9S82ojKTXqM6PrcDqph6w): conferir fila/lucrozen/ e o post publicado.
 - 15/12 (11h): Universo 3D — "Manutenção preventiva da impressora 3D: checklist e calendário" (~2.575 palavras, público: já tem impressora) na fila, sai às 14h17.
 - 15/12: WebFetch do blog (feed/sitemap) pediu permissão e não abriu na nuvem; links internos tirados de URLs reais já presentes no repositório.
+
+## 15/12/2026 — Lucro Zen
+- "Dívida prescreve? Prazos, nome sujo e o que fazer" — na fila (sai 17h47). Fontes lidas: Serasa e Idec (planalto.gov.br exigiu permissão e não abriu).

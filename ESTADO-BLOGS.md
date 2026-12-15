@@ -129,3 +129,5 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 - Robô do GitHub agora faz pull --rebase antes do push (falhou uma vez por push simultâneo e iria republicar o mesmo post).
 - Duplicado "Fui negativado sem aviso..." foi para a lixeira do Blogger; ficou "Nome negativado sem aviso?..." (20h31).
 - Teste da tarefa na nuvem do Lucro Zen ainda em andamento (sessão cse_01D9S82ojKTXqM6PrcDqph6w): conferir fila/lucrozen/ e o post publicado.
+- 15/12 (11h): Universo 3D — "Manutenção preventiva da impressora 3D: checklist e calendário" (~2.575 palavras, público: já tem impressora) na fila, sai às 14h17.
+- 15/12: WebFetch do blog (feed/sitemap) pediu permissão e não abriu na nuvem; links internos tirados de URLs reais já presentes no repositório.

@@ -6,7 +6,7 @@ Um post so e publicado quando publish_at <= agora. Depois vai para publicados/.
 Segredos (GitHub Actions): GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET, GOOGLE_REFRESH_TOKEN
 """
 import json, os, sys, glob, shutil, urllib.request, urllib.parse, urllib.error
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 
 BLOGS = {"lucrozen": "6187271416197924918", "universo3d": "3336905599622405579"}
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -32,7 +32,9 @@ def access_token():
     return json.loads(txt)["access_token"]
 
 def main(dry=False):
-    now = datetime.now(timezone.utc)
+    # O cron do GitHub falha com frequencia: as tarefas disparam o robo na hora,
+    # entao um post com horario nas proximas 8h ja conta como vencido.
+    now = datetime.now(timezone.utc) + timedelta(hours=8)
     pend = []
     for blog in BLOGS:
         for j in sorted(glob.glob(f"{ROOT}/fila/{blog}/*.json")):

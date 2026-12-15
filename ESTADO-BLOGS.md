@@ -134,3 +134,9 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 
 ## 15/12/2026 — Lucro Zen
 - "Dívida prescreve? Prazos, nome sujo e o que fazer" — na fila (sai 17h47). Fontes lidas: Serasa e Idec (planalto.gov.br exigiu permissão e não abriu).
+
+## 15/12/2026 (18h30) — conferência das 3 tarefas na nuvem (PC desligado)
+- fk3d 10h23: post "Quanto tempo leva para imprimir uma peça em 3D" publicado (id 1328). OK.
+- Universo 3D: artigo de manutenção preventiva (2.602 palavras) saiu às 14h23 (robô). OK.
+- Lucro Zen: "Dívida prescreve?" ficou na fila após 17h47 (cron do GitHub não rodou); publicado às 18h32 por disparo manual.
+- Correção: blogger_publish.py agora considera vencido o post com horário nas próximas 8h; as tarefas já disparam o robô na hora (passo 6).

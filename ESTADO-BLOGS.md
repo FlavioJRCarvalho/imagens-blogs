@@ -140,3 +140,5 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 - Universo 3D: artigo de manutenção preventiva (2.602 palavras) saiu às 14h23 (robô). OK.
 - Lucro Zen: "Dívida prescreve?" ficou na fila após 17h47 (cron do GitHub não rodou); publicado às 18h32 por disparo manual.
 - Correção: blogger_publish.py agora considera vencido o post com horário nas próximas 8h; as tarefas já disparam o robô na hora (passo 6).
+## 16/12/2026 — Lucro Zen
+- "Gastos invisíveis: como achar e cortar o que some do seu bolso" — na fila (sai 17h47). Fontes lidas: Serasa (2 páginas) e InfoMoney/Procon-SP. Capa 081f4c8. Feed do blog não abriu no WebFetch; links internos tirados dos posts já publicados.

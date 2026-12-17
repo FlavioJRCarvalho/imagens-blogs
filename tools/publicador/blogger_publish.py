@@ -87,5 +87,29 @@ def main(dry=False):
         shutil.move(j, dest); shutil.move(j[:-5] + ".html", dest)
     if erros: sys.exit(1)
 
+def backfill(apply=False):
+    """Inclui o bloco DSM nos posts ja publicados que nao o tem (PATCH so do content)."""
+    tok = access_token()
+    H = {"Authorization": f"Bearer {tok}", "Content-Type": "application/json"}
+    for blog, bid in BLOGS.items():
+        posts, page = [], ""
+        while True:
+            st, txt = http(f"https://www.googleapis.com/blogger/v3/blogs/{bid}/posts?status=live&fetchBodies=true&maxResults=100{page}", headers=H)
+            if st != 200: sys.exit(f"ERRO listar {blog} ({st}): {txt[:300]}")
+            d = json.loads(txt); posts += d.get("items", [])
+            if not d.get("nextPageToken"): break
+            page = "&pageToken=" + d["nextPageToken"]
+        falta = [x for x in posts if "dsm-assinatura" not in x.get("content", "")]
+        print(f"{blog}: {len(posts)} posts no ar, {len(falta)} sem o bloco")
+        for x in falta:
+            print(" -", x["title"], x["url"])
+            if apply:
+                st, txt = http(f"https://www.googleapis.com/blogger/v3/blogs/{bid}/posts/{x['id']}",
+                               json.dumps({"content": com_dsm(x["content"])}).encode(), H, "PATCH")
+                print("   ", "OK" if st == 200 else f"ERRO {st}: {txt[:200]}")
+
 if __name__ == "__main__":
-    main(dry="--dry" in sys.argv)
+    if "--backfill" in sys.argv:
+        backfill(apply="--apply" in sys.argv)
+    else:
+        main(dry="--dry" in sys.argv)

@@ -1,0 +1,20 @@
+name: Bloco DSM nos posts antigos
+on:
+  workflow_dispatch:
+    inputs:
+      aplicar:
+        description: "true para alterar os posts; false so lista"
+        default: "false"
+jobs:
+  dsm:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Listar ou aplicar
+        env:
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+        run: |
+          if [ "${{ github.event.inputs.aplicar }}" = "true" ]; then A="--apply"; else A=""; fi
+          python3 tools/publicador/blogger_publish.py --backfill $A

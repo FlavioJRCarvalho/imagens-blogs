@@ -11,6 +11,24 @@ from datetime import datetime, timezone, timedelta
 BLOGS = {"lucrozen": "6187271416197924918", "universo3d": "3336905599622405579"}
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
+DSM_BLOCO = (
+    '<div id="dsm-assinatura" style="border-top:1px solid #d0d7de;margin-top:16px;padding-top:16px;'
+    'font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.6;overflow:hidden;">'
+    '<a href="https://www.youtube.com/@DinheiroSemMascara26" rel="noopener" target="_blank">'
+    '<img alt="Logo Dinheiro Sem Máscara" height="96" width="96" loading="lazy" '
+    'src="https://yt3.googleusercontent.com/gw1y2pZH9TfRoofs_KBnJA4TLrWNr8Q2RQR1bxhcMHWq4NnOM3btvEAG5mKv56B1isXiwfDr=s200-c-k-c0x00ffffff-no-rj" '
+    'style="float:left;margin:0 16px 8px 0;border-radius:50%;"></a>'
+    '<p><strong>Dinheiro Sem Máscara: a verdade sobre dinheiro, golpes e dívidas</strong></p>'
+    '<p>&#8594; <a href="https://www.youtube.com/@DinheiroSemMascara26" rel="noopener" target="_blank">'
+    'Assista no YouTube: @DinheiroSemMascara26</a></p>'
+    '<p>&#8594; <a href="https://www.tiktok.com/@dinheirosemmascara26" rel="noopener" target="_blank">'
+    'Siga no TikTok: @dinheirosemmascara26</a></p></div>')
+
+def com_dsm(html):
+    """Garante o bloco Dinheiro Sem Máscara no fim do post (o gadget do Layout
+    nao roda no celular; o gadget ignora se o id dsm-assinatura ja existe)."""
+    return html if "dsm-assinatura" in html else html.rstrip() + "\n" + DSM_BLOCO
+
 def http(url, data=None, headers=None, method=None):
     req = urllib.request.Request(url, data=data, headers=headers or {}, method=method)
     try:
@@ -52,7 +70,7 @@ def main(dry=False):
     erros = 0
     for blog, j, meta in pend:
         html = open(j[:-5] + ".html", encoding="utf-8").read()
-        payload = {"kind": "blogger#post", "title": meta["title"], "content": html,
+        payload = {"kind": "blogger#post", "title": meta["title"], "content": com_dsm(html),
                    "labels": meta.get("labels", [])}
         st, txt = http(f"https://www.googleapis.com/blogger/v3/blogs/{BLOGS[blog]}/posts?isDraft=false",
                        json.dumps(payload).encode(),

@@ -144,3 +144,9 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 - "Gastos invisíveis: como achar e cortar o que some do seu bolso" — na fila (sai 17h47). Fontes lidas: Serasa (2 páginas) e InfoMoney/Procon-SP. Capa 081f4c8. Feed do blog não abriu no WebFetch; links internos tirados dos posts já publicados.
 ## 17/12/2026 — Universo 3D
 - "Presentes impressos em 3D: ideias, materiais e como encomendar" (~2.580 palavras, público: quem NÃO tem impressora) — na fila, sai às 14h17. Fontes: Prusa (PLA, PETG) e Bambu Lab (tabela de materiais); WebFetch devolveu cópia armazenada. Feed do blog não abriu; links internos tirados do repositório.
+
+## 17/12/2026 11h45 - conferência e ferramentas
+- U3D "Presentes impressos em 3D": publicado pelo robô (execução 14:25Z = 11:25), movido para publicados. Fila vazia. LZ 14h11 e fk3d 18/12 10h23 ainda por conferir.
+- Pesquisa de ferramentas gratuitas: relatório no Claude Docs ("Relatório: ferramentas grátis para melhorar vídeos, roteiros e conteúdo").
+- Instalado neste ambiente (não persiste se o ambiente reiniciar): kokoro-onnx (voz grátis, Flavio NÃO gostou, só rascunho), HyperFrames CLI + skills (render de teste 10s em 21s). Conector Blender: só no app desktop com PC ligado.
+- DECISÃO: voz oficial dos vídeos = vozes pt-BR do vidIQ (Roberta, Keren, Diego; Flavio ainda vai escolher). Regras: roteiro aprovado antes de gerar, preço informado antes (até 28 créditos/1.000 caracteres), manter reserva de ~500 créditos. Saldo em 17/12: 1.886; renova 13/01.

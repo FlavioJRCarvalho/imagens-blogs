@@ -142,3 +142,5 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 - Correção: blogger_publish.py agora considera vencido o post com horário nas próximas 8h; as tarefas já disparam o robô na hora (passo 6).
 ## 16/12/2026 — Lucro Zen
 - "Gastos invisíveis: como achar e cortar o que some do seu bolso" — na fila (sai 17h47). Fontes lidas: Serasa (2 páginas) e InfoMoney/Procon-SP. Capa 081f4c8. Feed do blog não abriu no WebFetch; links internos tirados dos posts já publicados.
+## 17/12/2026 — Universo 3D
+- "Presentes impressos em 3D: ideias, materiais e como encomendar" (~2.580 palavras, público: quem NÃO tem impressora) — na fila, sai às 14h17. Fontes: Prusa (PLA, PETG) e Bambu Lab (tabela de materiais); WebFetch devolveu cópia armazenada. Feed do blog não abriu; links internos tirados do repositório.

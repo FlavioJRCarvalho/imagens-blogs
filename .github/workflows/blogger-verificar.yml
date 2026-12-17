@@ -1,0 +1,19 @@
+name: Verificar blogs (somente leitura)
+on:
+  workflow_dispatch:
+    inputs:
+      posts:
+        description: "quantos posts recentes por blog"
+        default: "5"
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Relatorio
+        env:
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+          N_POSTS: ${{ github.event.inputs.posts }}
+        run: python3 tools/publicador/blogger_verificar.py

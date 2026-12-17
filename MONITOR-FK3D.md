@@ -12,3 +12,9 @@ Objetivo: atrair mais visitas e pedidos (Curitiba). Atualizado toda segunda-feir
 - Pendentes: Google Meu Negócio (Flavio cola o post), vídeos curtos, Search Console.
 
 ## Relatórios semanais
+
+## Google Search Console (17/12/2026, 90 dias: 20/10 a 15/12)
+- 14 cliques, 715 impressões, CTR 2%, posição média 11,5. Propriedade já verificada (conta Google do Flavio, lida pelo navegador).
+- Consultas: "fk3d" 2 cliques; "fk3dprints.com.br" 27 impr.; "impressão 3d em curitiba" 10 impr., posição 44; "impressão 3d curitiba" 5 impr., pos. 38; "impressão 3d paraná" 4 impr., pos. 30; "como lavar placa bambu lab a1" ~10 impr., pos. 8-10.
+- Páginas: Home 7 cliques/112 impr.; PLA biodegradável 4/79 (pos. 5,6); Manutenção Bambu Lab A1 e A1 mini 0 cliques/334 impr. (pos. 9,4) = maior oportunidade; Bico entupido 1/21 (pos. 25).
+- Leitura: buscas locais (Curitiba) ainda aparecem só na pág. 4-5 do Google; a página da Bambu A1 aparece muito e quase não recebe clique (título/descrição fracos).

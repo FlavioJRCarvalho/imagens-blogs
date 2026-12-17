@@ -153,3 +153,4 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 
 ## 17/12/2026 - Lucro Zen
 - "Como sair das dívidas ganhando pouco: passo a passo realista" - na fila, sai às 17h47. Fontes: Serasa e Nota Técnica Senacon 24/2022. Feed/sitemap não abriu (WebFetch pediu aprovação); links internos = 3 posts do repositório.
+- 17/12 14h45: bloco Dinheiro Sem Máscara (logo + YouTube + TikTok) agora também FIXO no HTML do post: o publicador (blogger_publish.py, função com_dsm) acrescenta se faltar; o gadget do Layout ignora se #dsm-assinatura já existe. Backfill (workflow "Bloco DSM nos posts antigos", aplicar=true) alterou 117 posts (LZ 79, U3D 38). Motivo: o gadget pode não rodar no celular. Regra antiga "nunca escrever o bloco no HTML" foi SUBSTITUÍDA: se escrever à mão, usar id="dsm-assinatura".

@@ -150,3 +150,6 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 - Pesquisa de ferramentas gratuitas: relatório no Claude Docs ("Relatório: ferramentas grátis para melhorar vídeos, roteiros e conteúdo").
 - Instalado neste ambiente (não persiste se o ambiente reiniciar): kokoro-onnx (voz grátis, Flavio NÃO gostou, só rascunho), HyperFrames CLI + skills (render de teste 10s em 21s). Conector Blender: só no app desktop com PC ligado.
 - DECISÃO: voz oficial dos vídeos = vozes pt-BR do vidIQ (ESCOLHIDAS por Flavio em 17/12: Roberta (id RGymW84CSmfVugnA5tvA) e Will (id CstacWqMhJQlnfLPxRG4, descrito como voz infantil, testar em vídeo adulto)). Regras: roteiro aprovado antes de gerar, preço informado antes (até 28 créditos/1.000 caracteres), manter reserva de ~500 créditos. Saldo em 17/12: 1.886; renova 13/01.
+
+## 17/12/2026 - Lucro Zen
+- "Como sair das dívidas ganhando pouco: passo a passo realista" - na fila, sai às 17h47. Fontes: Serasa e Nota Técnica Senacon 24/2022. Feed/sitemap não abriu (WebFetch pediu aprovação); links internos = 3 posts do repositório.

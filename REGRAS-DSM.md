@@ -6,6 +6,13 @@
 - Vídeos: só virais, top, bem feitos, com efeitos, aparência real, que retêm atenção. Nada "mais ou menos". Não criar o que não será visto: Shorts curtos (10-25 s), gancho em 2 s.
 - Créditos vidIQ: reserva mínima de 500; tarefa semanal gasta no máximo 60 créditos; qualquer geração paga (voz, vídeo IA, imagem) só com OK do Flavio.
 
+## Padrão de qualidade (exigência do Flavio, 18/12/2026) — vale para TODO vídeo
+- Só entregar vídeo PERFEITO: viral, bem feito, qualidade máxima. Vídeo "mais ou menos" não é aceito: refazer antes de mostrar.
+- Sempre entregar o pacote completo: miniatura viral, título viral, descrição completa e tags (texto pronto para copiar e colar).
+- Em dúvida sobre miniatura/título: pesquisar canais em alta (vidIQ outliers/similar_thumbnails) antes de decidir.
+- Usar tudo que for possível para o vídeo ficar completo: Remotion/HyperFrames, transições, efeitos visuais, efeitos sonoros, trilha, legenda animada, B-roll real, resolução máxima.
+- Conferir antes de entregar: folha de contato (quadros), áudio (volume -14 LUFS), legenda dentro da área segura, nada de letra sobre letra, primeiro quadro forte.
+
 ## Padrão atual de Short (v1, 18/12/2026) — a melhorar toda semana
 - Título fixo no topo (caixa preta, branco+amarelo), rosto/cena realista, gancho em 2 s, cortes a cada 1-3 s, legenda palavra por palavra, SFX, final "manda pra sua mãe/família".
 - Voz: Roberta (RGymW84CSmfVugnA5tvA) ou Will (CstacWqMhJQlnfLPxRG4). Descrição padrão do DSM, sem promover FK3D/Lucro Zen.

@@ -1,0 +1,29 @@
+name: Inspecionar post do Blogger
+on:
+  workflow_dispatch:
+    inputs:
+      blog:
+        default: "lucrozen"
+      trecho:
+        description: "trecho do titulo"
+        default: "13º"
+permissions:
+  contents: write
+jobs:
+  ler:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ler
+        env:
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+        run: python3 tools/publicador/inspecionar_post.py "${{ github.event.inputs.blog }}" "${{ github.event.inputs.trecho }}"
+      - name: Guardar
+        run: |
+          git config user.name "inspecao"
+          git config user.email "inspecao@users.noreply.github.com"
+          git add _posts
+          git diff --cached --quiet || git commit -m "inspecao de post"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && break; sleep 5; done

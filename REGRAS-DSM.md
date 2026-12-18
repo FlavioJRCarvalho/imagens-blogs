@@ -24,3 +24,7 @@
 
 ## Diário semanal
 (a tarefa semanal acrescenta uma seção por semana abaixo)
+
+## Pesquisa e ferramentas (regra do Flavio, 18/12/2026)
+- Na dúvida, SEMPRE pesquisar: internet, redes sociais (TikTok, Instagram), YouTube.
+- Sempre procurar plugins e conectores necessários para a criação (SearchPlugins, SearchMcpRegistry) antes de improvisar; sugerir instalação ao Flavio quando achar algo útil.

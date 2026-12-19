@@ -161,3 +161,5 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 - 17/12 19h10: 'Radar IA' (item de menu 1038, ia.fk3dprints.com.br) escondido como RASCUNHO a pedido do Flavio. Menu final: Produtos | Personalizar | Blog e guias | Loja na Shopee | Sobre nós | Contato. Pendente: logo clara no cabeçalho (precisa do arquivo da logo).
 ## 18/12/2026 - Lucro Zen
 - "Reserva de emergência com dívidas: guardar ou pagar primeiro?" - na fila, sai às 17h47. Fontes: Banco Central (folheto Como lidar com dívidas) e Serasa (reserva de emergência). Feed/sitemap do blog não abriu (WebFetch sem aprovação); links internos = 6 posts do repositório.
+## 19/12/2026 — Universo 3D
+- "Pontes na impressão 3D: como evitar fios caídos e saliências ruins" (~2.570 palavras, público: quem JÁ TEM impressora) — na fila, sai às 14h17. Fontes: Polymaker, QIDI, Prusa (Ajuda). Feed do blog não abriu no WebFetch; links internos tirados do repositório. Capa fbd2551.

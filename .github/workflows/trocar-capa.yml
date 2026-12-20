@@ -1,0 +1,19 @@
+name: Trocar capa de post
+on:
+  workflow_dispatch:
+    inputs:
+      blog: {default: "lucrozen"}
+      path: {default: ""}
+      antigo: {default: ""}
+      novo: {default: ""}
+jobs:
+  trocar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Trocar
+        env:
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+        run: python3 tools/publicador/trocar_capa.py "${{ github.event.inputs.blog }}" "${{ github.event.inputs.path }}" "${{ github.event.inputs.antigo }}" "${{ github.event.inputs.novo }}"

@@ -26,3 +26,36 @@ Objetivo: atrair mais visitas e pedidos (Curitiba). Atualizado toda segunda-feir
 - Página da Bambu Lab A1: título trocado para "Manutenção da Bambu Lab A1 e A1 mini: guia completo" + resumo. Avaliar em ~2 semanas no Search Console (antes: 334 impressões, 0 cliques).
 - Anúncios pagos (Google Ads): decisão do Flavio em 17/12 = não fazer agora; rever com perfil completo e mais tráfego.
 - Pendente do Flavio: 5 a 10 fotos reais das peças; avaliações de clientes.
+
+## Semana de 21/12/2026
+Fonte: estatísticas do Jetpack (WordPress.com), janelas móveis de 7 e 30 dias terminando em 21/12 (hoje, ainda sem visitas).
+
+**Números**
+- Semana (15/12 a 21/12): 16 visitas. Contra a semana anterior (08/12 a 14/12): 21 → queda de 5 (-24%). Contra o ponto de partida de 17/12 (33): queda de 17 (-52%).
+- Mês (últimos 30 dias, 22/11 a 21/12): 130 visitas. Contra o ponto de partida (127): +3 (+2%), praticamente igual.
+- Atenção: 70 das 130 visitas do mês vieram de só 3 dias (24 a 26/11: 21, 34 e 15). Também há picos de muitas visitas com 1 visitante único (28/11: 13 visitas/1 pessoa; 12/12: 17 visitas/1 pessoa; 15/12: 11 visitas/4 pessoas), o que parece o próprio Flavio testando o site. Nos últimos 14 dias, a maior parte dos dias teve 0 a 3 visitas.
+
+**Origem das visitas (30 dias)**
+- Direto 17, Google 5, Facebook 1. Na semana: o painel não listou nenhuma origem.
+- Limite: essa lista soma 23, bem menos que as 130 visitas; o painel não classifica todas as visitas.
+
+**Páginas mais vistas (30 dias)**
+- Home 18; Sobre nós 4; Topo de bolo personalizado 3; Bambu Lab A1 cartão de memória 2; Produtos 2; Perguntas frequentes 2; Vaso espiral 2; Suporte gamer 2; demais 1 cada (Materiais, Guias, Personalizar, Portal do cliente, Trocas e entregas, PLA biodegradável, Suporte vasilha pet).
+- Na semana: o painel não retornou páginas. A lista do mês também soma só 42, bem menos que 130.
+
+**Cliques para fora (30 dias)**
+- Shopee 1; fe.fk3dprints.com.br 1; ia.fk3dprints.com.br 1. Na semana: nenhum. Igual ao ponto de partida.
+- WhatsApp: sem dado (o painel não mede).
+
+**Termos de busca**: nenhum visível (o Jetpack esconde quase todos).
+
+**Limites dos dados**
+- O painel pode contar visitas do próprio Flavio e de robôs; volume muito baixo, então variações de poucas visitas não indicam tendência.
+- Não mostra cliques no WhatsApp nem pedidos; sem isso não dá para saber se visita virou venda.
+- Comparação "mês" vs. ponto de partida é quase a mesma janela de datas, por isso quase não mudou; o que mudou foi o ritmo recente (queda).
+- O Search Console já está ligado (ver dados de 17/12), mas esta rotina não o lê; o painel acima não substitui.
+
+**3 decisões recomendadas**
+1. Não tirar conclusão das mudanças de 17/12 ainda: a semana teve só 16 visitas e nada de novo no Google. Esperar mais 2 semanas antes de mexer na home de novo.
+2. Trazer visitas de fora: postar nas redes e no Google Meu Negócio com link do site e fotos reais das peças (o que o Flavio já ficou de enviar), em especial topo de bolo e suporte gamer, que já têm algum clique.
+3. Reforçar a página da Bambu Lab A1 (maior oportunidade no Search Console: 334 impressões, 0 cliques): reavaliar no Search Console por volta de 31/12 se o novo título trouxe cliques; e colocar nela um link claro para o WhatsApp/orçamento.

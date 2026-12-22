@@ -178,3 +178,4 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 - "Curso de impressão 3D: vale a pena? Como aprender do zero" - na fila, sai às 14h17. Público: quem NÃO tem impressora. Fontes: UFSCar, Coursera PUCP, Prusa, Univ. Illinois, QIDI. Feed não abriu (WebFetch recusou); links internos do repositório. Capa hud-score.
 ## 22/12/2026 - Lucro Zen
 - "Contas de início de ano: como se planejar para IPVA, IPTU e escola" - na fila, sai às 17h47. Fontes: Serasa e Bora Investir (B3), lidas 22/12. Links internos reais do feed/ESTADO. Capa hud-score, commit 0b093b9 (WebFetch do feed foi recusado).
+- 22/12: LZ 'Contas de início de ano' enfileirado com capa Gemini (enviada pelo Flavio). Modelos de vídeo A–D em PROMPTS-VIDEO.md.

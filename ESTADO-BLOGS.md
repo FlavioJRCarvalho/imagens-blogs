@@ -176,3 +176,5 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 - "Bola de neve ou avalanche: qual método para pagar dívidas?" - na fila, sai às 17h47. Fontes: Banco Central (folder Como lidar com as dívidas) e Nubank blog. Feed/sitemap não abriu; links internos = 4 posts do repositório. Capa: fundo hud-score (sem Gemini na nuvem), commit 34777f8.
 ## 22/12/2026 - Universo 3D
 - "Curso de impressão 3D: vale a pena? Como aprender do zero" - na fila, sai às 14h17. Público: quem NÃO tem impressora. Fontes: UFSCar, Coursera PUCP, Prusa, Univ. Illinois, QIDI. Feed não abriu (WebFetch recusou); links internos do repositório. Capa hud-score.
+## 22/12/2026 - Lucro Zen
+- "Contas de início de ano: como se planejar para IPVA, IPTU e escola" - na fila, sai às 17h47. Fontes: Serasa e Bora Investir (B3), lidas 22/12. Links internos reais do feed/ESTADO. Capa hud-score, commit 0b093b9 (WebFetch do feed foi recusado).

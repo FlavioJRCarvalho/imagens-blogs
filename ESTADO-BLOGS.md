@@ -174,3 +174,5 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 - 20/12 11h: capas antigas trocadas ao vivo (workflow trocar-capa): LZ negativação, prescreve, gastos, sair das dívidas, reserva, renegociar; U3D pontes, presentes, do zero. Novas imagens em 8311eb3 (*-v2.jpg).
 ## 21/12/2026 - Lucro Zen
 - "Bola de neve ou avalanche: qual método para pagar dívidas?" - na fila, sai às 17h47. Fontes: Banco Central (folder Como lidar com as dívidas) e Nubank blog. Feed/sitemap não abriu; links internos = 4 posts do repositório. Capa: fundo hud-score (sem Gemini na nuvem), commit 34777f8.
+## 22/12/2026 - Universo 3D
+- "Curso de impressão 3D: vale a pena? Como aprender do zero" - na fila, sai às 14h17. Público: quem NÃO tem impressora. Fontes: UFSCar, Coursera PUCP, Prusa, Univ. Illinois, QIDI. Feed não abriu (WebFetch recusou); links internos do repositório. Capa hud-score.

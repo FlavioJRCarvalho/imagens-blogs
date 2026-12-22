@@ -60,3 +60,6 @@
 ## Pesquisa e ferramentas (regra do Flavio, 18/12/2026)
 - Na dúvida, SEMPRE pesquisar: internet, redes sociais (TikTok, Instagram), YouTube.
 - Sempre procurar plugins e conectores necessários para a criação (SearchPlugins, SearchMcpRegistry) antes de improvisar; sugerir instalação ao Flavio quando achar algo útil.
+
+## Modelos de prompt de vídeo (22/12/2026)
+Os vídeos novos seguem os modelos A–D de PROMPTS-VIDEO.md (estrutura fixa de cenas, paleta, palavra em itálico, count-up, abertura/encerramento fixos, "Seguir" clicado). Conferir folha de contato antes do render.

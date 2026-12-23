@@ -185,3 +185,9 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 - Post duplicado LZ "...IPVA, IPTU e escola" (14:18 de 22/12) voltou ao ar apos o revert de 22/12; revert refeito 23/12 12h07 (REVERT 200). Conferir.
 - AdSense 23/12: fk3d e lucrozen "ads.txt nao encontrado" mas os 3 ads.txt respondem certo (pub-9331178550090787). Reconferir 25/12.
 - 23/12 12h25: capas trocadas ao vivo (Gemini): LZ Bola de neve e U3D Curso de impressao 3D (commit ae22c9e, *-v2.jpg).
+
+## 23/12 12h50
+- LZ "13º salário e dívidas" publicado (capa Gemini do Flavio).
+- Capa do post "golpe da falsa central" pronta: 2026-12-23-lucrozen-golpe-falsa-central-tech.jpg (commit 5ebc98b). Post segue em pendentes/ ate ter o link/ID do Short (24/12 09h) e do video longo.
+- Video longo 4 (golpe) pronto, 2m08, voz Roberta (28 creditos, saldo ~748). Arquivos em /home/claude/dsm-video4/out (enviados ao Flavio). Flavio publica; depois me passa o link para embutir no post e trocar LINK_DO_POST na descricao.
+- Flavio autorizou: eu crio as imagens daqui para frente (vidIQ image_generate, 12 creditos cada, nunca deixar saldo < 500). Canva gera imagem pequena demais (198px) e export-download.canva.com e bloqueado.

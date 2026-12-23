@@ -179,3 +179,8 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 ## 22/12/2026 - Lucro Zen
 - "Contas de início de ano: como se planejar para IPVA, IPTU e escola" - na fila, sai às 17h47. Fontes: Serasa e Bora Investir (B3), lidas 22/12. Links internos reais do feed/ESTADO. Capa hud-score, commit 0b093b9 (WebFetch do feed foi recusado).
 - 22/12: LZ 'Contas de início de ano' enfileirado com capa Gemini (enviada pelo Flavio). Modelos de vídeo A–D em PROMPTS-VIDEO.md.
+## 23/12/2026 - Regra de capas e tarefas da nuvem
+- Flavio (23/12): capas repetidas/pobres (hud-score) NAO podem ser usadas. As tarefas da nuvem "Lucro Zen (14h11)" e "Universo 3D (ter/qui/sab 11h17)" foram DESATIVADAS (enabled=false, reversivel) porque ainda geravam capa com hud-score. Posts novos: escrever aqui, capa pelo Gemini (pedido com descricoes), Flavio envia a imagem.
+- Capas a trocar por Gemini (workflow Trocar capa de post): LZ "Bola de neve ou avalanche" (21/12); U3D "Curso de impressao 3D" (22/12).
+- Post duplicado LZ "...IPVA, IPTU e escola" (14:18 de 22/12) voltou ao ar apos o revert de 22/12; revert refeito 23/12 12h07 (REVERT 200). Conferir.
+- AdSense 23/12: fk3d e lucrozen "ads.txt nao encontrado" mas os 3 ads.txt respondem certo (pub-9331178550090787). Reconferir 25/12.

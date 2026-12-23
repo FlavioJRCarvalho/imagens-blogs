@@ -184,3 +184,4 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 - Capas a trocar por Gemini (workflow Trocar capa de post): LZ "Bola de neve ou avalanche" (21/12); U3D "Curso de impressao 3D" (22/12).
 - Post duplicado LZ "...IPVA, IPTU e escola" (14:18 de 22/12) voltou ao ar apos o revert de 22/12; revert refeito 23/12 12h07 (REVERT 200). Conferir.
 - AdSense 23/12: fk3d e lucrozen "ads.txt nao encontrado" mas os 3 ads.txt respondem certo (pub-9331178550090787). Reconferir 25/12.
+- 23/12 12h25: capas trocadas ao vivo (Gemini): LZ Bola de neve e U3D Curso de impressao 3D (commit ae22c9e, *-v2.jpg).

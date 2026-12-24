@@ -191,3 +191,8 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 - Capa do post "golpe da falsa central" pronta: 2026-12-23-lucrozen-golpe-falsa-central-tech.jpg (commit 5ebc98b). Post segue em pendentes/ ate ter o link/ID do Short (24/12 09h) e do video longo.
 - Video longo 4 (golpe) pronto, 2m08, voz Roberta (28 creditos, saldo ~748). Arquivos em /home/claude/dsm-video4/out (enviados ao Flavio). Flavio publica; depois me passa o link para embutir no post e trocar LINK_DO_POST na descricao.
 - Flavio autorizou: eu crio as imagens daqui para frente (vidIQ image_generate, 12 creditos cada, nunca deixar saldo < 500). Canva gera imagem pequena demais (198px) e export-download.canva.com e bloqueado.
+
+## 24/12 11h
+- LZ "Natal e Réveillon sem dívida": texto pronto em pendentes/lucrozen/2026-12-24-natal-sem-divida.* (marcador <!--CAPA-->). Capa gerada no vidIQ (12 cred) e upscale 4K (5 cred), mas o download esta BLOQUEADO na oficina (403): hosts ai-thumbnails.s3.amazonaws.com e ai-thumbnail-uploads.s3.us-east-1.amazonaws.com. Imagem (sem assinatura): https://ai-thumbnails.s3.amazonaws.com/editor/18941999-4754-4484-80eb-68d13304fd41/1cedcec1-86d1-4c36-99fa-92162fdfe2e7.jpeg
+- Precisa o Flavio liberar esses hosts em claude.ai > Configuracoes > Recursos (rede) para eu gerar capas sozinho. Depois: baixar, techcover.make, commit, enfileirar com publish_at hoje.
+- Search Console fk3d: 3 artigos com indexacao solicitada em 24/12 (fdm, cuidados, pla-ou-petg). Rever apos 28/12.

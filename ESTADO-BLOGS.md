@@ -203,3 +203,4 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 - vidIQ: Flavio fez recarga (saldo 2.196 em 27/12 11h19; 75 renováveis do Boost 1 canal, renovam 13/01/2027, + 2.121 extras). Decidir upgrade para Max só depois de ver gasto real; checar saldo antes de cada gasto. Tarefa semanal de monitoramento NÃO criada (aguarda "autorizo" do Flavio).
 - Descrição do vídeo longo do golpe atualizada com o link do post (27/12). Falta o Flavio marcar "Vídeo relacionado" no Short.
 - Tarefas na nuvem LZ diária e U3D 3x/semana continuam desativadas.
+- 27/12 11h35: tarefas da nuvem REATIVADAS com prompt novo (capa única via vidIQ image_generate, 12 créditos, só se saldo >= 500; sem hud-score; 1 post/dia checando fila e publicados). LZ trig_01SWRhMPnzNKUaVBCAHefL6z (diária 14h11) e U3D trig_01QBjxFxfZqz2y1Em3VPixse (ter/qui/sáb 11h17). Verificar a 1ª execução de cada (download da capa no S3 dentro da tarefa, saldo vidIQ).

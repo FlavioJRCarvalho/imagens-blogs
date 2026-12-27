@@ -196,3 +196,10 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 - LZ "Natal e Réveillon sem dívida": texto pronto em pendentes/lucrozen/2026-12-24-natal-sem-divida.* (marcador <!--CAPA-->). Capa gerada no vidIQ (12 cred) e upscale 4K (5 cred), mas o download esta BLOQUEADO na oficina (403): hosts ai-thumbnails.s3.amazonaws.com e ai-thumbnail-uploads.s3.us-east-1.amazonaws.com. Imagem (sem assinatura): https://ai-thumbnails.s3.amazonaws.com/editor/18941999-4754-4484-80eb-68d13304fd41/1cedcec1-86d1-4c36-99fa-92162fdfe2e7.jpeg
 - Precisa o Flavio liberar esses hosts em claude.ai > Configuracoes > Recursos (rede) para eu gerar capas sozinho. Depois: baixar, techcover.make, commit, enfileirar com publish_at hoje.
 - Search Console fk3d: 3 artigos com indexacao solicitada em 24/12 (fdm, cuidados, pla-ou-petg). Rever apos 28/12.
+
+## 27/12/2026 - Planejamento e atualização dos blogs
+- LZ "Metas financeiras para 2027" publicado 27/12 08:17 (url em publicados). LZ "Qual dívida pagar primeiro?" na fila para 28/12 08:17 (capa vidIQ, commit 8eafa1f).
+- U3D estava parado desde 22/12. Post "Primeira camada na impressão 3D" (~1.140 palavras) na fila para 27/12 14:17; capa vidIQ + techcover (commit a79d04d). Fontes: Prusa, QIDI, Anycubic, Cursa.
+- vidIQ: Flavio fez recarga (saldo 2.196 em 27/12 11h19; 75 renováveis do Boost 1 canal, renovam 13/01/2027, + 2.121 extras). Decidir upgrade para Max só depois de ver gasto real; checar saldo antes de cada gasto. Tarefa semanal de monitoramento NÃO criada (aguarda "autorizo" do Flavio).
+- Descrição do vídeo longo do golpe atualizada com o link do post (27/12). Falta o Flavio marcar "Vídeo relacionado" no Short.
+- Tarefas na nuvem LZ diária e U3D 3x/semana continuam desativadas.

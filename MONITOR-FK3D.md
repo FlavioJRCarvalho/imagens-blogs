@@ -93,3 +93,6 @@ Fonte: estatísticas do Jetpack (WordPress.com), janelas móveis de 7 e 30 dias 
 1. Conferir e alinhar o número de WhatsApp do botão do site com o do Google Meu Negócio (41) 98898-6745, para o único clique de contato registrado não ir para o número errado.
 2. Trazer visitas de fora, porque o site quase não tem tráfego próprio: publicar no Google Meu Negócio e nas redes com link do site e fotos reais (topo de bolo, suporte gamer, vaso espiral, que já têm visita). Fotos reais seguem pendentes do Flavio.
 3. Reavaliar no Search Console a página da Bambu Lab A1 (antes: 334 impressões, 0 cliques) assim que houver 2 semanas do novo título (por volta de 31/12); se ainda não houver cliques, reescrever a descrição e adicionar link claro para orçamento no WhatsApp. Não mexer na home de novo antes disso.
+
+## Decisão do Flavio (28/12/2026)
+- WhatsApp: o botão do site usa (21) 96815-1460 e o Google Meu Negócio usa (41) 98898-6745, DE PROPÓSITO. Manter os dois como estão e não repetir esse aviso nos relatórios.

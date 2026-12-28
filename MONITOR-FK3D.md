@@ -59,3 +59,37 @@ Fonte: estatísticas do Jetpack (WordPress.com), janelas móveis de 7 e 30 dias 
 1. Não tirar conclusão das mudanças de 17/12 ainda: a semana teve só 16 visitas e nada de novo no Google. Esperar mais 2 semanas antes de mexer na home de novo.
 2. Trazer visitas de fora: postar nas redes e no Google Meu Negócio com link do site e fotos reais das peças (o que o Flavio já ficou de enviar), em especial topo de bolo e suporte gamer, que já têm algum clique.
 3. Reforçar a página da Bambu Lab A1 (maior oportunidade no Search Console: 334 impressões, 0 cliques): reavaliar no Search Console por volta de 31/12 se o novo título trouxe cliques; e colocar nela um link claro para o WhatsApp/orçamento.
+
+## Semana de 28/12/2026
+Fonte: estatísticas do Jetpack (WordPress.com), janelas móveis de 7 e 30 dias terminando em 28/12 (hoje, ainda sem visitas).
+
+**Números**
+- Semana (22/12 a 28/12): 5 visitas. Contra a semana anterior (15/12 a 21/12): 16 → queda de 11 (-69%). Contra o ponto de partida de 17/12 (33): queda de 28 (-85%).
+- Mês (últimos 30 dias, 29/11 a 28/12): 52 visitas. Contra o relatório de 21/12 (130): -78 (-60%). Contra o ponto de partida (127): -75 (-59%).
+- Atenção: a queda do mês é em grande parte efeito da janela. Os picos de 24 a 26/11 (70 visitas) saíram da conta. Dentro dos últimos 30 dias, 28 das 52 visitas vieram de 2 dias com poucos visitantes (12/12: 17 visitas/1 pessoa; 15/12: 11 visitas/4 pessoas), parecendo testes do próprio Flavio. Nos últimos 14 dias o site teve 0 a 3 visitas por dia, e 8 dos 14 dias tiveram zero.
+
+**Origem das visitas (30 dias)**
+- Direto 18, Buscadores 8, Facebook 1 (total 27 de 52). Buscadores subiu de 4-5 para 8, único sinal positivo. Na semana: o painel não listou nenhuma origem.
+- Limite: a lista soma só 27 das 52 visitas; o painel não classifica todas.
+
+**Páginas mais vistas (30 dias)**
+- Home ("Vitrine Oficial") 21; Sobre nós 4; Topo de bolo personalizado 3; 2 cada: PLA biodegradável, Bambu Lab A1 cartão de memória, Produtos, Perguntas frequentes, Vaso espiral, Suporte gamer; 1 cada: Sol e chuva (PLA/PETG/ASA), Materiais, Guias, Personalizar, Portal do cliente, Trocas e entregas, Suporte vasilha pet.
+- Na semana: o painel não retornou páginas. A lista do mês soma 47 das 52.
+
+**Cliques para fora (30 dias)**
+- WhatsApp 1 (novo: não havia no relatório de 21/12; o painel não mostra a data do clique); Shopee 1; fe.fk3dprints.com.br 1; ia.fk3dprints.com.br 1.
+- Ponto de atenção: o link de WhatsApp clicado usa o número (21) 96815-1460 (wa.me/5521968151460), mas no Google Meu Negócio o WhatsApp foi trocado para (41) 98898-6745. Vale conferir qual número o botão do site deve usar.
+- Limite: só conta cliques em links do site; conversas iniciadas por outros caminhos (Google, redes, contato direto) não aparecem.
+
+**Termos de busca**: nenhum visível (o Jetpack esconde quase todos).
+
+**Limites dos dados**
+- O painel pode contar visitas do próprio Flavio e de robôs; o volume é tão baixo que variações de poucas visitas não indicam tendência.
+- Não mostra mensagens no WhatsApp nem pedidos; sem isso não dá para saber se visita virou venda.
+- O Search Console já está ligado (dados de 17/12 acima), mas esta rotina não o lê; ele é a melhor fonte para saber se o novo título da página da Bambu Lab A1 trouxe cliques.
+- Janelas móveis de 30 dias mudam muito quando um pico sai da conta; compare a semana com a semana, não o mês com o mês.
+
+**3 decisões recomendadas**
+1. Conferir e alinhar o número de WhatsApp do botão do site com o do Google Meu Negócio (41) 98898-6745, para o único clique de contato registrado não ir para o número errado.
+2. Trazer visitas de fora, porque o site quase não tem tráfego próprio: publicar no Google Meu Negócio e nas redes com link do site e fotos reais (topo de bolo, suporte gamer, vaso espiral, que já têm visita). Fotos reais seguem pendentes do Flavio.
+3. Reavaliar no Search Console a página da Bambu Lab A1 (antes: 334 impressões, 0 cliques) assim que houver 2 semanas do novo título (por volta de 31/12); se ainda não houver cliques, reescrever a descrição e adicionar link claro para orçamento no WhatsApp. Não mexer na home de novo antes disso.

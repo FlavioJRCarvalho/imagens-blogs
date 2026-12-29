@@ -204,3 +204,6 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 - Descrição do vídeo longo do golpe atualizada com o link do post (27/12). Falta o Flavio marcar "Vídeo relacionado" no Short.
 - Tarefas na nuvem LZ diária e U3D 3x/semana continuam desativadas.
 - 27/12 11h35: tarefas da nuvem REATIVADAS com prompt novo (capa única via vidIQ image_generate, 12 créditos, só se saldo >= 500; sem hud-score; 1 post/dia checando fila e publicados). LZ trig_01SWRhMPnzNKUaVBCAHefL6z (diária 14h11) e U3D trig_01QBjxFxfZqz2y1Em3VPixse (ter/qui/sáb 11h17). Verificar a 1ª execução de cada (download da capa no S3 dentro da tarefa, saldo vidIQ).
+
+- 29/12/2026: U3D "Vale a pena comprar impressora 3D ou encomendar a peça?" (~1.960 palavras, público sem impressora) na fila para 29/12 14:17; capa vidIQ (saldo 1.679).
+- Capa commit 6f35a2e. Fontes: Showmetech, Canaltech, QIDI, OSU EHS.

@@ -214,3 +214,6 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 
 - 31/12/2026: Universo 3D "Pé de elefante na impressão 3D: causas e como corrigir" na fila para 31/12 14:17; capa vidIQ (saldo 1.568), commit da capa cd3f6e0c1de8f544c7376aaa488e810e9211fafb. Fontes: Prusa, QIDI, 3Dnatives.
 - WebFetch do feed do blog foi recusado; links internos vieram de publicados/universo3d.
+
+- 31/12/2026: LZ "Reserva de emergência do zero: como começar guardando pouco" na fila para 31/12 17:47; capa vidIQ (saldo 1.556), commit da capa 0c4405c1c085ed3e04744afbf83e7c58b2261ed9. Fontes: Serasa, InfoMoney.
+- WebFetch do feed do blog foi recusado; links internos vieram de publicados/lucrozen.

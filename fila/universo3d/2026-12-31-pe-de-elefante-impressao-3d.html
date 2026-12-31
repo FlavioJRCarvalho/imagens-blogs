@@ -1,0 +1,138 @@
+<p><strong>Pé de elefante</strong> é o abaulamento que deixa as primeiras camadas da peça mais largas do que o modelo, como se a base tivesse "inchado" para fora. Na maioria dos casos ele aparece por três motivos combinados: bico apertado demais contra a mesa (Z-offset baixo), primeira camada que demora a esfriar e fluxo ou largura de linha altos no fatiador. A correção segue uma ordem simples: acertar a distância do bico, baixar um pouco a temperatura depois da adesão, ativar a compensação do fatiador (começando perto de 0,2 mm com bico de 0,4 mm) e, se ainda sobrar, desenhar um pequeno chanfro na base do modelo.</p>
+<div style="text-align:center;margin:18px 0;"><img src="https://cdn.jsdelivr.net/gh/FlavioJRCarvalho/imagens-blogs@cd3f6e0c1de8f544c7376aaa488e810e9211fafb/2026-12-31-universo3d-pe-de-elefante.jpg" alt="Base de uma caixa impressa em 3D com a borda inferior alargada, medida com paquímetro" style="max-width:100%;height:auto;border-radius:8px;"></div>
+<h2>O que é o pé de elefante e como reconhecer</h2>
+<p>O nome vem do formato: a base da peça fica alargada, com uma borda saliente nas primeiras camadas, parecida com a pata de um elefante. Em uma caixa ou tampa, por exemplo, você olha de lado e vê que o fundo é mais largo do que o resto da parede. Os cantos perdem nitidez e a peça deixa de encaixar onde deveria.</p>
+<p>Para muita gente isso é só estética. Mas quando você imprime peças com encaixe, tampas, suportes ou qualquer coisa que entra em outra peça, esse milímetro a mais na base faz diferença. Segundo a base de conhecimento da Prusa, o problema acontece quando a primeira camada fica mais larga do que o pretendido e pode comprometer peças que exigem dimensões precisas.</p>
+<h3>Como separar de outros defeitos parecidos</h3>
+<p>Nem todo alargamento na base é pé de elefante. Veja a diferença:</p>
+<div style="overflow-x:auto;">
+<table border="1" cellpadding="8" cellspacing="0" style="border-collapse:collapse;width:100%;">
+<thead>
+<tr><th>Sintoma</th><th>Onde aparece</th><th>Provável causa</th></tr>
+</thead>
+<tbody>
+<tr><td>Base alargada, parede reta acima</td><td>Só nas primeiras camadas</td><td>Pé de elefante (esmagamento e calor)</td></tr>
+<tr><td>Paredes grossas e cantos arredondados na peça toda</td><td>Em todas as alturas</td><td>Fluxo alto, o que se chama <a href="https://universo3dprints.blogspot.com/2026/12/superextrusao-na-impressao-3d-por-que.html">superextrusão</a></td></tr>
+<tr><td>Cantos da base levantados</td><td>Nas bordas, para cima</td><td><a href="https://universo3dprints.blogspot.com/2026/10/warping-na-impressao-3d-como-evitar.html">Warping</a>, que é o oposto: a peça descola</td></tr>
+<tr><td>Base cheia de falhas e linhas soltas</td><td>Primeira camada</td><td>Bico alto demais ou mesa suja (veja o guia da <a href="https://universo3dprints.blogspot.com/2026/12/primeira-camada-na-impressao-3d-como.html">primeira camada</a>)</td></tr>
+</tbody>
+</table>
+</div>
+<p>Se a peça inteira está inchada, o problema não é pé de elefante e sim excesso de material. Se só a base está alargada e o resto sai medindo certo, você está no lugar certo.</p>
+
+<h2>Por que o pé de elefante acontece</h2>
+<p>O fabricante QIDI, em seu blog técnico, agrupa as causas em quatro frentes, e a base de conhecimento da Prusa confirma as duas mais importantes: o esmagamento contra a mesa e o calor.</p>
+<ul>
+<li><strong>Esmagamento da primeira camada:</strong> se o bico passa muito perto da mesa, o plástico não tem para onde ir e escorre para os lados. Um Z-offset baixo demais ou uma mesa desnivelada produz esse efeito.</li>
+<li><strong>Calor:</strong> mesa ou câmara muito quentes e bico quente deixam as primeiras camadas moles por mais tempo. A camada de baixo, ainda macia, cede com o peso das camadas de cima e se espalha.</li>
+<li><strong>Configuração do fatiador:</strong> fluxo alto na primeira camada, linhas muito largas e pouco resfriamento depois que a camada inicial gruda.</li>
+<li><strong>Geometria:</strong> bases com ângulo reto de 90 graus retêm calor justamente na quina.</li>
+</ul>
+<p>Repare que a causa quase nunca é uma só. Por isso o conserto funciona melhor quando você ataca uma de cada vez e testa, em vez de mexer em tudo ao mesmo tempo.</p>
+
+<h2>Passo a passo para corrigir</h2>
+<p>A ordem abaixo segue a lógica de resolver primeiro o que é mecânico, depois o térmico e por último o que é de software ou de projeto.</p>
+<h3>Passo 1: ajuste a distância do bico (Z-offset)</h3>
+<p>Comece por aqui, porque nenhuma configuração do fatiador compensa um bico esmagando o plástico. Se a sua máquina tem nivelamento automático, rode-o e depois refine o Z-offset imprimindo um padrão de teste de primeira camada. Aumente o valor em passos muito pequenos até a textura ficar uniforme, sem sulcos fundos e sem linhas separadas. Quem usa o método da folha de papel, como lembra o 3Dnatives, deve sentir uma leve resistência, e não o papel preso.</p>
+<h3>Passo 2: controle a temperatura</h3>
+<p>Mantenha a mesa na temperatura recomendada para o material na primeira camada, para garantir a adesão. Depois, se o seu fatiador permitir, reduza alguns graus nas camadas seguintes. A orientação de QIDI é justamente essa: calor para aderir e menos calor depois. Um comentário citado na página da Prusa relata que baixar a temperatura do bico em 5 a 10 °C ajudou mais do que mexer na compensação. Trate isso como relato de um usuário, não como regra, e teste na sua máquina. Use sempre as faixas indicadas na embalagem do filamento.</p>
+<h3>Passo 3: ative a compensação de pé de elefante</h3>
+<p>A compensação encolhe a primeira camada para dentro, de modo que, ao se espalhar, ela fique na medida certa.</p>
+<ul>
+<li><strong>PrusaSlicer:</strong> Configurações de impressão, aba Avançado, "Compensação de pé de elefante" (o nome em inglês é <em>Elephant foot compensation</em>). Ela não aparece no modo Simples; mude para Avançado ou Especialista. Segundo a Prusa, cerca de <strong>0,2 mm</strong> costuma funcionar bem com bico de 0,4 mm, e o valor 0 desliga a função. Os perfis oficiais da Prusa já vêm com ela ligada.</li>
+<li><strong>Cura:</strong> use uma expansão horizontal negativa (X e Y), segundo o 3Dnatives.</li>
+<li><strong>Fatiadores baseados no Orca:</strong> alguns, como o Anycubic Slicer Beta, têm um recurso próprio de compensação; consulte a documentação do seu programa, porque o nome e o local mudam.</li>
+</ul>
+<p>QIDI sugere começar entre −0,1 mm e −0,2 mm quando o ajuste é uma expansão horizontal negativa, e conferir com um quadrado de calibração de 20 mm. Aumente aos poucos: se exagerar, a base fica menor do que o restante da peça.</p>
+<h3>Passo 4: revise fluxo, largura de linha e velocidade</h3>
+<p>Segundo QIDI, vale reduzir o fluxo da primeira camada em alguns pontos percentuais, manter a largura de linha perto do diâmetro do bico, diminuir a velocidade inicial e usar um pouco de ventilação depois da primeira camada, em materiais que aceitam. Mexa em um desses por vez. Veja também como o <a href="https://universo3dprints.blogspot.com/2026/11/velocidade-de-impressao-3d-como.html">ajuste de velocidade</a> influencia a qualidade.</p>
+<h3>Passo 5: desenhe um chanfro na base do modelo</h3>
+<p>Se a peça é sua (ou você tem o arquivo editável), um chanfro de 0,2 mm a 0,5 mm na aresta inferior esconde o alargamento que sobrar, segundo QIDI. O 3Dnatives cita o chanfro de 45 graus como solução manual. É uma ótima saída para peças que precisam encaixar e que você imprime com frequência.</p>
+<h3>Passo 6: teste com um cubo de calibração</h3>
+<p>Imprima um cubo ou quadrado pequeno, de uns 20 mm. Meça a base e a parte de cima com um paquímetro. Se a base estiver 0,1 mm ou mais larga, repita o ajuste. Anote o valor final no perfil do material, para não precisar descobrir tudo de novo na próxima vez.</p>
+
+<h2>Plano de ajuste em ordem de prioridade</h2>
+<div style="overflow-x:auto;">
+<table border="1" cellpadding="8" cellspacing="0" style="border-collapse:collapse;width:100%;">
+<thead>
+<tr><th>Ordem</th><th>Ajuste</th><th>O que esperar</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>Z-offset e nivelamento</td><td>Resolve o esmagamento; base fica uniforme</td></tr>
+<tr><td>2</td><td>Temperatura após a primeira camada</td><td>Base esfria antes de ceder</td></tr>
+<tr><td>3</td><td>Compensação no fatiador (perto de 0,2 mm com bico de 0,4 mm)</td><td>Base encolhe para a medida certa</td></tr>
+<tr><td>4</td><td>Fluxo, largura de linha, velocidade inicial</td><td>Menos plástico espalhando</td></tr>
+<tr><td>5</td><td>Chanfro de 0,2 a 0,5 mm no modelo</td><td>Disfarça o resto do alargamento</td></tr>
+<tr><td>6</td><td>Jangada (raft) ou lixar a base</td><td>Último recurso; muda o acabamento</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>Erros comuns ao tentar corrigir</h2>
+<ul>
+<li><strong>Subir o Z-offset demais:</strong> a primeira camada perde a aderência e a peça solta no meio da impressão. O ajuste é em passos pequenos.</li>
+<li><strong>Usar compensação enorme:</strong> valores muito altos criam um "degrau" para dentro na base. A Prusa alerta que um valor alto pode atrapalhar a aderência da borda (brim) à peça.</li>
+<li><strong>Baixar demais a temperatura da mesa:</strong> a peça deixa de grudar. Reduza depois da primeira camada, não antes.</li>
+<li><strong>Mudar várias coisas de uma vez:</strong> você nunca saberá o que funcionou.</li>
+<li><strong>Ignorar a superfície da mesa:</strong> segundo o FAQ de QIDI, superfícies texturizadas mascaram o defeito, mas isso não corrige a causa.</li>
+<li><strong>Confundir com superextrusão:</strong> se a peça inteira está larga, o remédio é calibrar o fluxo, e não a compensação.</li>
+</ul>
+
+<h2>Casos especiais</h2>
+<h3>Peças com encaixe</h3>
+<p>Para tampas e caixas, combine compensação e chanfro. Mesmo uma base perfeita na calibração pode variar de um material para outro, então teste o encaixe com o filamento que vai usar de verdade. Para entender como cada material se comporta, veja a comparação <a href="https://universo3dprints.blogspot.com/2026/10/pla-ou-petg-qual-usar.html">PLA ou PETG</a>.</p>
+<h3>Peças que não podem ter brim ou jangada</h3>
+<p>A jangada (raft) absorve o esmagamento porque o alargamento fica na interface com a peça, que depois é removida, como descreve o 3Dnatives. O acabamento da base muda, então ela serve mais para peças em que o fundo não importa.</p>
+<h3>Correção depois de imprimir</h3>
+<p>Se a peça já saiu, dá para tirar o excesso com uma ferramenta de rebarba ou lixa fina. Isso melhora o encaixe, mas não corrige o eixo Z nem a primeira camada da próxima peça.</p>
+
+<h2>Segurança</h2>
+<ul>
+<li>Bico e mesa aquecidos queimam. Espere esfriar antes de mexer no Z-offset com a mão ou de limpar a mesa.</li>
+<li>Ao usar ferramenta de rebarba ou estilete na base da peça, corte sempre para longe do corpo e use luvas se a peça for pequena.</li>
+<li>Siga o manual da sua impressora para qualquer ajuste de nivelamento e temperatura.</li>
+</ul>
+
+<h2>Perguntas frequentes</h2>
+<h3>Pé de elefante é problema de impressora ruim?</h3>
+<p>Não necessariamente. Ele aparece em máquinas simples e em máquinas caras, porque vem do esmagamento e do calor da primeira camada. A diferença é que máquinas com bom nivelamento automático facilitam o ajuste fino.</p>
+<h3>Qual valor de compensação devo usar?</h3>
+<p>Como ponto de partida, a Prusa cita cerca de 0,2 mm para bico de 0,4 mm. Depois meça uma peça de teste e ajuste. Cada máquina, material e superfície de mesa muda um pouco.</p>
+<h3>Reduzir a temperatura da mesa resolve?</h3>
+<p>Ajuda, porque a primeira camada esfria mais rápido. Mas se o Z-offset está baixo demais, ela só ameniza. Corrija a distância do bico primeiro.</p>
+<h3>Jangada resolve o pé de elefante?</h3>
+<p>Ela move o alargamento para a interface entre a jangada e a peça, que depois é removida. Funciona, mas altera o acabamento da base e gasta mais material.</p>
+<h3>A compensação do fatiador estraga o tamanho da peça?</h3>
+<p>Ela só reduz a primeira camada. Se o valor for exagerado, a base fica menor que o restante e a aderência cai. Por isso o teste com cubo de 20 mm é importante.</p>
+<h3>Preciso mexer em tudo isso para imprimir uma peça decorativa?</h3>
+<p>Não. Em peças decorativas, o alargamento muitas vezes nem é notado. O ajuste compensa quando existe encaixe ou medida exata.</p>
+
+<h2>Resumo</h2>
+<ul>
+<li>Pé de elefante é a base alargada nas primeiras camadas, causada por esmagamento, calor e configurações do fatiador.</li>
+<li>Comece pelo Z-offset, depois temperatura, compensação do fatiador (perto de 0,2 mm com bico de 0,4 mm no PrusaSlicer), fluxo e, por fim, chanfro no modelo.</li>
+<li>Mude um parâmetro de cada vez e confira com um cubo de 20 mm e um paquímetro.</li>
+<li>Salve os valores no perfil do material para repetir o resultado.</li>
+<li>Veja também a <a href="https://universo3dprints.blogspot.com/2026/12/manutencao-preventiva-da-impressora-3d.html">manutenção preventiva</a>, os problemas de <a href="https://universo3dprints.blogspot.com/2026/11/subextrusao-na-impressao-3d-causas.html">subextrusão</a> e <a href="https://universo3dprints.blogspot.com/2026/11/stringing-na-impressao-3d-por-que-saem.html">stringing</a> e o guia <a href="https://universo3dprints.blogspot.com/2026/12/impressao-3d-do-zero-guia-de-7-passos.html">impressão 3D do zero</a>.</li>
+</ul>
+<p>Se a peça precisa de acabamento e medida certos e você prefere não calibrar nada, conheça os <a href="https://fk3dprints.com.br/?utm_source=universo3dprints&utm_medium=blog&utm_campaign=pe-de-elefante">serviços da FK3D Prints</a> ou leia como <a href="https://universo3dprints.blogspot.com/2026/10/como-pedir-uma-peca-impressa-em-3d-sob.html">pedir uma peça impressa em 3D sob medida</a>.</p>
+
+<div style="margin:32px 0;padding:22px 20px;border-radius:14px;background:#0f1b2d;color:#ffffff;font-family:Arial,Helvetica,sans-serif;text-align:center;border:2px solid #1fb6ff;"><div style="font-size:20px;font-weight:bold;margin-bottom:8px;">Não tem impressora 3D ou precisa de uma peça sob medida?</div><div style="font-size:15px;line-height:1.5;color:#cfe3f5;margin-bottom:18px;">A <strong style="color:#ffffff;">FK3D Prints</strong> imprime peças personalizadas: reposição de peças quebradas, suportes, organizadores, presentes e projetos sob encomenda.</div><a href="https://fk3dprints.com.br/?utm_source=universo3dprints&utm_medium=blog&utm_campaign=orcamento-pe-de-elefante" target="_blank" rel="noopener" style="display:inline-block;padding:13px 26px;border-radius:30px;background:#1fb6ff;color:#0f1b2d;font-weight:bold;font-size:16px;text-decoration:none;">Peça seu orçamento →</a></div>
+
+<h2>Fontes</h2>
+<ul>
+<li><a href="https://help.prusa3d.com/en/article/elephant-foot-compensation_114487" target="_blank" rel="noopener">Prusa Knowledge Base: Elephant foot compensation</a> (consultado em 31/12/2026)</li>
+<li><a href="https://qidi3d.com/pt-br/blogs/news/fix-3d-print-elephant-foot" target="_blank" rel="noopener">QIDI: Impressão 3D de pé de elefante, como consertar e prevenir</a> (consultado em 31/12/2026; blog de fabricante)</li>
+<li><a href="https://www.3dnatives.com/es/efecto-pie-elefante-impresion-3d-fdm-080520232/" target="_blank" rel="noopener">3Dnatives: efecto pie de elefante en impresión 3D FDM</a> (consultado em 31/12/2026)</li>
+</ul>
+<p><em>Conteúdo informativo. Siga sempre o manual do fabricante e as normas de segurança da sua impressora e dos materiais.</em></p>
+
+<div id="fk3d-assinatura" style="border-top:1px solid #d0d7de; margin-top:32px; padding-top:16px; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:1.6; overflow:hidden;">
+  <a href="https://fk3dprints.com.br/?utm_source=universo3dprints&utm_medium=blog&utm_campaign=assinatura" target="_blank" rel="noopener"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiUko8oQFxjE_SOXU__7A4Bnw3Tu7d-cmwRVhf-SBCqn6SJXQV_aBLtngX6-OvgFcTPJ172l-vSANT99FK-l8VPQVdVi4nbN33rnbVC802Becx-4EIrLBncpzpPbTLpkHRBISFLYcdhx48axTcjcLWyahXYX9B8qyELlOymKwNmUEp8gio/s200/Captura_de_tela_2026-10-08_223740-removebg-preview.png" alt="Logo FK3D Prints" width="90" height="96" style="float:left; margin:0 16px 8px 0;"></a>
+  <p><strong>FK3D Prints: impressão 3D sob demanda</strong></p>
+  <p>
+    &rarr; <a href="https://fk3dprints.com.br/?utm_source=universo3dprints&utm_medium=blog&utm_campaign=assinatura" target="_blank" rel="noopener">Site oficial: fk3dprints.com.br</a><br>
+    &rarr; <a href="https://shopee.com.br/fkimpressoes3d" target="_blank" rel="noopener">Nossa loja na Shopee</a><br>
+    &rarr; <a href="https://www.instagram.com/fknegociosdigitais" target="_blank" rel="noopener">Siga no Instagram</a>
+  </p>
+</div>

@@ -211,3 +211,6 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 - 29/12/2026: LZ "Regra 50-30-20 com dívidas: como adaptar o orçamento" na fila para 29/12 17:47; capa vidIQ (saldo 1.667), commit da capa 7252ab2b0e472cf9bc08a90b6db60b01edb59cfc. Fontes: Serasa, InfoMoney.
 - WebFetch do feed do blog foi recusado nesta execução; links internos vieram de publicados/lucrozen.
 - 30/12/2026: LZ "Fatura do cartão não cabe no mês? O que fazer antes do rotativo" na fila para 30/12 17:47; capa vidIQ (saldo 1.610), commit da capa c3cbc42. Fontes: Serasa, Agência Câmara, Folha PE.
+
+- 31/12/2026: Universo 3D "Pé de elefante na impressão 3D: causas e como corrigir" na fila para 31/12 14:17; capa vidIQ (saldo 1.568), commit da capa cd3f6e0c1de8f544c7376aaa488e810e9211fafb. Fontes: Prusa, QIDI, 3Dnatives.
+- WebFetch do feed do blog foi recusado; links internos vieram de publicados/universo3d.

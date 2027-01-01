@@ -127,3 +127,9 @@ Limites desta pesquisa: a ferramenta descreve cena a cena em texto, não extrai 
 - A cada vídeo novo, melhorar os movimentos dos bonecos para ficar mais realista (ex.: caminhar, gestos com o corpo todo, olhar, reações, câmera). Anotar aqui o que foi melhorado.
 - Vídeo 1 ("Mãe, troquei de número", 36 s, boneco com roupas, óculos, bigode, sobrancelhas e expressões) foi aprovado pelo Flavio como TESTE para publicar e medir. Medir: views, retenção, inscritos ganhos em 48 h e 7 dias, e comparar com a média do canal (cerca de 60 views/dia).
 - Próxima melhoria obrigatória (vídeo 2): personagens que andam e entram em cena, gestos mais amplos, piscar e respirar, e mudança de enquadramento.
+
+## Vídeo 1 publicado (01/01/2027 10:25, horário de Brasília)
+- "Golpe do número novo: ela ia mandar R$ 2.800 pro filho" | https://www.youtube.com/watch?v=oaJMbHBJuZw | id oaJMbHBJuZw | público | aviso de IA: não | miniatura personalizada enviada (só vale se o canal for verificado).
+- Custo de produção: 28 créditos vidIQ (vozes). Pós-publicação: só leitura.
+- Medir em 03/01/2027 (48 h) e 08/01/2027 (7 dias): views, retenção média, inscritos ganhos, comentários. Comparar com a média do canal (cerca de 60 views/dia, 2 inscritos/mês) com vidiq_video_performance (mesma idade).
+- Critério para repetir o formato: 2x a média do canal em 48 h OU ao menos 1 inscrito por 1.000 views.

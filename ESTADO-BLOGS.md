@@ -217,3 +217,6 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 
 - 31/12/2026: LZ "Reserva de emergência do zero: como começar guardando pouco" na fila para 31/12 17:47; capa vidIQ (saldo 1.556), commit da capa 0c4405c1c085ed3e04744afbf83e7c58b2261ed9. Fontes: Serasa, InfoMoney.
 - WebFetch do feed do blog foi recusado; links internos vieram de publicados/lucrozen.
+
+- 01/01/2027: LZ "Paguei a dívida e o nome continua sujo: prazo e o que fazer" na fila para 01/01 17:47; capa vidIQ (saldo 1.371), commit da capa b9545b64b7ae2b0d44c8e89919fac0c80212a9e0. Fontes: STJ Súmula 548, Serasa (2 páginas).
+- WebFetch do feed do blog foi recusado; links internos vieram de publicados/lucrozen.

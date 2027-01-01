@@ -122,3 +122,8 @@ Limites desta pesquisa: a ferramenta descreve cena a cena em texto, não extrai 
 - Não usar outras vozes sem o OK do Flavio. Cada voz de Short (~25 s) custa cerca de 14 créditos vidIQ: avisar e pedir OK antes de gerar; nunca deixar o saldo abaixo de 500.
 - Estilo padrão até nova ordem: boneco animado (mais barato). Conteúdo realista gerado por IA só com OK e com o aviso de IA marcado no YouTube.
 - Primeiro roteiro escolhido: nº 1, "Mãe, troquei de número" (golpe do falso número novo no WhatsApp).
+
+## Regra de evolução dos vídeos (Flavio, 01/01/2027)
+- A cada vídeo novo, melhorar os movimentos dos bonecos para ficar mais realista (ex.: caminhar, gestos com o corpo todo, olhar, reações, câmera). Anotar aqui o que foi melhorado.
+- Vídeo 1 ("Mãe, troquei de número", 36 s, boneco com roupas, óculos, bigode, sobrancelhas e expressões) foi aprovado pelo Flavio como TESTE para publicar e medir. Medir: views, retenção, inscritos ganhos em 48 h e 7 dias, e comparar com a média do canal (cerca de 60 views/dia).
+- Próxima melhoria obrigatória (vídeo 2): personagens que andam e entram em cena, gestos mais amplos, piscar e respirar, e mudança de enquadramento.

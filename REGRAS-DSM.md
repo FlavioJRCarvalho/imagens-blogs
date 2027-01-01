@@ -133,3 +133,10 @@ Limites desta pesquisa: a ferramenta descreve cena a cena em texto, não extrai 
 - Custo de produção: 28 créditos vidIQ (vozes). Pós-publicação: só leitura.
 - Medir em 03/01/2027 (48 h) e 08/01/2027 (7 dias): views, retenção média, inscritos ganhos, comentários. Comparar com a média do canal (cerca de 60 views/dia, 2 inscritos/mês) com vidiq_video_performance (mesma idade).
 - Critério para repetir o formato: 2x a média do canal em 48 h OU ao menos 1 inscrito por 1.000 views.
+
+## Rotina diária (definida 01/01/2027, aprovada pelo Flavio)
+- 1 vídeo por dia, 30 dias de teste (até 31/01/2027). Agendar para 21:00 de Brasília (melhor horário de Shorts em português segundo o vidIQ). O Flavio autorizou agendar todos os vídeos nesse horário.
+- YouTube: conteúdo de IA = SIM (containsSyntheticMedia true); não é conteúdo para crianças (conferir no Studio); público. Vídeo 1 foi publicado com IA = não (pendente de correção, 5 créditos, só com OK).
+- Só Pinterest por enquanto (sem Instagram). Publicar o Pin no navegador embutido depois que o vídeo sair, se o Pinterest estiver logado.
+- Vozes: homens Will, mulheres e narradora Roberta. Custo por vídeo: ~28 créditos. Nunca deixar o saldo abaixo de 500.
+- Vídeo 2 "O nome emprestado": id 4ftJAAk7o7E, agendado para 02/01/2027 00:00Z (21:00 BRT). Medir em 04/01 e 09/01.

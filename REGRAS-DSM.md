@@ -116,7 +116,7 @@ Fórmula B, educativo animado (Prosperidade sem culpa, 1,8 mil inscritos: 93 mil
 Para o DSM: unir A e B com roteiros 100% originais (golpes, dívidas, família e dinheiro) e fechar com a lição do canal.
 Limites desta pesquisa: a ferramenta descreve cena a cena em texto, não extrai quadros; só 3 vídeos foram assistidos.
 
-## Vozes do canal DSM (definido pelo Flavio em 01/01/2027)
+## NOVO PADRÃO do canal DSM: vozes e formato (definido pelo Flavio em 01/01/2027)
 - Personagens MASCULINOS: Will (voiceId CstacWqMhJQlnfLPxRG4), voz grave e calorosa.
 - Personagens FEMININOS e narradora: Roberta (voiceId RGymW84CSmfVugnA5tvA).
 - Não usar outras vozes sem o OK do Flavio. Cada voz de Short (~25 s) custa cerca de 14 créditos vidIQ: avisar e pedir OK antes de gerar; nunca deixar o saldo abaixo de 500.

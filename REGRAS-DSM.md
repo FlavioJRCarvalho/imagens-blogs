@@ -96,3 +96,22 @@
 
 ## Modelos de prompt de vídeo (22/12/2026)
 Os vídeos novos seguem os modelos A–D de PROMPTS-VIDEO.md (estrutura fixa de cenas, paleta, palavra em itálico, count-up, abertura/encerramento fixos, "Seguir" clicado). Conferir folha de contato antes do render.
+
+## Pesquisa de mudança de formato, 01/01/2027 (3 Shorts assistidos cena a cena, 12 outliers listados)
+Regra: copiar a FÓRMULA (tema, gancho, estrutura, título, descrição), nunca o roteiro, as imagens nem a voz de outro canal (risco de "conteúdo reutilizado" no YPP). Conteúdo realista gerado por IA deve ser marcado como tal no YouTube.
+
+Fórmula A, "micro-novela" de dinheiro e família (Papo de novela 12,9 mil inscritos: 417 mil e 308 mil views; Cinetube 9,3 mil: 555 mil):
+- 1 a 3 min; abre no meio do conflito, sem apresentação (0 a 3 s: rosto com emoção forte + frase de acusação).
+- Reviravolta a cada 8 a 25 s; prova concreta (recibo, ligação no viva-voz); justiça no final ou gancho "parte 2".
+- Só diálogo, sem narrador e sem texto na tela; trilha tensa com efeitos (sirene, toque de celular).
+- Título = a cena em 1 frase com objeto concreto e injustiça ("Venderam as rodas da moto do entregador pra comprar piscina"). Descrição = 1 parágrafo do enredo + pergunta "O que você faria no lugar dele?" + 3 hashtags.
+- Capa = close do rosto chorando/furioso, sem texto.
+
+Fórmula B, educativo animado (Prosperidade sem culpa, 1,8 mil inscritos: 93 mil views, engajamento 6,6%):
+- Título em pergunta + (contra-intuitivo entre parênteses). Boneco palito sobrecarregado de contas + título grande colorido.
+- 4 passos com barra de progresso no topo, corte visual a cada 2 a 4 s, legenda grande palavra a palavra.
+- CTA no meio ("comente a palavra X") e no fim (seguir o canal) + cartão final resumo.
+- Descrição: resumo em passos numerados com emoji + pergunta final + aviso de ajuda profissional.
+
+Para o DSM: unir A e B com roteiros 100% originais (golpes, dívidas, família e dinheiro) e fechar com a lição do canal.
+Limites desta pesquisa: a ferramenta descreve cena a cena em texto, não extrai quadros; só 3 vídeos foram assistidos.

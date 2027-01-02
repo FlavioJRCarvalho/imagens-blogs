@@ -1,0 +1,12 @@
+{"title_banner":"A HERANÇA QUE ERA DÍVIDA","thumb_headline":["HERDEIRO PAGA","TUDO?"],"thumb_line_id":"c0",
+"hook":{"header":"CARTA DE COBRANÇA","text":"Dívida do falecido: R$ 100.000. Pagar em 5 dias!","footer":"Banco Exemplo"},
+"names":{"bia":"Tia Helena","caio":"Rui"},"shirts":{"bia":[190,60,80],"caio":[90,90,170]},
+"first_bubble":"Dívida: R$ 100 mil","banner":["HERDEIRO PAGA","ATÉ O LIMITE"],
+"stamp":{"id":"b1","text":"COM LIMITE!"},"zoom_ids":["b0","c0"],
+"steps":[["Faça o inventário","Faça o inventário"],["Advogado ou Defensoria","procure um advogado"],["Guarde os documentos","guarde os documentos"]],
+"lines":[{"id":"b0","who":"bia","text":"Seu pai deixou uma dívida de cem mil reais, Rui!","emo":{"bia":"worry","caio":"surprise"}},
+{"id":"c0","who":"caio","text":"Cem mil? Vou ter que pagar tudo isso do meu bolso?","emo":{"bia":"worry","caio":"shock"}},
+{"id":"b1","who":"bia","text":"Calma! Herdeiro só paga até o valor da herança.","emo":{"bia":"happy","caio":"surprise"}},
+{"id":"c1","who":"caio","text":"Então o meu dinheiro está seguro?","emo":{"bia":"calm","caio":"worry"}},
+{"id":"b2","who":"bia","text":"Em regra, sim! Mas faça o inventário e confira as dívidas.","emo":{"bia":"focus","caio":"happy"}},
+{"id":"n0","who":"narra","text":"Herdeiro responde pelas dívidas só até o valor da herança, em regra. Faça o inventário, procure um advogado ou a Defensoria e guarde os documentos. Siga o Dinheiro Sem Máscara."}]}

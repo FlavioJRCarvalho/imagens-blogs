@@ -220,3 +220,6 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 
 - 01/01/2027: LZ "Paguei a dívida e o nome continua sujo: prazo e o que fazer" na fila para 01/01 17:47; capa vidIQ (saldo 1.371), commit da capa b9545b64b7ae2b0d44c8e89919fac0c80212a9e0. Fontes: STJ Súmula 548, Serasa (2 páginas).
 - WebFetch do feed do blog foi recusado; links internos vieram de publicados/lucrozen.
+
+- 02/01/2027: Universo 3D "Impressão 3D do zero: como funciona e o que dá para imprimir" na fila.
+- Capa vidIQ (saldo 1.286); feed do blog recusado, links internos vieram de publicados/universo3d.

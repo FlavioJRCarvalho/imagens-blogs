@@ -140,3 +140,8 @@ Limites desta pesquisa: a ferramenta descreve cena a cena em texto, não extrai 
 - Só Pinterest por enquanto (sem Instagram). Publicar o Pin no navegador embutido depois que o vídeo sair, se o Pinterest estiver logado.
 - Vozes: homens Will, mulheres e narradora Roberta. Custo por vídeo: ~28 créditos. Nunca deixar o saldo abaixo de 500.
 - Vídeo 2 "O nome emprestado": id 4ftJAAk7o7E, agendado para 02/01/2027 00:00Z (21:00 BRT). Medir em 04/01 e 09/01.
+
+## Pinterest (02/01/2027)
+- Só Pinterest por enquanto (sem Instagram). Conta: FK3dPrints (br.pinterest.com/FK3dPrints), o perfil já cita o canal. O Flavio entrou no navegador embutido do app; a sessão fica salva lá. Nunca pedir nem guardar senha.
+- Postar Pins: abrir br.pinterest.com/pin-creation-tool/, enviar o mp4 (raw.githubusercontent.com + DataTransfer), usar o pacote em pins/<slug>.md, pasta "Golpes e Segurança Financeira", marcar "modificado por IA". Só depois do vídeo ficar público.
+- Se a tela pedir login de novo, avisar o Flavio (ele entra sozinho; o login com Google não abre no painel, usar e-mail e senha).

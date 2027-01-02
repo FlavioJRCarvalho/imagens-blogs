@@ -223,3 +223,6 @@ Atenção: a URL jsDelivr do HTML deve usar o hash do commit que contém o HTML 
 
 - 02/01/2027: Universo 3D "Impressão 3D do zero: como funciona e o que dá para imprimir" na fila.
 - Capa vidIQ (saldo 1.286); feed do blog recusado, links internos vieram de publicados/universo3d.
+
+- 02/01/2027: LZ "Lei do Superendividamento: como funciona e como pedir ajuda" na fila para 02/01 17:47; capa vidIQ (saldo 1.274), commit da capa f17f16f25a93f58e557240fecee31d7de5c6eb91. Fontes: Agência Brasil, Procon Goiás, Correio Braziliense.
+- WebFetch do feed do blog não foi tentado (recusa recorrente); links internos vieram de publicados/lucrozen.
